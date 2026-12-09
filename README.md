@@ -25,7 +25,7 @@ The application uses Bash as its primary programming language and AWK-based sear
 
 GattoCode follows a modular architecture that separates the terminal interface, application logic, search engines, knowledge base, and data generation utilities.
 
-**Note: Meowford University and its datasets are fictional/sample content created for project demonstration. The information is not intended to represent official records of a real university**.
+**Note: Meowford University and its datasets are simulation/sample content created for project demonstration. The information is not intended to represent official records of a real university**.
 
 ## 2. FEATURES
 - **Interactive Terminal Interface** — A menu-driven terminal interface with keyboard navigation.
@@ -765,11 +765,11 @@ The test suite checks FAQ retrieval, variations of user questions, structured-da
 
 GattoCode menggabungkan sistem pencarian informasi lokal dengan integrasi AI opsional untuk menyediakan akses percakapan ke informasi akademik dan kampus dari **Meowford University (MU)**.
 
-Aplikasi ini menggunakan Bash sebagai bahasa pemrograman utama dan mesin pencari berbasis AWK untuk memproses pertanyaan pengguna, mengambil informasi yang relevan, dan menghasilkan jawaban. Mode opsional berbasis AI, yang terintegrasi melalui Groq API, menghasilkan jawaban yang lebih fleksibel dengan memanfaatkan informasi database hasil pencarian sebagai konteks.
+Aplikasi ini menggunakan Bash sebagai bahasa pemrograman utama dan mesin pencari berbasis AWK untuk memproses pertanyaan user, mengambil informasi yang relevan, dan menghasilkan jawaban. Mode opsional berbasis AI, yang terintegrasi melalui Groq API, menghasilkan jawaban yang lebih fleksibel dengan memanfaatkan informasi database hasil pencarian sebagai konteks.
 
 GattoCode menggunakan arsitektur modular yang memisahkan antarmuka terminal, logika aplikasi, mesin pencari, basis pengetahuan, dan utilitas pembuat data.
 
-**Catatan: Meowford University beserta dataset-nya bersifat fiktif/contoh yang dibuat untuk demonstrasi proyek. Informasi di dalamnya tidak dimaksudkan untuk mewakili catatan resmi universitas yang sebenarnya**.
+**Catatan: Meowford University beserta dataset-nya bersifat simulasi/contoh yang dibuat untuk demonstrasi proyek. Informasi di dalamnya tidak dimaksudkan untuk mewakili catatan resmi universitas yang sebenarnya**.
 
 ## 2. FEATURES
 - **Interactive Terminal Interface** — Antarmuka terminal berbasis menu dengan navigasi keyboard.
@@ -803,7 +803,7 @@ GattoCode menggunakan arsitektur modular yang memisahkan antarmuka terminal, log
 
 ### Core Technologies
 
-- **Bash** menangani alur aplikasi, interaksi pengguna, konfigurasi, dan integrasi antar komponen.
+- **Bash** menangani alur aplikasi, interaksi user, konfigurasi, dan integrasi antar komponen.
 - **AWK** menjalankan mesin pencari lokal, memisahkan pencocokan FAQ dari pemrosesan data akademik terstruktur.
 - **Groq API** menyediakan pembuatan jawaban berbantuan AI secara opsional. API ini tidak diperlukan untuk Standard Mode.
 - **Chafa** meningkatkan tampilan terminal dengan merender aset gambar sebagai grafik terminal.
@@ -812,7 +812,7 @@ GattoCode menggunakan arsitektur modular yang memisahkan antarmuka terminal, log
 
 ## 4. ARCHITECTURE
 
-GattoCode menggunakan arsitektur modular yang memisahkan antarmuka pengguna, logika aplikasi, pengambilan data, dan pengelolaan database.
+GattoCode menggunakan arsitektur modular yang memisahkan antarmuka user, logika aplikasi, pengambilan data, dan pengelolaan database.
 
 Setiap komponen memiliki tanggung jawab tertentu dan berkomunikasi dengan komponen lain melalui skrip Bash, variabel lingkungan, dan eksekusi baris perintah.
 
@@ -822,7 +822,7 @@ Arsitektur utama aplikasi terdiri dari lapisan-lapisan berikut:
 
 | Lapisan | Komponen | Tanggung Jawab |
 |---|---|---|
-| Presentation Layer | `gattocode.sh` | Menangani antarmuka terminal dan interaksi pengguna |
+| Presentation Layer | `gattocode.sh` | Menangani antarmuka terminal dan interaksi user |
 | Application Layer | `gattocode_core.sh` | Mengendalikan logika aplikasi dan mengoordinasikan pemrosesan |
 | Retrieval Layer | `data_engine.awk` | Mencari dataset akademik terstruktur |
 | Retrieval Layer | `faq_engine.awk` | Mencari sumber FAQ berbasis teks |
@@ -1008,7 +1008,7 @@ gattocode/
 
 | File | Deskripsi |
 |---|---|
-| `gattocode.sh` | Launcher utama aplikasi. Menangani antarmuka terminal, navigasi menu, interaksi pengguna, dan tampilan jawaban. |
+| `gattocode.sh` | Launcher utama aplikasi. Menangani antarmuka terminal, navigasi menu, interaksi user, dan tampilan jawaban. |
 | `gattocode_prototype.sh` | Versi prototipe aplikasi yang menggunakan logika pemrosesan inti yang sama. |
 
 ### 5.2 Bot Data
@@ -1074,7 +1074,7 @@ Direktori `meowford_generator/` berisi utilitas untuk membuat, memperkaya, dan m
 
 ## 6. HOW IT WORKS
 
-GattoCode memproses pertanyaan pengguna melalui pipeline pencarian informasi lokal.
+GattoCode memproses pertanyaan user melalui pipeline pencarian informasi lokal.
 
 Alih-alih bergantung sepenuhnya pada model AI eksternal, aplikasi ini mencari informasi yang relevan di basis pengetahuan lokalnya.
 
@@ -1084,7 +1084,7 @@ Urutan umum pemrosesan pertanyaan adalah sebagai berikut:
 
 1. **User Input**
 
-   Pengguna memasukkan pertanyaan melalui antarmuka terminal interaktif yang disediakan oleh `gattocode.sh`.
+   user memasukkan pertanyaan melalui antarmuka terminal interaktif yang disediakan oleh `gattocode.sh`.
 
 2. **Core Processing**
 
@@ -1195,7 +1195,7 @@ history/chat.tsv
 Setiap record berisi:
 
 - Waktu percakapan.
-- Pertanyaan pengguna.
+- Pertanyaan user.
 - Jawaban GattoCode.
 
 Riwayat dapat diakses melalui menu aplikasi.
@@ -1394,7 +1394,7 @@ FONT_RATIO=0.40 LOGO_SIZE=27x18 ./gattocode.sh
 
 Kustomisasi visual tambahan, seperti gambar latar, pemilihan font, transparansi, dan warna tab, bergantung pada emulator terminal yang digunakan.
 
-Pengguna Windows Terminal dapat secara opsional membuat profil GattoCode tersendiri melalui `settings.json`.
+user Windows Terminal dapat secara opsional membuat profil GattoCode tersendiri melalui `settings.json`.
 
 Kustomisasi ini tidak diperlukan untuk menjalankan GattoCode di Linux.
 
@@ -1498,6 +1498,6 @@ Untuk menjalankan rangkaian pengujian FAQ dan pencarian data:
 bash tests/uji_faq.sh
 ```
 
-Rangkaian pengujian ini memeriksa pencarian FAQ, variasi pertanyaan pengguna, kueri data terstruktur, dan integrasi antar sumber database.
+Rangkaian pengujian ini memeriksa pencarian FAQ, variasi pertanyaan user, kueri data terstruktur, dan integrasi antar sumber database.
 
 ---
