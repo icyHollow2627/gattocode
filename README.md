@@ -531,7 +531,7 @@ sudo apt install -y curl jq
 After the project has been published to GitHub, clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/icyHollow2627/gattocode.git
 ```
 
 Replace `YOUR_USERNAME` and `YOUR_REPOSITORY` with the actual GitHub account and repository name.
@@ -759,10 +759,745 @@ The test suite checks FAQ retrieval, variations of user questions, structured-da
 ---
 
 
-
-
-
-
 # Indo Version
 ## 1. OVERVIEW
+**GattoCode** adalah **asisten informasi akademik berbasis Bash yang dirancang untuk berjalan di lingkungan terminal Linux**.
 
+GattoCode menggabungkan sistem pencarian informasi lokal dengan integrasi AI opsional untuk menyediakan akses percakapan ke informasi akademik dan kampus dari **Meowford University (MU)**.
+
+Aplikasi ini menggunakan Bash sebagai bahasa pemrograman utama dan mesin pencari berbasis AWK untuk memproses pertanyaan pengguna, mengambil informasi yang relevan, dan menghasilkan jawaban. Mode opsional berbasis AI, yang terintegrasi melalui Groq API, menghasilkan jawaban yang lebih fleksibel dengan memanfaatkan informasi database hasil pencarian sebagai konteks.
+
+GattoCode menggunakan arsitektur modular yang memisahkan antarmuka terminal, logika aplikasi, mesin pencari, basis pengetahuan, dan utilitas pembuat data.
+
+**Catatan: Meowford University beserta dataset-nya bersifat fiktif/contoh yang dibuat untuk demonstrasi proyek. Informasi di dalamnya tidak dimaksudkan untuk mewakili catatan resmi universitas yang sebenarnya**.
+
+## 2. FEATURES
+- **Interactive Terminal Interface** — Antarmuka terminal berbasis menu dengan navigasi keyboard.
+- **Local Information Retrieval** — Mencari informasi akademik menggunakan database yang tersimpan secara lokal tanpa memerlukan layanan AI eksternal.
+- **Structured Data Search** — Mengambil informasi dari dataset akademik berbasis CSV, termasuk program studi, statistik mahasiswa, biaya kuliah, dosen, kurikulum, jadwal, dan informasi universitas lainnya.
+- **FAQ Search Engine** — Mencari sumber pengetahuan berbasis teks menggunakan pencocokan kata kunci, penanganan sinonim, normalisasi pertanyaan, dan toleransi salah ketik.
+- **Standard Mode** — Menghasilkan jawaban langsung dari hasil pencarian database lokal.
+- **Pro Mode (AI Integration)** — Menggunakan Groq API untuk menghasilkan jawaban percakapan berdasarkan konteks database hasil pencarian.
+- **Source References** — Menyediakan referensi database untuk jawaban yang ditemukan.
+- **Conversation History** — Menyimpan percakapan sebelumnya secara lokal.
+- **Multi-Intent Query Processing** — Mendukung pertanyaan yang berisi beberapa permintaan informasi independen.
+- **Database Integrity Check** — Memeriksa file database yang diperlukan dan melakukan pengecekan konsistensi melalui antarmuka baris perintah.
+- **Sample Data Generator** — Membuat, memperkaya, dan memvalidasi dataset akademik contoh.
+- **Terminal Graphics** — Menampilkan logo dan aset visual menggunakan Chafa jika tersedia.
+
+## 3. TECHNOLOGY STACK
+
+| Teknologi | Kegunaan |
+|---|---|
+| GNU Bash | Bahasa pemrograman utama dan orkestrasi aplikasi |
+| AWK | Mesin pencari FAQ lokal dan data terstruktur |
+| Groq API | Pembuatan jawaban berbasis AI (opsional) |
+| cURL | Komunikasi HTTP dengan Groq API |
+| jq | Pemrosesan JSON dan pengelolaan payload API |
+| Chafa | Menampilkan gambar di dalam terminal |
+| CSV | Dataset akademik terstruktur |
+| TXT | FAQ dan sumber pengetahuan berbasis teks |
+| JSON | Data terstruktur dan respons API |
+| TSV | Riwayat percakapan lokal |
+| GNU/Linux Utilities | Pemrosesan teks, kontrol terminal, dan operasi sistem |
+
+### Core Technologies
+
+- **Bash** menangani alur aplikasi, interaksi pengguna, konfigurasi, dan integrasi antar komponen.
+- **AWK** menjalankan mesin pencari lokal, memisahkan pencocokan FAQ dari pemrosesan data akademik terstruktur.
+- **Groq API** menyediakan pembuatan jawaban berbantuan AI secara opsional. API ini tidak diperlukan untuk Standard Mode.
+- **Chafa** meningkatkan tampilan terminal dengan merender aset gambar sebagai grafik terminal.
+
+---
+
+## 4. ARCHITECTURE
+
+GattoCode menggunakan arsitektur modular yang memisahkan antarmuka pengguna, logika aplikasi, pengambilan data, dan pengelolaan database.
+
+Setiap komponen memiliki tanggung jawab tertentu dan berkomunikasi dengan komponen lain melalui skrip Bash, variabel lingkungan, dan eksekusi baris perintah.
+
+### 4.1 Architecture Overview
+
+Arsitektur utama aplikasi terdiri dari lapisan-lapisan berikut:
+
+| Lapisan | Komponen | Tanggung Jawab |
+|---|---|---|
+| Presentation Layer | `gattocode.sh` | Menangani antarmuka terminal dan interaksi pengguna |
+| Application Layer | `gattocode_core.sh` | Mengendalikan logika aplikasi dan mengoordinasikan pemrosesan |
+| Retrieval Layer | `data_engine.awk` | Mencari dataset akademik terstruktur |
+| Retrieval Layer | `faq_engine.awk` | Mencari sumber FAQ berbasis teks |
+| Knowledge Base | `Meowford_University/DATABASE/` | Menyimpan informasi akademik dan kampus |
+| Data Generation Layer | `meowford_generator/` | Membuat, memperkaya, dan memvalidasi dataset contoh |
+| External AI Layer | Groq API | Menyediakan pembuatan jawaban berbantuan AI (opsional) |
+
+### 4.2 Application Architecture
+
+Diagram berikut menggambarkan bagaimana komponen-komponen utama saling berinteraksi:
+
+```text
+                 USER
+                   |
+                   v
+          +------------------+
+          |   gattocode.sh   |
+          |  Terminal UI     |
+          +------------------+
+                   |
+                   | source
+                   v
+          +----------------------+
+          |  gattocode_core.sh   |
+          |  Application Logic   |
+          +----------------------+
+                   |
+                   v
+          +----------------------+
+          |   Query Processing   |
+          +----------------------+
+                   |
+          +--------+--------+
+          |                 |
+          v                 v
+ +----------------+  +----------------+
+ | data_engine.awk|  | faq_engine.awk |
+ | Structured     |  | FAQ Search     |
+ | Data Search    |  | Engine         |
+ +----------------+  +----------------+
+          |                 |
+          v                 v
+ +----------------+  +----------------+
+ | CSV Datasets   |  | TXT Knowledge  |
+ |                |  | Sources        |
+ +----------------+  +----------------+
+          |                 |
+          +--------+--------+
+                   |
+                   v
+          +----------------------+
+          |   Response Handling  |
+          +----------------------+
+                   |
+             +-----+-----+
+             |           |
+             v           v
+        Standard       Pro Mode
+          Mode            |
+             |            v
+             |       +------------+
+             |       |  Groq API  |
+             |       +------------+
+             |            |
+             +-----+------+
+                   |
+                   v
+          +----------------------+
+          |   Terminal Output    |
+          +----------------------+
+                   |
+                   v
+          +----------------------+
+          | Conversation History |
+          +----------------------+
+```
+
+### 4.3 Data Generation Architecture
+
+GattoCode juga menyertakan pipeline persiapan data yang terpisah.
+
+```text
++---------------------+
+|  generate_data.sh   |
+| Generate Sample Data|
++---------------------+
+          |
+          v
++---------------------+
+|  enrich_database.sh |
+| Enrich Academic Data|
++---------------------+
+          |
+          v
++---------------------+
+|   verify_data.sh    |
+| Validate Data       |
++---------------------+
+          |
+          v
++---------------------+
+| University Database |
+| Generated Datasets  |
++---------------------+
+          |
+          v
++---------------------+
+|    GattoCode Core   |
++---------------------+
+```
+
+Pipeline pembuatan data berjalan independen dari proses runtime chatbot. Pipeline ini menyiapkan dan memvalidasi dataset yang kemudian digunakan oleh mesin pencari.
+
+---
+
+## 5. DIRECTORY STRUCTURE
+
+Proyek ini diorganisasi ke dalam beberapa direktori, masing-masing bertanggung jawab atas bagian aplikasi yang berbeda.
+
+```text
+gattocode/
+│
+├── README.md
+├── gattocode.sh
+├── gattocode_prototype.sh
+│
+├── bot_data/
+│   ├── gattocode_core.sh
+│   ├── data_engine.awk
+│   ├── faq_engine.awk
+│   ├── kamus_sinonim.txt
+│   └── percakapan.txt
+│
+├── Meowford_University/
+│   ├── AUDIT_KELENGKAPAN_MATA_KULIAH.txt
+│   │
+│   └── DATABASE/
+│       ├── DIREKTORI_FAKULTAS_DAN_PROGRAM_STUDI.csv
+│       ├── STATISTIK_MAHASISWA_DAN_PRODI.csv
+│       ├── TARIF_SPP_SEMUA_PROGRAM_STUDI.csv
+│       ├── DOSEN_PER_PRODI.csv
+│       ├── KURIKULUM_MATA_KULIAH_PER_PRODI.csv
+│       ├── JADWAL_KULIAH_PER_PRODI_PER_SEMESTER.csv
+│       ├── UKM_MEOWFORD.txt
+│       ├── FAQ KRS.txt
+│       ├── FAQ beasiswa.txt
+│       └── ...
+│
+├── meowford_generator/
+│   ├── generate_data.sh
+│   ├── enrich_database.sh
+│   ├── verify_data.sh
+│   ├── rekap_statistik.sh
+│   ├── sinkronkan_database.sh
+│   ├── test_reproducibility.sh
+│   ├── katalog_topik_prodi.txt
+│   │
+│   └── data/
+│       ├── prodi.txt
+│       ├── matakuliah.txt
+│       ├── mahasiswa.txt
+│       ├── nilai.txt
+│       └── ips.txt
+│
+├── assets/
+│   └── logo.png
+│
+├── bg/
+│   └── menu.gif
+│
+├── history/
+│   └── chat.tsv
+│
+├── tests/
+│   ├── uji_faq.sh
+│   ├── kasus_pertanyaan.txt
+│   └── kasus_data.txt
+│
+└── .gitignore
+```
+
+### 5.1 Main Application
+
+| File | Deskripsi |
+|---|---|
+| `gattocode.sh` | Launcher utama aplikasi. Menangani antarmuka terminal, navigasi menu, interaksi pengguna, dan tampilan jawaban. |
+| `gattocode_prototype.sh` | Versi prototipe aplikasi yang menggunakan logika pemrosesan inti yang sama. |
+
+### 5.2 Bot Data
+
+Direktori `bot_data/` berisi komponen inti chatbot.
+
+| File | Deskripsi |
+|---|---|
+| `gattocode_core.sh` | Logika aplikasi pusat, konfigurasi database, perutean pertanyaan, penanganan jawaban, dan integrasi Groq API. |
+| `data_engine.awk` | Memproses dan mencari data akademik terstruktur yang tersimpan dalam file CSV. |
+| `faq_engine.awk` | Melakukan pencarian berbasis kata kunci dari sumber FAQ berbasis teks. |
+| `kamus_sinonim.txt` | Berisi pemetaan sinonim yang digunakan saat normalisasi pertanyaan. |
+| `percakapan.txt` | Menyediakan data referensi percakapan dan FAQ tambahan. |
+
+### 5.3 Meowford University Database
+
+Direktori `Meowford_University/DATABASE/` berisi basis pengetahuan yang digunakan oleh GattoCode.
+
+Direktori ini mencakup dataset terstruktur dan informasi berbasis teks mengenai:
+
+- Profil universitas dan fakultas.
+- Program studi dan statistik akademik.
+- Data mahasiswa dan status akademik.
+- Biaya kuliah dan biaya akademik lainnya.
+- Informasi dosen dan tanggung jawab akademik.
+- Kurikulum mata kuliah dan jadwal kuliah.
+- Jalur penerimaan dan kuota pendaftaran.
+- Kalender akademik.
+- Beasiswa dan layanan akademik.
+- Organisasi mahasiswa dan kegiatan ekstrakurikuler.
+- Administrasi akademik dan kontak universitas.
+
+Database menggunakan format CSV dan TXT untuk mengorganisasi informasi sesuai kegunaannya.
+
+`AUDIT_KELENGKAPAN_MATA_KULIAH.txt` adalah laporan audit pendukung yang terletak di luar direktori database runtime.
+
+### 5.4 Meowford Generator
+
+Direktori `meowford_generator/` berisi utilitas untuk membuat, memperkaya, dan memvalidasi dataset akademik.
+
+| File | Deskripsi |
+|---|---|
+| `generate_data.sh` | Membuat dataset contoh mahasiswa, mata kuliah, nilai, dan akademik. |
+| `enrich_database.sh` | Membuat dataset akademik tambahan dan memperkaya catatan database yang ada. |
+| `verify_data.sh` | Memvalidasi struktur dan konsistensi dataset. |
+| `rekap_statistik.sh` | Menghasilkan ringkasan statistik dari dataset yang dibuat. |
+| `sinkronkan_database.sh` | Mengoordinasikan seluruh pipeline pembuatan, pengayaan, dan verifikasi data. |
+| `test_reproducibility.sh` | Menguji reproduktibilitas proses pembuatan data. |
+| `katalog_topik_prodi.txt` | Menyediakan topik referensi program studi selama pengayaan data. |
+
+**Catatan:** Direktori `meowford_generator/data/` dikecualikan oleh `.gitignore`. Isinya harus dibuat secara lokal setelah repositori di-clone.
+
+### 5.5 Assets, History, and Tests
+
+| Direktori | Deskripsi |
+|---|---|
+| `assets/` | Menyimpan logo aplikasi dan aset visual. |
+| `bg/` | Berisi gambar latar yang digunakan pada tampilan terminal. |
+| `history/` | Menyimpan riwayat percakapan lokal dalam format TSV. |
+| `tests/` | Berisi skrip dan kasus uji otomatis untuk FAQ dan data terstruktur. |
+
+---
+
+## 6. HOW IT WORKS
+
+GattoCode memproses pertanyaan pengguna melalui pipeline pencarian informasi lokal.
+
+Alih-alih bergantung sepenuhnya pada model AI eksternal, aplikasi ini mencari informasi yang relevan di basis pengetahuan lokalnya.
+
+### 6.1 Query Processing Flow
+
+Urutan umum pemrosesan pertanyaan adalah sebagai berikut:
+
+1. **User Input**
+
+   Pengguna memasukkan pertanyaan melalui antarmuka terminal interaktif yang disediakan oleh `gattocode.sh`.
+
+2. **Core Processing**
+
+   Input diteruskan ke `gattocode_core.sh`, yang mengoordinasikan logika pemrosesan aplikasi.
+
+3. **Query Routing**
+
+   Mesin inti menentukan sumber pencarian mana yang harus menangani pertanyaan.
+
+4. **Data Retrieval**
+
+   Bergantung pada pertanyaannya, sistem menggunakan `data_engine.awk` atau `faq_engine.awk` untuk mencari file database yang relevan.
+
+5. **Response Processing**
+
+   Informasi yang ditemukan diproses dan diteruskan ke mode jawaban yang dipilih.
+
+6. **Response Display**
+
+   GattoCode menampilkan jawaban yang dihasilkan di terminal.
+
+7. **Conversation Storage**
+
+   Percakapan disimpan secara lokal di `history/chat.tsv`.
+
+### 6.2 Local Information Retrieval
+
+GattoCode menggunakan dua mesin pencari utama.
+
+**A. Structured Data Engine**
+
+`data_engine.awk` menangani pertanyaan yang membutuhkan informasi akademik terstruktur.
+
+Mesin ini membaca file CSV dan mencari record-nya menggunakan header kolom dan kondisi pencocokan.
+
+Contoh informasi yang didukung antara lain:
+
+- Direktori program studi.
+- Statistik mahasiswa.
+- Biaya kuliah.
+- Informasi dosen.
+- Kurikulum mata kuliah.
+- Jadwal kuliah.
+- Kontak akademik.
+- Kuota penerimaan.
+
+**B. FAQ Search Engine**
+
+`faq_engine.awk` menangani pertanyaan yang berbasis sumber pengetahuan berupa teks.
+
+Proses pencariannya meliputi:
+
+- Normalisasi pertanyaan.
+- Normalisasi huruf besar/kecil.
+- Penanganan sinonim dan singkatan.
+- Normalisasi bentuk kata.
+- Koreksi salah ketik menggunakan edit distance.
+- Pembobotan kata kunci dan penilaian relevansi.
+- Deteksi pertanyaan majemuk.
+- Saran pertanyaan yang relevan ketika jawaban yang tepat tidak dapat ditentukan.
+
+### 6.3 Retrieval Priority and Routing
+
+Mesin inti menentukan jalur pencarian yang sesuai.
+
+Untuk pertanyaan data terstruktur secara umum, Data Engine dicari terlebih dahulu. Jika tidak menghasilkan hasil yang dapat digunakan, FAQ Engine digunakan sebagai cadangan.
+
+Kategori pertanyaan tertentu, termasuk UKM, PKKMB, dan organisasi mahasiswa, diarahkan langsung ke sumber FAQ yang ditentukan.
+
+Perutean ini membantu memastikan pertanyaan dijawab menggunakan sumber pengetahuan yang tepat.
+
+### 6.4 Response Modes
+
+GattoCode menyediakan dua mode jawaban.
+
+| Fitur | Standard Mode | Pro Mode |
+|---|---|---|
+| Pencarian database lokal | Ya | Ya |
+| Integrasi AI eksternal | Tidak | Ya |
+| Pembuatan jawaban | Hasil pencarian lokal | Groq AI |
+| API key diperlukan | Tidak | Ya |
+| Koneksi internet | Tidak diperlukan untuk pencarian lokal | Diperlukan |
+
+**Standard Mode**
+
+Standard Mode mengembalikan jawaban langsung dari mesin pencari lokal.
+
+Mode ini tidak memerlukan layanan AI eksternal maupun API key.
+
+**Pro Mode**
+
+Pro Mode mengintegrasikan Groq API untuk menghasilkan jawaban percakapan yang lebih fleksibel.
+
+Aplikasi terlebih dahulu mengambil informasi database yang relevan, lalu memberikan informasi tersebut sebagai konteks kepada model AI.
+
+Pendekatan ini memungkinkan model AI menyusun jawaban berdasarkan basis pengetahuan lokal proyek.
+
+Pro Mode memerlukan Groq API key yang valid, cURL, jq, dan koneksi internet.
+
+### 6.5 Conversation History
+
+GattoCode menyimpan percakapan secara lokal di:
+
+```text
+history/chat.tsv
+```
+
+Setiap record berisi:
+
+- Waktu percakapan.
+- Pertanyaan pengguna.
+- Jawaban GattoCode.
+
+Riwayat dapat diakses melalui menu aplikasi.
+
+---
+
+## 7. REQUIREMENTS
+
+Sebelum menginstal GattoCode, pastikan persyaratan berikut tersedia.
+
+### 7.1 Operating Environment
+
+- Lingkungan GNU/Linux.
+- Ubuntu adalah lingkungan yang direkomendasikan.
+- Windows Subsystem for Linux (WSL) dengan Ubuntu juga dapat digunakan.
+
+### 7.2 Required Dependencies
+
+| Dependensi | Persyaratan | Kegunaan |
+|---|---|---|
+| Bash | Versi 4.3 atau lebih baru | Runtime aplikasi utama |
+| AWK | Implementasi yang kompatibel dengan POSIX | Pencarian dan pemrosesan data |
+| GNU Coreutils | Wajib | Utilitas file dan teks |
+| sed | Wajib | Pemrosesan teks |
+| tput | Wajib | Kontrol terminal |
+| Chafa | Opsional | Rendering gambar di terminal |
+| cURL | Pro Mode | Permintaan HTTP ke Groq API |
+| jq | Pro Mode | Pemrosesan JSON |
+| Git | Instalasi dari repositori | Cloning repositori |
+
+Chafa bersifat opsional untuk fungsi chatbot. Tanpa Chafa, GattoCode tetap dapat berjalan, tetapi rendering gambar di terminal tidak akan tersedia.
+
+cURL dan jq hanya diperlukan saat menggunakan Pro Mode.
+
+---
+
+## 8. INSTALLATION
+
+Ikuti langkah-langkah berikut untuk menginstal dan menjalankan GattoCode di Ubuntu Linux.
+
+### 8.1 Install System Dependencies
+
+Perbarui daftar paket:
+
+```bash
+sudo apt update
+```
+
+Instal paket yang diperlukan:
+
+```bash
+sudo apt install -y \
+    bash \
+    gawk \
+    coreutils \
+    sed \
+    grep \
+    util-linux \
+    ncurses-bin \
+    git
+```
+
+Instal Chafa untuk grafik terminal:
+
+```bash
+sudo apt install -y chafa
+```
+
+Untuk Pro Mode, instal cURL dan jq:
+
+```bash
+sudo apt install -y curl jq
+```
+
+### 8.2 Clone the Repository
+
+Setelah proyek dipublikasikan ke GitHub, clone repositori:
+
+```bash
+git clone https://github.com/icyHollow2627/gattocode.git
+```
+
+Ganti `YOUR_USERNAME` dan `YOUR_REPOSITORY` dengan akun GitHub dan nama repositori yang sebenarnya.
+
+Masuk ke direktori proyek:
+
+```bash
+cd YOUR_REPOSITORY
+```
+
+### 8.3 Generate the Sample Datasets
+
+GattoCode membutuhkan dataset yang dihasilkan di dalam:
+
+```text
+meowford_generator/data/
+```
+
+Direktori ini dikecualikan dari Git melalui `.gitignore`.
+
+Setelah meng-clone repositori, jalankan skrip sinkronisasi database:
+
+```bash
+bash meowford_generator/sinkronkan_database.sh
+```
+
+Secara default, skrip ini:
+
+1. Membuat 50.000 record mahasiswa contoh menggunakan seed `42`.
+2. Memperkaya database universitas.
+3. Memverifikasi dataset yang dihasilkan.
+4. Memeriksa file database aplikasi yang diperlukan.
+5. Menjalankan pengujian pencarian FAQ dan data.
+
+Skrip ini juga dapat menerima argumen kustom:
+
+```bash
+bash meowford_generator/sinkronkan_database.sh 50000 42
+```
+
+Argumen pertama menentukan jumlah mahasiswa contoh, sedangkan argumen kedua menentukan random seed.
+
+### 8.4 Check Database Availability
+
+Jalankan perintah verifikasi database:
+
+```bash
+bash gattocode.sh --cek-db
+```
+
+Perintah ini memeriksa file database yang diperlukan dan melakukan pengecekan konsistensi.
+
+### 8.5 Make the Main Script Executable
+
+```bash
+chmod +x gattocode.sh
+```
+
+GattoCode kini siap dijalankan.
+
+---
+
+## 9. CONFIGURATION
+
+### 9.1 Groq API Configuration
+
+Pro Mode memerlukan Groq API key yang valid.
+
+Buat direktori konfigurasi aplikasi:
+
+```bash
+mkdir -p ~/.config/gattocode
+```
+
+Buat file environment:
+
+```bash
+nano ~/.config/gattocode/groq.env
+```
+
+Tambahkan konfigurasi berikut:
+
+```bash
+export GROQ_API_KEY="YOUR_GROQ_API_KEY"
+```
+
+Ganti `YOUR_GROQ_API_KEY` dengan API key Anda yang sebenarnya.
+
+Simpan file dan batasi izin aksesnya:
+
+```bash
+chmod 600 ~/.config/gattocode/groq.env
+```
+
+Aplikasi memuat konfigurasi ini saat Pro Mode diaktifkan.
+
+**Peringatan Keamanan:** Jangan pernah meng-commit Groq API key atau file konfigurasi `groq.env` ke repositori publik.
+
+### 9.2 Terminal Customization
+
+GattoCode menggunakan Chafa untuk merender logo dan aset visualnya di dalam terminal.
+
+Aplikasi mendukung variabel lingkungan untuk menyesuaikan rendering logo:
+
+| Variabel | Deskripsi | Default |
+|---|---|---|
+| `FONT_RATIO` | Mengatur rasio aspek karakter gambar | `0.40` |
+| `LOGO_SIZE` | Mengatur dimensi tampilan logo | `27x18` |
+| `TYPE_DELAY` | Mengatur kecepatan animasi pengetikan di terminal | `0.025` |
+
+Contoh:
+
+```bash
+FONT_RATIO=0.40 LOGO_SIZE=27x18 ./gattocode.sh
+```
+
+Kustomisasi visual tambahan, seperti gambar latar, pemilihan font, transparansi, dan warna tab, bergantung pada emulator terminal yang digunakan.
+
+Pengguna Windows Terminal dapat secara opsional membuat profil GattoCode tersendiri melalui `settings.json`.
+
+Kustomisasi ini tidak diperlukan untuk menjalankan GattoCode di Linux.
+
+---
+
+## 10. USAGE
+
+### 10.1 Start GattoCode
+
+Dari direktori proyek, jalankan:
+
+```bash
+./gattocode.sh
+```
+
+Atau:
+
+```bash
+bash gattocode.sh
+```
+
+Aplikasi akan menampilkan menu utama.
+
+### 10.2 Main Menu Navigation
+
+Menu utama menyediakan opsi berikut:
+
+| Menu | Deskripsi |
+|---|---|
+| Room Chat | Membuka sesi chatbot interaktif |
+| History Chat | Menampilkan percakapan yang tersimpan sebelumnya |
+| About GattoCode | Menampilkan informasi aplikasi |
+| Exit | Menutup aplikasi |
+
+Gunakan tombol panah untuk bernavigasi di menu dan tekan Enter untuk memilih opsi. Tombol angka juga dapat digunakan untuk memilih menu.
+
+### 10.3 Asking Questions
+
+Masuk ke menu Room Chat dan ketik pertanyaan Anda.
+
+Contoh pertanyaan:
+
+```text
+What is the academic calendar?
+```
+
+```text
+How much is the tuition fee for Computer Science?
+```
+
+```text
+What are the admission requirements?
+```
+
+```text
+How many active students are registered in the university?
+```
+
+```text
+What student organizations are available?
+```
+
+GattoCode akan mengambil informasi yang relevan dari database lokalnya dan menampilkan jawabannya.
+
+### 10.4 Chat Commands
+
+Perintah berikut tersedia selama sesi chat:
+
+| Perintah | Deskripsi |
+|---|---|
+| `/sumber` | Menampilkan referensi untuk jawaban terbaru yang ditemukan |
+| `/pro-on` | Mengaktifkan Pro Mode |
+| `/pro-off` | Menonaktifkan Pro Mode dan kembali ke Standard Mode |
+| `/keluar` | Keluar dari sesi chat saat ini |
+
+Pro Mode hanya dapat diaktifkan jika konfigurasi Groq API dan dependensi yang diperlukan tersedia.
+
+### 10.5 Command-Line Interface
+
+GattoCode juga mendukung operasi baris perintah non-interaktif.
+
+**Memeriksa ketersediaan database:**
+
+```bash
+bash gattocode.sh --cek-db
+```
+
+**Mencari informasi secara langsung:**
+
+```bash
+bash gattocode.sh --cari "What is KRS?"
+```
+
+Perintah-perintah ini memungkinkan developer memeriksa ketersediaan database dan menguji fungsi pencarian tanpa masuk ke menu interaktif.
+
+### 10.6 Run Automated Tests
+
+Untuk menjalankan rangkaian pengujian FAQ dan pencarian data:
+
+```bash
+bash tests/uji_faq.sh
+```
+
+Rangkaian pengujian ini memeriksa pencarian FAQ, variasi pertanyaan pengguna, kueri data terstruktur, dan integrasi antar sumber database.
+
+---
