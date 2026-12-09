@@ -1,0 +1,95 @@
+# Kasus uji mesin data (data_engine.awk lewat inti bot). Format sama: pertanyaan ||| teks yang harus ada.
+# --- tarif SPP, satu prodi per fakultas (nilai dibaca dari CSV) ---
+berapa spp teknik sipil ||| SPP 7 Rp18.000.000
+berapa spp manajemen ||| SPP 7 Rp15.000.000
+berapa spp ilmu hukum ||| SPP 7 Rp14.000.000
+berapa spp administrasi publik ||| SPP 7 Rp14.000.000
+berapa spp pendidikan dokter ||| SPP 7 Rp25.000.000
+berapa spp keperawatan ||| SPP 7 Rp19.000.000
+berapa spp pendidikan matematika ||| SPP 7 Rp13.000.000
+berapa spp agroteknologi ||| SPP 7 Rp16.000.000
+berapa spp matematika ||| SPP 7 Rp17.000.000
+berapa spp psikologi ||| SPP 7 Rp14.000.000
+berapa spp desain komunikasi visual ||| SPP 7 Rp17.000.000
+berapa spp manajemen informatika ||| SPP 7 Rp12.000.000
+# --- mata kuliah ---
+mata kuliah semester 3 teknik sipil ||| Struktur Baja
+prasyarat praktikum rekayasa jalan raya teknik sipil ||| MU0010504
+berapa sks skripsi ilmu hukum ||| semester 8
+mata kuliah ilmu hukum ||| 56 mata kuliah
+mata kuliah semester 8 magister teknik sipil ||| Tesis
+kurikulum semester 1 psikologi ||| Pengantar Psikologi Umum
+# --- biaya, profil, jalur, fasilitas ---
+biaya wisuda ilmu hukum ||| Rp900.000
+biaya praktikum farmasi ||| Rp1.000.000
+akreditasi farmasi ||| akreditasi Baik
+gelar lulusan farmasi ||| S.Farm
+masa studi magister hukum ||| 4 semester
+kuota jpm psikologi ||| kuota 84
+calon tidak mendaftar jalur manapun psikologi ||| 27 orang
+laboratorium gizi ||| Laboratorium Ilmu Gizi
+# --- kalender per jenjang ---
+jadwal uas s2 ||| 4 Januari 2027
+jadwal uas d3 ||| 28 Desember 2026
+# --- kontak ---
+email prodi teknik sipil ||| ft01@meowford.ac.id
+email fakultas teknik ||| akademik.ft@meowford.ac.id
+# --- jumlah mahasiswa ---
+berapa jumlah mahasiswa ||| 50.000
+jumlah mahasiswa aktif semester 10 teknik sipil ||| semester aktif ke-10
+jumlah mahasiswa per angkatan farmasi ||| 2026: 70
+# --- kriteria status ---
+kriteria status terminal kuliah ||| 463
+kriteria calon mahasiswa ||| di luar 50.000
+cek nim 202200001001 ||| Maya Anwar
+# --- dipindah dari kasus_pertanyaan.txt: dijawab data_engine lewat jalur produksi ---
+berapa mahasiswa cuti akademik ||| 1.291
+# --- profil universitas (master profil, bagian 1 dan 18-19): tidak boleh masuk handler JFA ---
+profil MU ||| Meowford University (MU)
+profil Meowford University ||| Meowford University (MU)
+profil lengkap MU ||| Profil singkat Meowford University
+profil lengkap meowford university ||| Profil singkat Meowford University
+informasi lengkap universitas ||| Profil singkat Meowford University
+alamat MU ||| Jalan Cendekia Utama
+alamat kampus MU ||| Jalan Cendekia Utama
+koordinat kampus ||| 5.144000
+luas kampus MU ||| 42,5 hektare
+inventaris gedung MU ||| Gedung Rektorat
+pusat penelitian MU ||| LPPM
+dokumen institusi MU ||| Statuta
+visi MU ||| Menjadi universitas unggul
+misi MU ||| Menyelenggarakan pendidikan tinggi
+# --- fasilitas kampus ---
+Apa saja fasilitas MU? ||| Inventaris zona dan gedung kampus
+Bagaimana layanan Perpustakaan Pusat? ||| peminjaman dan pengembalian buku
+Di mana lokasi asrama? ||| Zona Hunian
+Berapa kapasitas asrama mahasiswa? ||| 600 penghuni
+Apakah tersedia klinik kampus? ||| Klinik Pratama MU
+Di mana lokasi kantin? ||| Kantin Utama
+Apa saja sarana olahraga universitas? ||| GOR Bulu Tangkis
+Apa saja pusat riset MU? ||| Pusat Riset Kecerdasan Buatan
+# --- penerimaan mahasiswa baru ---
+Bagaimana cara mendaftar mahasiswa baru? ||| Portal PMB
+Apa saja dokumen yang dibutuhkan mahasiswa baru? ||| kartu identitas
+Apa saja dokumen yang dibutuhkan untuk daftar ulang? ||| kartu identitas
+Bagaimana prosedur daftar ulang? ||| Portal PMB
+Bagaimana cara membayar daftar ulang? ||| kode tagihan
+Bagaimana proses verifikasi berkas pmb? ||| Petugas Admisi
+Apa yang dilakukan jika dokumen ditolak? ||| Petugas Admisi
+Bagaimana cara mengaktifkan akun mahasiswa baru? ||| aktivasi akun
+# --- JFA: handler JFA tetap menjawab konteks jabatan fungsional ---
+kelengkapan JFA dosen ||| Kelengkapan JFA
+jumlah dosen belum lengkap JFA ||| Kelengkapan JFA
+riwayat jabatan fungsional dosen ||| riwayat JFA
+distribusi jabatan fungsional ||| Distribusi jabatan fungsional
+# --- dataset dosen & kelas (dihubungkan lewat answer_ops di data_engine.awk) ---
+kebutuhan dosen teknik informatika ||| dosen eksisting
+berapa beban kerja dosen teknik informatika ||| rata-rata total beban
+audit beban dosen ||| Dosen di luar batas kapasitas
+daftar penelitian dosen fakultas teknik ||| 166 penugasan peneliti
+siapa dosen pembimbing akademik teknik informatika ||| kelompok bimbingan
+berapa kelas paralel teknik informatika ||| 56 mata kuliah dibuka
+penugasan mengajar teknik informatika ||| dosen pengampu
+berapa sks penelitian target guru besar ||| Guru Besar: pendidikan minimum
+riwayat jabatan fungsional dosen ||| 1.970 catatan riwayat
+kelengkapan JFA dosen teknik informatika ||| Kesesuaian pendidikan

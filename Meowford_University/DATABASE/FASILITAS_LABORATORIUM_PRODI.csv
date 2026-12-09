@@ -1,0 +1,220 @@
+kode_prodi,nama_program_studi,jenis_fasilitas,nama_fasilitas,gedung,kapasitas_orang,sumber_data
+FT01,Teknik Sipil,Laboratorium,Laboratorium Mekanika Tanah,Gedung FT,20,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT01,Teknik Sipil,Laboratorium,Laboratorium Beton dan Bahan,Gedung FT,35,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT01,Teknik Sipil,Laboratorium,Laboratorium Hidrolika,Gedung FT,90,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT02,Teknik Mesin,Laboratorium,Laboratorium Proses Produksi,Gedung FT,105,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT02,Teknik Mesin,Laboratorium,Laboratorium Konversi Energi,Gedung FT,65,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT02,Teknik Mesin,Laboratorium,Laboratorium Metrologi,Gedung FT,25,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT03,Teknik Industri,Laboratorium,Laboratorium Ergonomi,Gedung FT,25,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT03,Teknik Industri,Laboratorium,Laboratorium Sistem Produksi,Gedung FT,120,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT03,Teknik Industri,Laboratorium,Laboratorium Kualitas,Gedung FT,55,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT04,Teknik Kimia,Laboratorium,Laboratorium Proses Kimia,Gedung FT,95,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT04,Teknik Kimia,Laboratorium,Laboratorium Analisis Instrumen,Gedung FT,35,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT04,Teknik Kimia,Laboratorium,Laboratorium Pilot Plant,Gedung FT,20,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT05,Arsitektur,Studio,Studio Perancangan,Gedung FT,30,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT05,Arsitektur,Laboratorium,Laboratorium Maket,Gedung FT,30,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT05,Arsitektur,Laboratorium,Laboratorium Fisika Bangunan,Gedung FT,70,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT06,Teknik Elektro,Laboratorium,Laboratorium Teknik Tenaga,Gedung FT,20,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT06,Teknik Elektro,Laboratorium,Laboratorium Elektronika,Gedung FT,75,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT06,Teknik Elektro,Laboratorium,Laboratorium Telekomunikasi,Gedung FT,110,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT07,Teknik Informatika,Laboratorium,Laboratorium Pemrograman,Gedung FT,110,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT07,Teknik Informatika,Laboratorium,Laboratorium Jaringan Komputer,Gedung FT,50,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT07,Teknik Informatika,Laboratorium,Laboratorium Kecerdasan Buatan,Gedung FT,50,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT08,Sistem Informasi,Laboratorium,Laboratorium Basis Data,Gedung FT,105,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT08,Sistem Informasi,Laboratorium,Laboratorium Rekayasa Sistem,Gedung FT,110,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT08,Sistem Informasi,Laboratorium,Laboratorium Kecerdasan Bisnis,Gedung FT,110,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT09,Teknik Material,Laboratorium,Laboratorium Karakterisasi,Gedung FT,35,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT09,Teknik Material,Laboratorium,Laboratorium Metalurgi,Gedung FT,95,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT09,Teknik Material,Laboratorium,Laboratorium Material Maju,Gedung FT,100,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT10,Teknik Logistik,Laboratorium,Laboratorium Pergudangan,Gedung FT,65,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT10,Teknik Logistik,Laboratorium,Laboratorium Transportasi,Gedung FT,60,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT10,Teknik Logistik,Laboratorium,Laboratorium Analitik Logistik,Gedung FT,110,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT11,Magister Teknik Sipil,Laboratorium,Laboratorium Struktur dan Material,Gedung FT,70,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT11,Magister Teknik Sipil,Laboratorium,Laboratorium Geoteknik,Gedung FT,50,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT11,Magister Teknik Sipil,Fasilitas Pendukung,Ruang Riset Pascasarjana Teknik,Gedung FT,70,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT12,Magister Teknologi Informasi,Laboratorium,Laboratorium Kecerdasan Buatan,Gedung FT,70,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT12,Magister Teknologi Informasi,Laboratorium,Laboratorium Keamanan Siber,Gedung FT,20,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT12,Magister Teknologi Informasi,Fasilitas Pendukung,Ruang Riset Pascasarjana Teknik,Gedung FT,45,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT13,Doktor Ilmu Teknik,Laboratorium,Laboratorium Riset Terpadu Teknik,Gedung FT,115,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT13,Doktor Ilmu Teknik,Fasilitas Pendukung,Ruang Riset Doktoral,Gedung FT,90,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FT13,Doktor Ilmu Teknik,Fasilitas Pendukung,Pusat Data Riset,Gedung FT,20,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB01,Manajemen,Laboratorium,Laboratorium Manajemen,Gedung FEB,50,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB01,Manajemen,Fasilitas Pendukung,Ruang Praktik Bisnis Terpadu,Gedung FEB,80,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB01,Manajemen,Fasilitas Pendukung,Pusat Inkubator Bisnis,Gedung FEB,120,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB02,Akuntansi,Laboratorium,Laboratorium Akuntansi,Gedung FEB,90,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB02,Akuntansi,Laboratorium,Laboratorium Perpajakan,Gedung FEB,90,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB02,Akuntansi,Fasilitas Pendukung,Ruang Pasar Modal,Gedung FEB,95,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB03,Ekonomi Pembangunan,Laboratorium,Laboratorium Ekonometrika,Gedung FEB,65,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB03,Ekonomi Pembangunan,Fasilitas Pendukung,Ruang Data Ekonomi,Gedung FEB,55,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB03,Ekonomi Pembangunan,Fasilitas Pendukung,Pusat Studi Pembangunan,Gedung FEB,40,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB04,Bisnis Digital,Laboratorium,Laboratorium Bisnis Digital,Gedung FEB,115,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB04,Bisnis Digital,Studio,Studio Konten Digital,Gedung FEB,110,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB04,Bisnis Digital,Fasilitas Pendukung,Pusat Inkubator Startup,Gedung FEB,95,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB05,Magister Manajemen,Fasilitas Pendukung,Ruang Kelas Eksekutif,Gedung FEB,30,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB05,Magister Manajemen,Laboratorium,Laboratorium Manajemen Lanjut,Gedung FEB,20,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB05,Magister Manajemen,Fasilitas Pendukung,Pusat Studi Bisnis,Gedung FEB,60,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB06,Magister Akuntansi,Laboratorium,Laboratorium Akuntansi Lanjut,Gedung FEB,115,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB06,Magister Akuntansi,Fasilitas Pendukung,Ruang Riset Akuntansi,Gedung FEB,25,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB06,Magister Akuntansi,Fasilitas Pendukung,Pusat Data Keuangan,Gedung FEB,80,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB07,Doktor Ilmu Ekonomi,Laboratorium,Laboratorium Riset Ekonomi,Gedung FEB,85,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB07,Doktor Ilmu Ekonomi,Fasilitas Pendukung,Ruang Riset Doktoral,Gedung FEB,110,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FEB07,Doktor Ilmu Ekonomi,Fasilitas Pendukung,Pusat Data Ekonomi,Gedung FEB,85,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FH01,Ilmu Hukum,Fasilitas Pendukung,Ruang Peradilan Semu,Gedung FH,105,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FH01,Ilmu Hukum,Fasilitas Pendukung,Perpustakaan Hukum,Gedung FH,35,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FH01,Ilmu Hukum,Fasilitas Pendukung,Klinik Bantuan Hukum,Gedung FH,35,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FH02,Magister Hukum,Fasilitas Pendukung,Ruang Peradilan Semu Pascasarjana,Gedung FH,70,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FH02,Magister Hukum,Fasilitas Pendukung,Perpustakaan Hukum,Gedung FH,30,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FH02,Magister Hukum,Fasilitas Pendukung,Pusat Kajian Hukum,Gedung FH,105,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FH03,Doktor Ilmu Hukum,Fasilitas Pendukung,Ruang Riset Doktoral,Gedung FH,30,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FH03,Doktor Ilmu Hukum,Fasilitas Pendukung,Perpustakaan Hukum,Gedung FH,25,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FH03,Doktor Ilmu Hukum,Fasilitas Pendukung,Pusat Kajian Hukum,Gedung FH,100,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FISIP01,Administrasi Publik,Laboratorium,Laboratorium Administrasi Publik,Gedung FISIP,70,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FISIP01,Administrasi Publik,Fasilitas Pendukung,Ruang Analisis Kebijakan,Gedung FISIP,110,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FISIP01,Administrasi Publik,Fasilitas Pendukung,Pusat Layanan Publik Terpadu,Gedung FISIP,105,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FISIP02,Ilmu Komunikasi,Studio,Studio Televisi,Gedung FISIP,35,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FISIP02,Ilmu Komunikasi,Studio,Studio Radio,Gedung FISIP,30,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FISIP02,Ilmu Komunikasi,Laboratorium,Laboratorium Multimedia,Gedung FISIP,40,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FISIP03,Ilmu Politik,Laboratorium,Laboratorium Politik,Gedung FISIP,120,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FISIP03,Ilmu Politik,Fasilitas Pendukung,Ruang Debat dan Diskusi,Gedung FISIP,65,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FISIP03,Ilmu Politik,Fasilitas Pendukung,Pusat Survei dan Opini,Gedung FISIP,105,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FISIP04,Sosiologi,Laboratorium,Laboratorium Sosial,Gedung FISIP,35,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FISIP04,Sosiologi,Fasilitas Pendukung,Ruang Studi Lapangan,Gedung FISIP,60,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FISIP04,Sosiologi,Fasilitas Pendukung,Pusat Data Sosial,Gedung FISIP,55,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FISIP05,Hubungan Internasional,Laboratorium,Laboratorium Diplomasi,Gedung FISIP,35,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FISIP05,Hubungan Internasional,Fasilitas Pendukung,Ruang Sidang Model PBB,Gedung FISIP,120,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FISIP05,Hubungan Internasional,Fasilitas Pendukung,Pusat Studi Kawasan,Gedung FISIP,45,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FISIP06,Magister Administrasi Publik,Fasilitas Pendukung,Ruang Analisis Kebijakan,Gedung FISIP,20,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FISIP06,Magister Administrasi Publik,Laboratorium,Laboratorium Administrasi Publik Lanjut,Gedung FISIP,115,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FISIP06,Magister Administrasi Publik,Fasilitas Pendukung,Pusat Kajian Pemerintahan,Gedung FISIP,105,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FK01,Pendidikan Dokter,Laboratorium,Laboratorium Anatomi,Gedung FK,20,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FK01,Pendidikan Dokter,Laboratorium,Laboratorium Keterampilan Klinik,Gedung FK,70,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FK01,Pendidikan Dokter,Laboratorium,Laboratorium Histologi dan Patologi,Gedung FK,20,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FK02,Profesi Dokter,Rumah Sakit Jejaring,Rumah Sakit Pendidikan Utama,Gedung FK,90,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FK02,Profesi Dokter,Laboratorium,Laboratorium Keterampilan Klinik Lanjut,Gedung FK,90,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FK02,Profesi Dokter,Fasilitas Pendukung,Pusat Latihan Pasien Model,Gedung FK,55,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FK03,Magister Ilmu Biomedis,Laboratorium,Laboratorium Biologi Molekuler,Gedung FK,55,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FK03,Magister Ilmu Biomedis,Laboratorium,Laboratorium Imunologi,Gedung FK,30,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FK03,Magister Ilmu Biomedis,Laboratorium,Laboratorium Kultur Sel,Gedung FK,35,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES01,Keperawatan,Laboratorium,Laboratorium Keterampilan Keperawatan,Gedung FIKES,35,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES01,Keperawatan,Laboratorium,Laboratorium Keperawatan Maternitas,Gedung FIKES,45,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES01,Keperawatan,Fasilitas Pendukung,Ruang Praktik Klinik Terpadu,Gedung FIKES,70,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES02,Kebidanan,Laboratorium,Laboratorium Asuhan Kebidanan,Gedung FIKES,115,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES02,Kebidanan,Laboratorium,Laboratorium Keterampilan Persalinan,Gedung FIKES,55,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES02,Kebidanan,Fasilitas Pendukung,Ruang Praktik Klinik Terpadu,Gedung FIKES,60,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES03,Kesehatan Masyarakat,Laboratorium,Laboratorium Kesehatan Lingkungan,Gedung FIKES,100,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES03,Kesehatan Masyarakat,Laboratorium,Laboratorium Promosi Kesehatan,Gedung FIKES,35,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES03,Kesehatan Masyarakat,Laboratorium,Laboratorium Epidemiologi,Gedung FIKES,80,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES04,Gizi,Laboratorium,Laboratorium Ilmu Gizi,Gedung FIKES,55,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES04,Gizi,Laboratorium,Laboratorium Teknologi Pangan,Gedung FIKES,105,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES04,Gizi,Laboratorium,Laboratorium Penyelenggaraan Makanan,Gedung FIKES,30,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES05,Farmasi,Laboratorium,Laboratorium Farmasetika,Gedung FIKES,65,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES05,Farmasi,Laboratorium,Laboratorium Kimia Farmasi,Gedung FIKES,70,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES05,Farmasi,Laboratorium,Laboratorium Teknologi Sediaan,Gedung FIKES,40,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES06,Profesi Ners,Laboratorium,Laboratorium Keterampilan Profesi Ners,Gedung FIKES,80,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES06,Profesi Ners,Rumah Sakit Jejaring,Rumah Sakit Jejaring,Gedung FIKES,25,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES06,Profesi Ners,Fasilitas Pendukung,Ruang Praktik Klinik Terpadu,Gedung FIKES,105,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES07,Profesi Bidan,Laboratorium,Laboratorium Keterampilan Profesi Bidan,Gedung FIKES,75,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES07,Profesi Bidan,Rumah Sakit Jejaring,Rumah Sakit Jejaring,Gedung FIKES,50,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES07,Profesi Bidan,Fasilitas Pendukung,Ruang Praktik Klinik Terpadu,Gedung FIKES,95,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES08,Magister Kesehatan Masyarakat,Laboratorium,Laboratorium Epidemiologi Lanjut,Gedung FIKES,35,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES08,Magister Kesehatan Masyarakat,Fasilitas Pendukung,Ruang Analisis Data Kesehatan,Gedung FIKES,110,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FIKES08,Magister Kesehatan Masyarakat,Fasilitas Pendukung,Pusat Kajian Kesehatan Masyarakat,Gedung FIKES,55,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP01,Pendidikan Matematika,Laboratorium,Laboratorium Pembelajaran Matematika,Gedung FKIP,80,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP01,Pendidikan Matematika,Fasilitas Pendukung,Ruang Praktik Mengajar,Gedung FKIP,20,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP01,Pendidikan Matematika,Laboratorium,Laboratorium Komputer Pendidikan,Gedung FKIP,20,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP02,Pendidikan Bahasa Inggris,Laboratorium,Laboratorium Bahasa,Gedung FKIP,115,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP02,Pendidikan Bahasa Inggris,Fasilitas Pendukung,Ruang Praktik Mengajar,Gedung FKIP,30,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP02,Pendidikan Bahasa Inggris,Fasilitas Pendukung,Pusat Layanan Uji Kemampuan Bahasa,Gedung FKIP,45,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP03,Pendidikan Bahasa Indonesia,Laboratorium,Laboratorium Bahasa,Gedung FKIP,105,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP03,Pendidikan Bahasa Indonesia,Fasilitas Pendukung,Ruang Praktik Mengajar,Gedung FKIP,40,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP03,Pendidikan Bahasa Indonesia,Fasilitas Pendukung,Sudut Baca dan Sastra,Gedung FKIP,65,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP04,Pendidikan Biologi,Laboratorium,Laboratorium Biologi,Gedung FKIP,45,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP04,Pendidikan Biologi,Lapangan dan Unit Produksi,Kebun Biologi,Gedung FKIP,120,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP04,Pendidikan Biologi,Fasilitas Pendukung,Ruang Praktik Mengajar,Gedung FKIP,50,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP05,Pendidikan Guru Sekolah Dasar,Laboratorium,Laboratorium Micro Teaching,Gedung FKIP,55,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP05,Pendidikan Guru Sekolah Dasar,Fasilitas Pendukung,Ruang Praktik Mengajar,Gedung FKIP,60,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP05,Pendidikan Guru Sekolah Dasar,Fasilitas Pendukung,Sekolah Mitra,Gedung FKIP,80,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP06,Pendidikan Anak Usia Dini,Fasilitas Pendukung,Ruang Bermain Edukatif,Gedung FKIP,55,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP06,Pendidikan Anak Usia Dini,Laboratorium,Laboratorium Micro Teaching,Gedung FKIP,90,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP06,Pendidikan Anak Usia Dini,Fasilitas Pendukung,Lembaga PAUD Mitra,Gedung FKIP,60,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP07,Pendidikan Jasmani,Laboratorium,Laboratorium Fisiologi Olahraga,Gedung FKIP,50,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP07,Pendidikan Jasmani,Fasilitas Pendukung,Lapangan Olahraga Terpadu,Gedung FKIP,30,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP07,Pendidikan Jasmani,Fasilitas Pendukung,Gedung Senam,Gedung FKIP,85,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP08,Bimbingan dan Konseling,Fasilitas Pendukung,Ruang Konseling Individual,Gedung FKIP,70,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP08,Bimbingan dan Konseling,Fasilitas Pendukung,Ruang Konseling Kelompok,Gedung FKIP,95,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP08,Bimbingan dan Konseling,Laboratorium,Laboratorium Asesmen,Gedung FKIP,50,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP09,Magister Teknologi Pendidikan,Laboratorium,Laboratorium Multimedia Pembelajaran,Gedung FKIP,75,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP09,Magister Teknologi Pendidikan,Studio,Studio Produksi Media,Gedung FKIP,90,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP09,Magister Teknologi Pendidikan,Fasilitas Pendukung,Ruang Riset Pendidikan,Gedung FKIP,70,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP10,Magister Pendidikan Bahasa,Laboratorium,Laboratorium Bahasa Lanjut,Gedung FKIP,25,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP10,Magister Pendidikan Bahasa,Fasilitas Pendukung,Ruang Riset Pendidikan Bahasa,Gedung FKIP,45,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FKIP10,Magister Pendidikan Bahasa,Fasilitas Pendukung,Pusat Korpus Bahasa,Gedung FKIP,110,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA01,Agroteknologi,Lapangan dan Unit Produksi,Kebun Percobaan,Gedung FAPERTA,65,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA01,Agroteknologi,Laboratorium,Laboratorium Ilmu Tanah,Gedung FAPERTA,25,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA01,Agroteknologi,Laboratorium,Laboratorium Perlindungan Tanaman,Gedung FAPERTA,25,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA02,Agribisnis,Laboratorium,Laboratorium Agribisnis,Gedung FAPERTA,50,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA02,Agribisnis,Fasilitas Pendukung,Unit Usaha Tani,Gedung FAPERTA,115,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA02,Agribisnis,Fasilitas Pendukung,Pusat Data Pasar Pertanian,Gedung FAPERTA,60,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA03,Peternakan,Lapangan dan Unit Produksi,Kandang Percobaan,Gedung FAPERTA,40,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA03,Peternakan,Laboratorium,Laboratorium Nutrisi Ternak,Gedung FAPERTA,35,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA03,Peternakan,Laboratorium,Laboratorium Teknologi Hasil Ternak,Gedung FAPERTA,100,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA04,Budidaya Perairan,Lapangan dan Unit Produksi,Kolam Percobaan,Gedung FAPERTA,120,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA04,Budidaya Perairan,Laboratorium,Laboratorium Kualitas Air,Gedung FAPERTA,110,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA04,Budidaya Perairan,Lapangan dan Unit Produksi,Hatchery,Gedung FAPERTA,35,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA05,Ilmu Kelautan,Laboratorium,Laboratorium Oseanografi,Gedung FAPERTA,60,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA05,Ilmu Kelautan,Lapangan dan Unit Produksi,Kapal Riset Pesisir,Gedung FAPERTA,30,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA05,Ilmu Kelautan,Laboratorium,Laboratorium Pengindraan Jauh,Gedung FAPERTA,80,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA06,Kehutanan,Lapangan dan Unit Produksi,Hutan Pendidikan,Gedung FAPERTA,20,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA06,Kehutanan,Laboratorium,Laboratorium Dendrologi,Gedung FAPERTA,40,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA06,Kehutanan,Laboratorium,Laboratorium Hasil Hutan,Gedung FAPERTA,35,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA07,Magister Agribisnis,Laboratorium,Laboratorium Agribisnis Lanjut,Gedung FAPERTA,55,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA07,Magister Agribisnis,Fasilitas Pendukung,Ruang Riset Pertanian,Gedung FAPERTA,60,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FAPERTA07,Magister Agribisnis,Fasilitas Pendukung,Pusat Data Komoditas,Gedung FAPERTA,55,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST01,Matematika,Laboratorium,Laboratorium Komputasi Matematika,Gedung FST,45,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST01,Matematika,Fasilitas Pendukung,Ruang Diskusi Matematika,Gedung FST,95,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST01,Matematika,Fasilitas Pendukung,Pusat Layanan Pembelajaran Matematika,Gedung FST,30,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST02,Biologi,Laboratorium,Laboratorium Biologi Molekuler,Gedung FST,50,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST02,Biologi,Laboratorium,Laboratorium Mikrobiologi,Gedung FST,105,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST02,Biologi,Lapangan dan Unit Produksi,Kebun Koleksi Tumbuhan,Gedung FST,120,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST03,Kimia,Laboratorium,Laboratorium Kimia Dasar,Gedung FST,30,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST03,Kimia,Laboratorium,Laboratorium Instrumen,Gedung FST,40,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST03,Kimia,Laboratorium,Laboratorium Kimia Organik,Gedung FST,75,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST04,Fisika,Laboratorium,Laboratorium Fisika Dasar,Gedung FST,25,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST04,Fisika,Laboratorium,Laboratorium Fisika Lanjut,Gedung FST,65,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST04,Fisika,Laboratorium,Laboratorium Instrumentasi,Gedung FST,50,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST05,Statistika,Laboratorium,Laboratorium Komputasi Statistika,Gedung FST,70,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST05,Statistika,Laboratorium,Laboratorium Survei,Gedung FST,95,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST05,Statistika,Fasilitas Pendukung,Ruang Analisis Data,Gedung FST,70,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST06,Sains Data,Laboratorium,Laboratorium Sains Data,Gedung FST,90,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST06,Sains Data,Laboratorium,Laboratorium Komputasi Kinerja Tinggi,Gedung FST,25,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST06,Sains Data,Fasilitas Pendukung,Ruang Analisis Data,Gedung FST,60,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST07,Magister Sains Data,Laboratorium,Laboratorium Komputasi Kinerja Tinggi,Gedung FST,110,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST07,Magister Sains Data,Laboratorium,Laboratorium Kecerdasan Buatan Terapan,Gedung FST,75,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FST07,Magister Sains Data,Fasilitas Pendukung,Ruang Riset Pascasarjana Sains,Gedung FST,95,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FPSI01,Psikologi,Laboratorium,Laboratorium Psikologi Eksperimen,Gedung FPSI,25,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FPSI01,Psikologi,Laboratorium,Laboratorium Asesmen Psikologi,Gedung FPSI,90,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FPSI01,Psikologi,Fasilitas Pendukung,Ruang Konseling dan Observasi,Gedung FPSI,105,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FPSI02,Magister Psikologi,Laboratorium,Laboratorium Asesmen Lanjut,Gedung FPSI,100,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FPSI02,Magister Psikologi,Fasilitas Pendukung,Ruang Konseling dan Observasi,Gedung FPSI,115,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FPSI02,Magister Psikologi,Fasilitas Pendukung,Pusat Layanan Psikologi,Gedung FPSI,60,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FDKV01,Desain Komunikasi Visual,Studio,Studio Desain Grafis,Gedung FDKV,85,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FDKV01,Desain Komunikasi Visual,Studio,Studio Fotografi,Gedung FDKV,40,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FDKV01,Desain Komunikasi Visual,Laboratorium,Laboratorium Multimedia,Gedung FDKV,40,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FDKV02,Desain Produk,Studio,Studio Perancangan Produk,Gedung FDKV,75,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FDKV02,Desain Produk,Fasilitas Pendukung,Bengkel Prototipe,Gedung FDKV,100,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FDKV02,Desain Produk,Laboratorium,Laboratorium Material Desain,Gedung FDKV,45,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FDKV03,Film dan Televisi,Studio,Studio Film,Gedung FDKV,50,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FDKV03,Film dan Televisi,Fasilitas Pendukung,Ruang Penyuntingan,Gedung FDKV,70,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FDKV03,Film dan Televisi,Studio,Studio Rekam Suara,Gedung FDKV,45,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FV01,Manajemen Informatika,Laboratorium,Laboratorium Komputer,Gedung FV,30,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FV01,Manajemen Informatika,Laboratorium,Laboratorium Jaringan,Gedung FV,20,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FV01,Manajemen Informatika,Laboratorium,Laboratorium Basis Data,Gedung FV,65,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FV02,Akuntansi,Laboratorium,Laboratorium Akuntansi,Gedung FV,95,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FV02,Akuntansi,Laboratorium,Laboratorium Perpajakan,Gedung FV,105,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FV02,Akuntansi,Fasilitas Pendukung,Ruang Praktik Kantor,Gedung FV,55,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FV03,Teknologi Rekayasa Perangkat Lunak,Laboratorium,Laboratorium Rekayasa Perangkat Lunak,Gedung FV,75,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FV03,Teknologi Rekayasa Perangkat Lunak,Laboratorium,Laboratorium Pemrograman Mobile,Gedung FV,65,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FV03,Teknologi Rekayasa Perangkat Lunak,Fasilitas Pendukung,Ruang Pengembangan Produk,Gedung FV,65,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FV04,Akuntansi Sektor Publik,Laboratorium,Laboratorium Akuntansi Pemerintahan,Gedung FV,100,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FV04,Akuntansi Sektor Publik,Laboratorium,Laboratorium Sistem Informasi Keuangan,Gedung FV,115,INTERNAL MU - Fasilitas dan Laboratorium Program Studi
+FV04,Akuntansi Sektor Publik,Fasilitas Pendukung,Ruang Praktik Kantor,Gedung FV,105,INTERNAL MU - Fasilitas dan Laboratorium Program Studi

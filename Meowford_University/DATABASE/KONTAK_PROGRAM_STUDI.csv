@@ -1,0 +1,74 @@
+kode_prodi,nama_program_studi,kode_fakultas,email_program_studi,lokasi_layanan,jam_layanan,sumber_data
+FT01,Teknik Sipil,FT,ft01@meowford.ac.id,Sekretariat Program Studi Gedung FT,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FT02,Teknik Mesin,FT,ft02@meowford.ac.id,Sekretariat Program Studi Gedung FT,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FT03,Teknik Industri,FT,ft03@meowford.ac.id,Sekretariat Program Studi Gedung FT,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FT04,Teknik Kimia,FT,ft04@meowford.ac.id,Sekretariat Program Studi Gedung FT,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FT05,Arsitektur,FT,ft05@meowford.ac.id,Sekretariat Program Studi Gedung FT,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FT06,Teknik Elektro,FT,ft06@meowford.ac.id,Sekretariat Program Studi Gedung FT,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FT07,Teknik Informatika,FT,ft07@meowford.ac.id,Sekretariat Program Studi Gedung FT,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FT08,Sistem Informasi,FT,ft08@meowford.ac.id,Sekretariat Program Studi Gedung FT,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FT09,Teknik Material,FT,ft09@meowford.ac.id,Sekretariat Program Studi Gedung FT,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FT10,Teknik Logistik,FT,ft10@meowford.ac.id,Sekretariat Program Studi Gedung FT,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FT11,Magister Teknik Sipil,FT,ft11@meowford.ac.id,Sekretariat Program Studi Gedung FT,Senin sampai Jumat 09.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FT12,Magister Teknologi Informasi,FT,ft12@meowford.ac.id,Sekretariat Program Studi Gedung FT,Senin sampai Jumat 09.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FT13,Doktor Ilmu Teknik,FT,ft13@meowford.ac.id,Sekretariat Program Studi Gedung FT,Senin sampai Jumat 09.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FEB01,Manajemen,FEB,feb01@meowford.ac.id,Sekretariat Program Studi Gedung FEB,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FEB02,Akuntansi,FEB,feb02@meowford.ac.id,Sekretariat Program Studi Gedung FEB,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FEB03,Ekonomi Pembangunan,FEB,feb03@meowford.ac.id,Sekretariat Program Studi Gedung FEB,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FEB04,Bisnis Digital,FEB,feb04@meowford.ac.id,Sekretariat Program Studi Gedung FEB,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FEB05,Magister Manajemen,FEB,feb05@meowford.ac.id,Sekretariat Program Studi Gedung FEB,Senin sampai Jumat 09.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FEB06,Magister Akuntansi,FEB,feb06@meowford.ac.id,Sekretariat Program Studi Gedung FEB,Senin sampai Jumat 09.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FEB07,Doktor Ilmu Ekonomi,FEB,feb07@meowford.ac.id,Sekretariat Program Studi Gedung FEB,Senin sampai Jumat 09.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FH01,Ilmu Hukum,FH,fh01@meowford.ac.id,Sekretariat Program Studi Gedung FH,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FH02,Magister Hukum,FH,fh02@meowford.ac.id,Sekretariat Program Studi Gedung FH,Senin sampai Jumat 09.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FH03,Doktor Ilmu Hukum,FH,fh03@meowford.ac.id,Sekretariat Program Studi Gedung FH,Senin sampai Jumat 09.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FISIP01,Administrasi Publik,FISIP,fisip01@meowford.ac.id,Sekretariat Program Studi Gedung FISIP,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FISIP02,Ilmu Komunikasi,FISIP,fisip02@meowford.ac.id,Sekretariat Program Studi Gedung FISIP,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FISIP03,Ilmu Politik,FISIP,fisip03@meowford.ac.id,Sekretariat Program Studi Gedung FISIP,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FISIP04,Sosiologi,FISIP,fisip04@meowford.ac.id,Sekretariat Program Studi Gedung FISIP,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FISIP05,Hubungan Internasional,FISIP,fisip05@meowford.ac.id,Sekretariat Program Studi Gedung FISIP,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FISIP06,Magister Administrasi Publik,FISIP,fisip06@meowford.ac.id,Sekretariat Program Studi Gedung FISIP,Senin sampai Jumat 09.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FK01,Pendidikan Dokter,FK,fk01@meowford.ac.id,Sekretariat Program Studi Gedung FK,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FK02,Profesi Dokter,FK,fk02@meowford.ac.id,Sekretariat Program Studi Gedung FK,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FK03,Magister Ilmu Biomedis,FK,fk03@meowford.ac.id,Sekretariat Program Studi Gedung FK,Senin sampai Jumat 09.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FIKES01,Keperawatan,FIKES,fikes01@meowford.ac.id,Sekretariat Program Studi Gedung FIKES,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FIKES02,Kebidanan,FIKES,fikes02@meowford.ac.id,Sekretariat Program Studi Gedung FIKES,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FIKES03,Kesehatan Masyarakat,FIKES,fikes03@meowford.ac.id,Sekretariat Program Studi Gedung FIKES,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FIKES04,Gizi,FIKES,fikes04@meowford.ac.id,Sekretariat Program Studi Gedung FIKES,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FIKES05,Farmasi,FIKES,fikes05@meowford.ac.id,Sekretariat Program Studi Gedung FIKES,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FIKES06,Profesi Ners,FIKES,fikes06@meowford.ac.id,Sekretariat Program Studi Gedung FIKES,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FIKES07,Profesi Bidan,FIKES,fikes07@meowford.ac.id,Sekretariat Program Studi Gedung FIKES,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FIKES08,Magister Kesehatan Masyarakat,FIKES,fikes08@meowford.ac.id,Sekretariat Program Studi Gedung FIKES,Senin sampai Jumat 09.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FKIP01,Pendidikan Matematika,FKIP,fkip01@meowford.ac.id,Sekretariat Program Studi Gedung FKIP,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FKIP02,Pendidikan Bahasa Inggris,FKIP,fkip02@meowford.ac.id,Sekretariat Program Studi Gedung FKIP,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FKIP03,Pendidikan Bahasa Indonesia,FKIP,fkip03@meowford.ac.id,Sekretariat Program Studi Gedung FKIP,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FKIP04,Pendidikan Biologi,FKIP,fkip04@meowford.ac.id,Sekretariat Program Studi Gedung FKIP,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FKIP05,Pendidikan Guru Sekolah Dasar,FKIP,fkip05@meowford.ac.id,Sekretariat Program Studi Gedung FKIP,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FKIP06,Pendidikan Anak Usia Dini,FKIP,fkip06@meowford.ac.id,Sekretariat Program Studi Gedung FKIP,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FKIP07,Pendidikan Jasmani,FKIP,fkip07@meowford.ac.id,Sekretariat Program Studi Gedung FKIP,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FKIP08,Bimbingan dan Konseling,FKIP,fkip08@meowford.ac.id,Sekretariat Program Studi Gedung FKIP,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FKIP09,Magister Teknologi Pendidikan,FKIP,fkip09@meowford.ac.id,Sekretariat Program Studi Gedung FKIP,Senin sampai Jumat 09.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FKIP10,Magister Pendidikan Bahasa,FKIP,fkip10@meowford.ac.id,Sekretariat Program Studi Gedung FKIP,Senin sampai Jumat 09.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FAPERTA01,Agroteknologi,FAPERTA,faperta01@meowford.ac.id,Sekretariat Program Studi Gedung FAPERTA,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FAPERTA02,Agribisnis,FAPERTA,faperta02@meowford.ac.id,Sekretariat Program Studi Gedung FAPERTA,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FAPERTA03,Peternakan,FAPERTA,faperta03@meowford.ac.id,Sekretariat Program Studi Gedung FAPERTA,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FAPERTA04,Budidaya Perairan,FAPERTA,faperta04@meowford.ac.id,Sekretariat Program Studi Gedung FAPERTA,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FAPERTA05,Ilmu Kelautan,FAPERTA,faperta05@meowford.ac.id,Sekretariat Program Studi Gedung FAPERTA,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FAPERTA06,Kehutanan,FAPERTA,faperta06@meowford.ac.id,Sekretariat Program Studi Gedung FAPERTA,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FAPERTA07,Magister Agribisnis,FAPERTA,faperta07@meowford.ac.id,Sekretariat Program Studi Gedung FAPERTA,Senin sampai Jumat 09.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FST01,Matematika,FST,fst01@meowford.ac.id,Sekretariat Program Studi Gedung FST,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FST02,Biologi,FST,fst02@meowford.ac.id,Sekretariat Program Studi Gedung FST,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FST03,Kimia,FST,fst03@meowford.ac.id,Sekretariat Program Studi Gedung FST,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FST04,Fisika,FST,fst04@meowford.ac.id,Sekretariat Program Studi Gedung FST,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FST05,Statistika,FST,fst05@meowford.ac.id,Sekretariat Program Studi Gedung FST,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FST06,Sains Data,FST,fst06@meowford.ac.id,Sekretariat Program Studi Gedung FST,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FST07,Magister Sains Data,FST,fst07@meowford.ac.id,Sekretariat Program Studi Gedung FST,Senin sampai Jumat 09.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FPSI01,Psikologi,FPSI,fpsi01@meowford.ac.id,Sekretariat Program Studi Gedung FPSI,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FPSI02,Magister Psikologi,FPSI,fpsi02@meowford.ac.id,Sekretariat Program Studi Gedung FPSI,Senin sampai Jumat 09.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FDKV01,Desain Komunikasi Visual,FDKV,fdkv01@meowford.ac.id,Sekretariat Program Studi Gedung FDKV,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FDKV02,Desain Produk,FDKV,fdkv02@meowford.ac.id,Sekretariat Program Studi Gedung FDKV,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FDKV03,Film dan Televisi,FDKV,fdkv03@meowford.ac.id,Sekretariat Program Studi Gedung FDKV,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FV01,Manajemen Informatika,FV,fv01@meowford.ac.id,Sekretariat Program Studi Gedung FV,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FV02,Akuntansi,FV,fv02@meowford.ac.id,Sekretariat Program Studi Gedung FV,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FV03,Teknologi Rekayasa Perangkat Lunak,FV,fv03@meowford.ac.id,Sekretariat Program Studi Gedung FV,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi
+FV04,Akuntansi Sektor Publik,FV,fv04@meowford.ac.id,Sekretariat Program Studi Gedung FV,Senin sampai Jumat 08.00-16.00 WIB,INTERNAL MU - Kontak Program Studi

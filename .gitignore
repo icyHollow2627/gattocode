@@ -1,0 +1,22 @@
+# Generated datasets
+/meowford_generator/data/
+
+# Local conversation history
+/history/chat.tsv
+/history/*.tsv
+
+# API credentials
+.env
+.env.*
+*.env
+!*.env.example
+
+# Temporary files
+*.tmp
+*.log
+
+# Windows and macOS metadata
+.DS_Store
+Thumbs.db
+Zone.Identifier
+*:Zone.Identifier

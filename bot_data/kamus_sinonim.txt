@@ -1,0 +1,130 @@
+# =============================================================================
+# KAMUS SINONIM GATTOCODE
+# Format:  bentuk1,bentuk2,bentuk3=bentuk baku
+#  - Huruf besar/kecil tidak berpengaruh.
+#  - Dipakai untuk pertanyaan DAN kata kunci FAQ, jadi cukup ditulis sekali.
+#  - Kiri boleh satu kata atau frasa; kanan boleh lebih dari satu kata.
+#  - Imbuhan (me-, di-, -kan, -an, dst.) sudah otomatis dipotong oleh mesin,
+#    jadi tidak perlu ditulis di sini. Salah ketik kecil juga diperbaiki otomatis.
+# Baris berawalan # adalah komentar.
+# =============================================================================
+
+# --- singkatan & bahasa gaul ---
+# 'bagaimana' = 'cara' (bagaimana cara bayar = cara bayar = bayar bagaimana)
+gmn,gimana,gmna,bgmn,bagimana,gimane,bagaimana,bagaimana cara,gimana cara,caranya,cara nya,gmn cara=cara
+brp,berapakah,berapaan=berapa
+kpn,kapankah,kapan aja,kpan=kapan
+dmn,dimanakah,dmna=dimana
+knp,kenapa,knapa=mengapa
+yg=yang
+utk,untuk=untuk
+dgn,dg=dengan
+tdk,gak,ga,nggak,ngga,enggak,engga,tak=tidak
+gue,gw,gua,lu,lo,elu=saya
+gabisa,gbisa,gk bisa,ga bisa,tidak bisa,tak bisa,nggak bisa,gak bisa,ngga bisa,enggak bisa=tidak bisa
+sdh,udah,udh,sudah=sudah
+blm,belom=belum
+bs=bisa
+krn,karna=karena
+jd=jadi
+lg=lagi
+tgl=tanggal
+jdwl=jadwal
+pd=pada
+dr=dari
+hrs=harus
+msh=masih
+trs=terus
+spy=supaya
+org,orang=orang
+tlg=tolong
+mksh,makasih,makasi,terimakasih,thanks,thank you,thx,tengkyu,tks,trims,terima kasih=terima kasih
+hai,hay,hii,hi,hello,hallo,halo,helo,hey,p,assalamualaikum,asslamualaikum,hi gatto=halo
+siapa kamu,kamu itu siapa,kamu siapa,anda siapa,lu siapa,nama kamu,namamu,nama bot=siapa kamu
+
+# --- biaya kuliah ---
+ukt,uang kuliah tunggal,biaya kuliah,uang kuliah,biaya semester,uang semester,sumbangan pembinaan pendidikan=spp
+iuran pengembangan institusi,spi=ipi
+tagihan kuliah,tagihan semester=tagihan spp
+dicicil,nyicil,mencicil,cicilan,nyicil=cicil
+dispensasi,diskon=keringanan
+bebas biaya=bebas spp
+bsi mobile,bsi mobile banking,m banking bsi,mobile banking bsi,aplikasi bsi=bsi mobile
+byr=bayar
+
+# --- akademik umum ---
+ikut wisuda,mengikuti wisuda,ikutan wisuda=daftar wisuda
+prodi,jurusan,program studi=program
+mhs,mahasiswi,mahasiswa mahasiswi=mahasiswa
+maba,mahasiswa baru,camaba,calon mahasiswa,mahasiswa baru=mahasiswa baru
+mala,mahasiswa lama=mahasiswa lama
+ganjil,semester ganjil=gasal
+dosen pa,dosen wali,dosen pembimbing akademik,pembimbing akademik,penasihat akademik,penasehat akademik,dosen penasehat akademik,dosen penasihat akademik,doswal,dpa=dosen pa
+ti,tif,teknik informatika=teknik informatika
+dibuka=buka
+dimulai=mulai
+persyaratan,syaratnya,ketentuan=syarat
+wisudawan,wisudawati,diwisuda=wisuda
+yudisium,yudisum=yudisium
+ujian akhir semester=uas
+ujian tengah semester=uts
+tugas akhir,final project,skripsi=skripsi
+sidang,munaqasah,seminar hasil=sidang
+sk,surat keputusan=sk
+kartu hasil studi=khs
+sks,satuan kredit semester=sks
+nilai ipk,indeks prestasi kumulatif=ipk
+ips,indeks prestasi semester=ips
+transkrip nilai=transkrip
+ijasah,ijazah=ijazah
+alumni,lulusan=alumni
+kuliah,perkuliahan,belajar mengajar,kbm=kuliah
+daftar ulang,her registrasi,herregistrasi,heregistrasi,registrasi ulang=registrasi
+admin,administrasi=administrasi
+pindah kampus,keluar dari meowford,pindah dari meowford,mutasi keluar=pindah keluar meowford
+transfer dari kampus lain,mutasi masuk,pindahan=pindahan
+cuti kuliah,libur kuliah,berhenti sementara,stop kuliah,off kuliah=cuti akademik
+drop out,putus kuliah,di do=drop out
+
+# --- sistem & layanan ---
+e learning,elearn,e-learning,lms,kelas online,kuliah online=elearning
+portal,siakad,sia,sistem informasi akademik,portal mahasiswa,portal akademik mu=portal akademik
+pass,password,kata sandi,katasandi,sandi,pw=password
+lupa pw,lupa password,lupa sandi,reset sandi,reset pw,ganti password,ganti sandi=lupa password
+log in,login,sign in,masuk akun,masuk ke akun=login
+email kampus,email institusi,email mu,email universitas,gmail kampus=email kampus
+akun diblokir,akun suspend,email suspend,kena blokir,diblokir=diblokir
+helpdesk,help desk,cs,customer service,layanan pelanggan,pengaduan=helpdesk
+hubungi,kontak,call,telepon,telp,nomor telepon,no hp,whatsapp,wa=kontak
+alamat email=email
+
+# --- beasiswa ---
+kip k,kip kuliah,kipk,kip-k=kipk
+beasiswa bi=beasiswa bank indonesia
+bantuan biaya,bantuan pendidikan,dana pendidikan=beasiswa
+
+# --- jalur masuk ---
+snbp,jalur prestasi,jalur rapor=jpm
+snbt,jalur tes,jalur ujian tulis=utm
+smmptn,seleksi mandiri,jalur mandiri,smm ptn=smm
+smc,seleksi mandiri cadangan=smc
+pkkmb,ospek,orientasi,opspek,masa orientasi,orientasi mahasiswa baru=pkkmb
+pmb,penerimaan mahasiswa baru,pendaftaran mahasiswa baru,daftar mahasiswa baru,mendaftar mahasiswa baru=pmb
+dokumen ditolak,berkas ditolak,dokumen tidak diterima,berkas tidak diterima=berkas ditolak pmb
+dokumen daftar ulang,dokumen untuk daftar ulang,dokumen yang dibutuhkan untuk daftar ulang,dokumen mahasiswa baru,berkas mahasiswa baru,dokumen calon mahasiswa,dokumen yang dibutuhkan mahasiswa baru=dokumen pmb
+
+# --- bentuk pertanyaan definisi ---
+apa itu,itu apa,apa yang dimaksud dengan,apa yang dimaksud,yang dimaksud dengan,maksud dari,maksudnya,arti,artinya,definisi,pengertian dari,apa sih,maksud=pengertian
+kepanjangan,kependekan,kepanjangannya,singkatan dari=singkatan
+
+# --- jenis / macam ---
+apa saja,apa aja,saja apa,apa aja sih,macam,macam macam,ragam,tipe,kategori,jenis jenis,ada apa saja=jenis
+
+# --- kampus / institusi ---
+kampus,institusi,universitas,univ,perguruan tinggi ini,pt ini=meowford
+kampus lain,universitas lain,univ lain,pt lain,ptn lain,pts lain,kampus yang lain=perguruan tinggi lain
+aktif lagi,masuk lagi,kuliah lagi,balik kuliah,balik aktif,kembali kuliah=aktif kembali
+
+# --- identitas bot & kampus ---
+mu,kampus ini,kampus kita,universitas ini=meowford
+bisa apa aja,bisa apa saja,bisa ngapain,ngapain aja,fitur apa,kemampuan kamu,kamu bisa apa,bisa bantu apa=bisa apa

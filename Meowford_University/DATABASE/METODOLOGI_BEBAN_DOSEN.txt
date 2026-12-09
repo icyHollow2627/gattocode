@@ -1,0 +1,46 @@
+PENATAAN DOSEN, KELAS PARALEL, DAN BEBAN KERJA MEOWFORD UNIVERSITY
+
+Cakupan data
+- 996 dosen pada 73 program studi, termasuk 73 ketua program studi.
+- 2 pimpinan universitas/fakultas dicatat terpisah dari direktori dosen prodi.
+- Seluruh dosen memiliki kode jabatan fungsional, tingkat jabatan, tanggal pengangkatan, nomor SK JFA, pendidikan, pangkat/golongan, dan target beban tridharma.
+
+Dasar perhitungan kelas
+- Mahasiswa yang digunakan untuk pembentukan kelas adalah mahasiswa berstatus Aktif per semester pada REKAP_MAHASISWA_PRODI_ANGKATAN_STATUS.csv.
+- Kelas Teori/Tutorial menggunakan kapasitas 50 mahasiswa per kelas; kelas Praktik menggunakan kapasitas 24 mahasiswa per kelas.
+- Jumlah kelas paralel = pembulatan ke atas jumlah mahasiswa aktif semester dibagi kapasitas kelas.
+- Setiap kelas paralel menerima pengampu dosen terpisah. Penugasan menghindari benturan waktu dosen pada hari dan jam yang sama.
+- SKS pengajaran dihitung dari SKS mata kuliah dikalikan jumlah kelas paralel yang diajar.
+- Semester ganjil mencakup semester kurikulum 1, 3, 5, dan 7; semester genap mencakup 2, 4, 6, dan 8.
+
+Mahasiswa semester 9-14
+- Terdapat 2994 mahasiswa aktif pada semester 9-14.
+- Mereka dicakup melalui kelompok bimbingan akademik maksimal 8 mahasiswa per kelompok, dengan bobot 1 SKS per kelompok per semester.
+- Pembimbingan dicatat terpisah dari kelas mata kuliah dan dari beban penelitian dosen.
+
+Kapasitas kerja akademik per jabatan fungsional
+- Asisten Ahli: maksimal 12 SKS pendidikan, 2 SKS penelitian, 2 SKS pengabdian, 2 SKS penunjang.
+- Lektor: maksimal 12 SKS pendidikan, 4 SKS penelitian, 2 SKS pengabdian, 2 SKS penunjang.
+- Lektor Kepala: maksimal 10 SKS pendidikan, 6 SKS penelitian, 2 SKS pengabdian, 2 SKS penunjang.
+- Guru Besar: maksimal 8 SKS pendidikan, 8 SKS penelitian, 2 SKS pengabdian, 2 SKS penunjang.
+- Ketua program studi memperoleh pengurangan kapasitas pendidikan 4 SKS dan dicatat 4 SKS administrasi struktural.
+- Kapasitas dosen ditambah hingga menutup kebutuhan puncak antara semester ganjil/genap pada setiap prodi.
+
+Jabatan fungsional
+- Urutan: Asisten Ahli, Lektor, Lektor Kepala, Guru Besar.
+- Dua puluh dosen dengan pendidikan Doktor dan pangkat IV/b pada jenjang Lektor Kepala memperoleh pembaruan ke Guru Besar, pangkat IV/d.
+- Seluruh persyaratan dan beban jabatan di STRUKTUR_JABATAN_FUNGSIONAL_DOSEN.csv merupakan struktur dan standar internal MU.
+
+Berkas data
+- DOSEN_PER_PRODI.csv: identitas dosen dan jabatan fungsional.
+- KAPRODI_PER_PRODI.csv: data kaprodi yang tersinkron dengan direktori dosen.
+- PIMPINAN_MU.csv: data rektor dan dekan.
+- STRUKTUR_JABATAN_FUNGSIONAL_DOSEN.csv: hierarki JFA.
+- RIWAYAT_JABATAN_FUNGSIONAL_DOSEN.csv: tahapan dan pengangkatan jabatan fungsional setiap dosen.
+- EVALUASI_KELENGKAPAN_JFA_DOSEN.csv: kesesuaian pendidikan/pangkat, kelengkapan administrasi, pengajaran, bimbingan, dan penelitian setiap dosen.
+- RENCANA_KELAS_PARALEL_PER_PRODI.csv: 4.088 mata kuliah kurikulum dan kebutuhan kelas.
+- PENUGASAN_MENGAJAR_DOSEN.csv: pengampu per kelas paralel.
+- PEMBIMBINGAN_AKADEMIK_DOSEN.csv: kelompok bimbingan semester 9-14.
+- PENELITIAN_DOSEN.csv: penugasan dan beban penelitian.
+- BEBAN_KERJA_DOSEN.csv: rekap pendidikan, penelitian, pengabdian, penunjang, dan administrasi.
+- ANALISIS_KEBUTUHAN_DOSEN_PER_PRODI.csv: rasio dan kebutuhan setiap prodi.

@@ -1,0 +1,1 @@
+Data tambahan untuk Meowford University dicatat sebagai data internal MU. Setiap entri harus memiliki sumber yang jelas, identitas unit, jabatan, relasi fakultas dan program studi, serta atribut akademik yang konsisten. Jangan menggunakan data pribadi atau nomor kontak orang sungguhan. Data yang sudah terkumpul tetap dipertahankan.

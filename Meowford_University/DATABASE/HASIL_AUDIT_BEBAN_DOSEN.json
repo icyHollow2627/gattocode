@@ -1,0 +1,33 @@
+{
+  "dosen": 996,
+  "pimpinan": 2,
+  "personel": 998,
+  "tambahan": 767,
+  "promosi_guru_besar": 20,
+  "jfa": {
+    "Lektor": 454,
+    "Lektor Kepala": 230,
+    "Asisten Ahli": 292,
+    "Guru Besar": 20
+  },
+  "kelas_paralel": 5095,
+  "mata_kuliah_rencana": 4088,
+  "mata_kuliah_dibuka": 4018,
+  "sks_pengajaran_ganjil": 7769,
+  "sks_pengajaran_genap": 5408,
+  "mahasiswa_aktif_semester_9_14": 2994,
+  "kelompok_bimbingan_per_term": 406,
+  "penugasan_penelitian_per_dosen": 996,
+  "beban_kerja_rows": 1992,
+  "riwayat_jfa_rows": 1970,
+  "evaluasi_jfa_rows": 996,
+  "active_students": 18452,
+  "recorded_students": 50000,
+  "ratio_active": 18.53,
+  "ratio_recorded": 50.2,
+  "max_ratio_active": 33.71,
+  "min_ratio_active": 1.5,
+  "min_teaching_capacity_remaining": 5,
+  "max_teaching_capacity_remaining": 157,
+  "validation_errors": 0
+}

@@ -1,0 +1,274 @@
+kode_prodi,nama_program_studi,jenjang,tahun_akademik,jalur,kuota,jumlah_pendaftar,jumlah_lulus_seleksi,jumlah_daftar_ulang,jumlah_tidak_daftar_ulang,sumber_data
+FT01,Teknik Sipil,S1,2026/2027,JPM (SNBP),39,245,27,23,4,INTERNAL MU - Jalur Masuk dan Kuota
+FT01,Teknik Sipil,S1,2026/2027,UTM (SNBT),52,327,36,31,5,INTERNAL MU - Jalur Masuk dan Kuota
+FT01,Teknik Sipil,S1,2026/2027,SMM (Seleksi Mandiri),39,245,27,24,3,INTERNAL MU - Jalur Masuk dan Kuota
+FT01,Teknik Sipil,S1,2026/2027,Tanpa Jalur Masuk,0,19,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FT02,Teknik Mesin,S1,2026/2027,JPM (SNBP),30,113,26,22,4,INTERNAL MU - Jalur Masuk dan Kuota
+FT02,Teknik Mesin,S1,2026/2027,UTM (SNBT),40,148,32,29,3,INTERNAL MU - Jalur Masuk dan Kuota
+FT02,Teknik Mesin,S1,2026/2027,SMM (Seleksi Mandiri),30,113,26,23,3,INTERNAL MU - Jalur Masuk dan Kuota
+FT02,Teknik Mesin,S1,2026/2027,Tanpa Jalur Masuk,0,8,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FT03,Teknik Industri,S1,2026/2027,JPM (SNBP),33,163,25,21,4,INTERNAL MU - Jalur Masuk dan Kuota
+FT03,Teknik Industri,S1,2026/2027,UTM (SNBT),44,216,32,28,4,INTERNAL MU - Jalur Masuk dan Kuota
+FT03,Teknik Industri,S1,2026/2027,SMM (Seleksi Mandiri),33,163,25,22,3,INTERNAL MU - Jalur Masuk dan Kuota
+FT03,Teknik Industri,S1,2026/2027,Tanpa Jalur Masuk,0,8,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FT04,Teknik Kimia,S1,2026/2027,JPM (SNBP),21,123,14,12,2,INTERNAL MU - Jalur Masuk dan Kuota
+FT04,Teknik Kimia,S1,2026/2027,UTM (SNBT),28,164,19,16,3,INTERNAL MU - Jalur Masuk dan Kuota
+FT04,Teknik Kimia,S1,2026/2027,SMM (Seleksi Mandiri),21,125,16,14,2,INTERNAL MU - Jalur Masuk dan Kuota
+FT04,Teknik Kimia,S1,2026/2027,Tanpa Jalur Masuk,0,13,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FT05,Arsitektur,S1,2026/2027,JPM (SNBP),33,112,30,27,3,INTERNAL MU - Jalur Masuk dan Kuota
+FT05,Arsitektur,S1,2026/2027,UTM (SNBT),44,152,42,37,5,INTERNAL MU - Jalur Masuk dan Kuota
+FT05,Arsitektur,S1,2026/2027,SMM (Seleksi Mandiri),33,116,34,29,5,INTERNAL MU - Jalur Masuk dan Kuota
+FT05,Arsitektur,S1,2026/2027,Tanpa Jalur Masuk,0,16,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FT06,Teknik Elektro,S1,2026/2027,JPM (SNBP),33,153,28,25,3,INTERNAL MU - Jalur Masuk dan Kuota
+FT06,Teknik Elektro,S1,2026/2027,UTM (SNBT),44,205,38,33,5,INTERNAL MU - Jalur Masuk dan Kuota
+FT06,Teknik Elektro,S1,2026/2027,SMM (Seleksi Mandiri),33,155,30,26,4,INTERNAL MU - Jalur Masuk dan Kuota
+FT06,Teknik Elektro,S1,2026/2027,Tanpa Jalur Masuk,0,5,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FT07,Teknik Informatika,S1,2026/2027,JPM (SNBP),51,303,43,38,5,INTERNAL MU - Jalur Masuk dan Kuota
+FT07,Teknik Informatika,S1,2026/2027,UTM (SNBT),68,404,58,50,8,INTERNAL MU - Jalur Masuk dan Kuota
+FT07,Teknik Informatika,S1,2026/2027,SMM (Seleksi Mandiri),51,305,45,39,6,INTERNAL MU - Jalur Masuk dan Kuota
+FT07,Teknik Informatika,S1,2026/2027,Tanpa Jalur Masuk,0,3,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FT08,Sistem Informasi,S1,2026/2027,JPM (SNBP),33,104,25,22,3,INTERNAL MU - Jalur Masuk dan Kuota
+FT08,Sistem Informasi,S1,2026/2027,UTM (SNBT),44,137,32,29,3,INTERNAL MU - Jalur Masuk dan Kuota
+FT08,Sistem Informasi,S1,2026/2027,SMM (Seleksi Mandiri),33,105,26,23,3,INTERNAL MU - Jalur Masuk dan Kuota
+FT08,Sistem Informasi,S1,2026/2027,Tanpa Jalur Masuk,0,13,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FT09,Teknik Material,S1,2026/2027,JPM (SNBP),18,77,11,9,2,INTERNAL MU - Jalur Masuk dan Kuota
+FT09,Teknik Material,S1,2026/2027,UTM (SNBT),24,103,15,13,2,INTERNAL MU - Jalur Masuk dan Kuota
+FT09,Teknik Material,S1,2026/2027,SMM (Seleksi Mandiri),18,79,13,11,2,INTERNAL MU - Jalur Masuk dan Kuota
+FT09,Teknik Material,S1,2026/2027,Tanpa Jalur Masuk,0,12,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FT10,Teknik Logistik,S1,2026/2027,JPM (SNBP),21,95,16,14,2,INTERNAL MU - Jalur Masuk dan Kuota
+FT10,Teknik Logistik,S1,2026/2027,UTM (SNBT),28,127,21,18,3,INTERNAL MU - Jalur Masuk dan Kuota
+FT10,Teknik Logistik,S1,2026/2027,SMM (Seleksi Mandiri),21,96,17,15,2,INTERNAL MU - Jalur Masuk dan Kuota
+FT10,Teknik Logistik,S1,2026/2027,Tanpa Jalur Masuk,0,13,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FT11,Magister Teknik Sipil,S2,2026/2027,Seleksi Pascasarjana Gelombang 1,15,86,10,8,2,INTERNAL MU - Jalur Masuk dan Kuota
+FT11,Magister Teknik Sipil,S2,2026/2027,Seleksi Pascasarjana Gelombang 2,15,86,10,9,1,INTERNAL MU - Jalur Masuk dan Kuota
+FT11,Magister Teknik Sipil,S2,2026/2027,Tanpa Jalur Masuk,0,8,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FT12,Magister Teknologi Informasi,S2,2026/2027,Seleksi Pascasarjana Gelombang 1,15,42,6,5,1,INTERNAL MU - Jalur Masuk dan Kuota
+FT12,Magister Teknologi Informasi,S2,2026/2027,Seleksi Pascasarjana Gelombang 2,15,43,7,6,1,INTERNAL MU - Jalur Masuk dan Kuota
+FT12,Magister Teknologi Informasi,S2,2026/2027,Tanpa Jalur Masuk,0,5,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FT13,Doktor Ilmu Teknik,S3,2026/2027,Seleksi Pascasarjana Gelombang 1,10,42,5,4,1,INTERNAL MU - Jalur Masuk dan Kuota
+FT13,Doktor Ilmu Teknik,S3,2026/2027,Seleksi Pascasarjana Gelombang 2,10,42,5,4,1,INTERNAL MU - Jalur Masuk dan Kuota
+FT13,Doktor Ilmu Teknik,S3,2026/2027,Tanpa Jalur Masuk,0,3,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FEB01,Manajemen,S1,2026/2027,JPM (SNBP),108,374,83,76,7,INTERNAL MU - Jalur Masuk dan Kuota
+FEB01,Manajemen,S1,2026/2027,UTM (SNBT),144,503,115,101,14,INTERNAL MU - Jalur Masuk dan Kuota
+FEB01,Manajemen,S1,2026/2027,SMM (Seleksi Mandiri),108,375,84,77,7,INTERNAL MU - Jalur Masuk dan Kuota
+FEB01,Manajemen,S1,2026/2027,Tanpa Jalur Masuk,0,3,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FEB02,Akuntansi,S1,2026/2027,JPM (SNBP),75,334,57,51,6,INTERNAL MU - Jalur Masuk dan Kuota
+FEB02,Akuntansi,S1,2026/2027,UTM (SNBT),100,449,79,68,11,INTERNAL MU - Jalur Masuk dan Kuota
+FEB02,Akuntansi,S1,2026/2027,SMM (Seleksi Mandiri),75,336,59,53,6,INTERNAL MU - Jalur Masuk dan Kuota
+FEB02,Akuntansi,S1,2026/2027,Tanpa Jalur Masuk,0,11,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FEB03,Ekonomi Pembangunan,S1,2026/2027,JPM (SNBP),36,209,29,25,4,INTERNAL MU - Jalur Masuk dan Kuota
+FEB03,Ekonomi Pembangunan,S1,2026/2027,UTM (SNBT),48,277,37,34,3,INTERNAL MU - Jalur Masuk dan Kuota
+FEB03,Ekonomi Pembangunan,S1,2026/2027,SMM (Seleksi Mandiri),36,209,29,26,3,INTERNAL MU - Jalur Masuk dan Kuota
+FEB03,Ekonomi Pembangunan,S1,2026/2027,Tanpa Jalur Masuk,0,5,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FEB04,Bisnis Digital,S1,2026/2027,JPM (SNBP),21,64,16,14,2,INTERNAL MU - Jalur Masuk dan Kuota
+FEB04,Bisnis Digital,S1,2026/2027,UTM (SNBT),28,86,22,19,3,INTERNAL MU - Jalur Masuk dan Kuota
+FEB04,Bisnis Digital,S1,2026/2027,SMM (Seleksi Mandiri),21,66,18,16,2,INTERNAL MU - Jalur Masuk dan Kuota
+FEB04,Bisnis Digital,S1,2026/2027,Tanpa Jalur Masuk,0,3,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FEB05,Magister Manajemen,S2,2026/2027,Seleksi Pascasarjana Gelombang 1,15,68,14,12,2,INTERNAL MU - Jalur Masuk dan Kuota
+FEB05,Magister Manajemen,S2,2026/2027,Seleksi Pascasarjana Gelombang 2,15,68,14,12,2,INTERNAL MU - Jalur Masuk dan Kuota
+FEB05,Magister Manajemen,S2,2026/2027,Tanpa Jalur Masuk,0,6,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FEB06,Magister Akuntansi,S2,2026/2027,Seleksi Pascasarjana Gelombang 1,10,55,6,5,1,INTERNAL MU - Jalur Masuk dan Kuota
+FEB06,Magister Akuntansi,S2,2026/2027,Seleksi Pascasarjana Gelombang 2,10,56,7,6,1,INTERNAL MU - Jalur Masuk dan Kuota
+FEB06,Magister Akuntansi,S2,2026/2027,Tanpa Jalur Masuk,0,8,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FEB07,Doktor Ilmu Ekonomi,S3,2026/2027,Seleksi Pascasarjana Gelombang 1,5,14,3,2,1,INTERNAL MU - Jalur Masuk dan Kuota
+FEB07,Doktor Ilmu Ekonomi,S3,2026/2027,Seleksi Pascasarjana Gelombang 2,5,14,3,2,1,INTERNAL MU - Jalur Masuk dan Kuota
+FEB07,Doktor Ilmu Ekonomi,S3,2026/2027,Tanpa Jalur Masuk,0,7,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FH01,Ilmu Hukum,S1,2026/2027,JPM (SNBP),99,368,91,79,12,INTERNAL MU - Jalur Masuk dan Kuota
+FH01,Ilmu Hukum,S1,2026/2027,UTM (SNBT),132,485,116,106,10,INTERNAL MU - Jalur Masuk dan Kuota
+FH01,Ilmu Hukum,S1,2026/2027,SMM (Seleksi Mandiri),99,369,92,81,11,INTERNAL MU - Jalur Masuk dan Kuota
+FH01,Ilmu Hukum,S1,2026/2027,Tanpa Jalur Masuk,0,26,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FH02,Magister Hukum,S2,2026/2027,Seleksi Pascasarjana Gelombang 1,20,99,17,14,3,INTERNAL MU - Jalur Masuk dan Kuota
+FH02,Magister Hukum,S2,2026/2027,Seleksi Pascasarjana Gelombang 2,20,99,17,15,2,INTERNAL MU - Jalur Masuk dan Kuota
+FH02,Magister Hukum,S2,2026/2027,Tanpa Jalur Masuk,0,8,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FH03,Doktor Ilmu Hukum,S3,2026/2027,Seleksi Pascasarjana Gelombang 1,10,61,7,6,1,INTERNAL MU - Jalur Masuk dan Kuota
+FH03,Doktor Ilmu Hukum,S3,2026/2027,Seleksi Pascasarjana Gelombang 2,10,61,7,6,1,INTERNAL MU - Jalur Masuk dan Kuota
+FH03,Doktor Ilmu Hukum,S3,2026/2027,Tanpa Jalur Masuk,0,7,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP01,Administrasi Publik,S1,2026/2027,JPM (SNBP),51,312,47,41,6,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP01,Administrasi Publik,S1,2026/2027,UTM (SNBT),68,412,59,54,5,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP01,Administrasi Publik,S1,2026/2027,SMM (Seleksi Mandiri),51,313,48,42,6,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP01,Administrasi Publik,S1,2026/2027,Tanpa Jalur Masuk,0,9,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP02,Ilmu Komunikasi,S1,2026/2027,JPM (SNBP),42,141,36,31,5,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP02,Ilmu Komunikasi,S1,2026/2027,UTM (SNBT),56,187,47,42,5,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP02,Ilmu Komunikasi,S1,2026/2027,SMM (Seleksi Mandiri),42,143,38,33,5,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP02,Ilmu Komunikasi,S1,2026/2027,Tanpa Jalur Masuk,0,4,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP03,Ilmu Politik,S1,2026/2027,JPM (SNBP),27,126,24,22,2,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP03,Ilmu Politik,S1,2026/2027,UTM (SNBT),36,170,34,30,4,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP03,Ilmu Politik,S1,2026/2027,SMM (Seleksi Mandiri),27,128,26,23,3,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP03,Ilmu Politik,S1,2026/2027,Tanpa Jalur Masuk,0,3,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP04,Sosiologi,S1,2026/2027,JPM (SNBP),30,177,24,21,3,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP04,Sosiologi,S1,2026/2027,UTM (SNBT),40,236,32,28,4,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP04,Sosiologi,S1,2026/2027,SMM (Seleksi Mandiri),30,178,25,21,4,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP04,Sosiologi,S1,2026/2027,Tanpa Jalur Masuk,0,14,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP05,Hubungan Internasional,S1,2026/2027,JPM (SNBP),24,79,22,20,2,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP05,Hubungan Internasional,S1,2026/2027,UTM (SNBT),32,107,31,27,4,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP05,Hubungan Internasional,S1,2026/2027,SMM (Seleksi Mandiri),24,81,24,21,3,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP05,Hubungan Internasional,S1,2026/2027,Tanpa Jalur Masuk,0,13,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP06,Magister Administrasi Publik,S2,2026/2027,Seleksi Pascasarjana Gelombang 1,25,102,17,15,2,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP06,Magister Administrasi Publik,S2,2026/2027,Seleksi Pascasarjana Gelombang 2,25,102,17,15,2,INTERNAL MU - Jalur Masuk dan Kuota
+FISIP06,Magister Administrasi Publik,S2,2026/2027,Tanpa Jalur Masuk,0,8,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FK01,Pendidikan Dokter,S1,2026/2027,JPM (SNBP),75,887,62,56,6,INTERNAL MU - Jalur Masuk dan Kuota
+FK01,Pendidikan Dokter,S1,2026/2027,UTM (SNBT),100,1185,85,75,10,INTERNAL MU - Jalur Masuk dan Kuota
+FK01,Pendidikan Dokter,S1,2026/2027,SMM (Seleksi Mandiri),75,889,64,58,6,INTERNAL MU - Jalur Masuk dan Kuota
+FK01,Pendidikan Dokter,S1,2026/2027,Tanpa Jalur Masuk,0,10,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FK02,Profesi Dokter,Profesi,2026/2027,Seleksi Profesi Gelombang 1,50,282,42,36,6,INTERNAL MU - Jalur Masuk dan Kuota
+FK02,Profesi Dokter,Profesi,2026/2027,Seleksi Profesi Gelombang 2,50,283,43,37,6,INTERNAL MU - Jalur Masuk dan Kuota
+FK02,Profesi Dokter,Profesi,2026/2027,Tanpa Jalur Masuk,0,5,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FK03,Magister Ilmu Biomedis,S2,2026/2027,Seleksi Pascasarjana Gelombang 1,20,57,15,13,2,INTERNAL MU - Jalur Masuk dan Kuota
+FK03,Magister Ilmu Biomedis,S2,2026/2027,Seleksi Pascasarjana Gelombang 2,20,59,17,14,3,INTERNAL MU - Jalur Masuk dan Kuota
+FK03,Magister Ilmu Biomedis,S2,2026/2027,Tanpa Jalur Masuk,0,10,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES01,Keperawatan,S1,2026/2027,JPM (SNBP),57,190,54,47,7,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES01,Keperawatan,S1,2026/2027,UTM (SNBT),76,251,69,63,6,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES01,Keperawatan,S1,2026/2027,SMM (Seleksi Mandiri),57,190,54,48,6,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES01,Keperawatan,S1,2026/2027,Tanpa Jalur Masuk,0,25,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES02,Kebidanan,S1,2026/2027,JPM (SNBP),27,124,25,21,4,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES02,Kebidanan,S1,2026/2027,UTM (SNBT),36,166,33,28,5,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES02,Kebidanan,S1,2026/2027,SMM (Seleksi Mandiri),27,126,27,23,4,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES02,Kebidanan,S1,2026/2027,Tanpa Jalur Masuk,0,15,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES03,Kesehatan Masyarakat,S1,2026/2027,JPM (SNBP),45,262,37,32,5,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES03,Kesehatan Masyarakat,S1,2026/2027,UTM (SNBT),60,346,46,42,4,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES03,Kesehatan Masyarakat,S1,2026/2027,SMM (Seleksi Mandiri),45,262,37,33,4,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES03,Kesehatan Masyarakat,S1,2026/2027,Tanpa Jalur Masuk,0,8,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES04,Gizi,S1,2026/2027,JPM (SNBP),27,89,27,23,4,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES04,Gizi,S1,2026/2027,UTM (SNBT),36,116,34,30,4,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES04,Gizi,S1,2026/2027,SMM (Seleksi Mandiri),27,90,28,24,4,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES04,Gizi,S1,2026/2027,Tanpa Jalur Masuk,0,10,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES05,Farmasi,S1,2026/2027,JPM (SNBP),27,120,23,21,2,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES05,Farmasi,S1,2026/2027,UTM (SNBT),36,161,32,28,4,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES05,Farmasi,S1,2026/2027,SMM (Seleksi Mandiri),27,121,24,21,3,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES05,Farmasi,S1,2026/2027,Tanpa Jalur Masuk,0,14,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES06,Profesi Ners,Profesi,2026/2027,Seleksi Profesi Gelombang 1,35,199,28,24,4,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES06,Profesi Ners,Profesi,2026/2027,Seleksi Profesi Gelombang 2,35,200,29,25,4,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES06,Profesi Ners,Profesi,2026/2027,Tanpa Jalur Masuk,0,10,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES07,Profesi Bidan,Profesi,2026/2027,Seleksi Profesi Gelombang 1,15,40,7,6,1,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES07,Profesi Bidan,Profesi,2026/2027,Seleksi Profesi Gelombang 2,15,41,8,7,1,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES07,Profesi Bidan,Profesi,2026/2027,Tanpa Jalur Masuk,0,8,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES08,Magister Kesehatan Masyarakat,S2,2026/2027,Seleksi Pascasarjana Gelombang 1,15,65,13,11,2,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES08,Magister Kesehatan Masyarakat,S2,2026/2027,Seleksi Pascasarjana Gelombang 2,15,66,14,12,2,INTERNAL MU - Jalur Masuk dan Kuota
+FIKES08,Magister Kesehatan Masyarakat,S2,2026/2027,Tanpa Jalur Masuk,0,5,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP01,Pendidikan Matematika,S1,2026/2027,JPM (SNBP),27,124,22,19,3,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP01,Pendidikan Matematika,S1,2026/2027,UTM (SNBT),36,165,29,25,4,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP01,Pendidikan Matematika,S1,2026/2027,SMM (Seleksi Mandiri),27,125,23,20,3,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP01,Pendidikan Matematika,S1,2026/2027,Tanpa Jalur Masuk,0,5,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP02,Pendidikan Bahasa Inggris,S1,2026/2027,JPM (SNBP),30,181,28,24,4,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP02,Pendidikan Bahasa Inggris,S1,2026/2027,UTM (SNBT),40,241,37,32,5,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP02,Pendidikan Bahasa Inggris,S1,2026/2027,SMM (Seleksi Mandiri),30,181,28,24,4,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP02,Pendidikan Bahasa Inggris,S1,2026/2027,Tanpa Jalur Masuk,0,11,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP03,Pendidikan Bahasa Indonesia,S1,2026/2027,JPM (SNBP),27,86,22,19,3,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP03,Pendidikan Bahasa Indonesia,S1,2026/2027,UTM (SNBT),36,116,30,26,4,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP03,Pendidikan Bahasa Indonesia,S1,2026/2027,SMM (Seleksi Mandiri),27,87,23,21,2,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP03,Pendidikan Bahasa Indonesia,S1,2026/2027,Tanpa Jalur Masuk,0,13,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP04,Pendidikan Biologi,S1,2026/2027,JPM (SNBP),24,108,20,17,3,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP04,Pendidikan Biologi,S1,2026/2027,UTM (SNBT),32,143,25,23,2,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP04,Pendidikan Biologi,S1,2026/2027,SMM (Seleksi Mandiri),24,109,21,18,3,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP04,Pendidikan Biologi,S1,2026/2027,Tanpa Jalur Masuk,0,9,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP05,Pendidikan Guru Sekolah Dasar,S1,2026/2027,JPM (SNBP),78,455,65,56,9,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP05,Pendidikan Guru Sekolah Dasar,S1,2026/2027,UTM (SNBT),104,602,82,74,8,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP05,Pendidikan Guru Sekolah Dasar,S1,2026/2027,SMM (Seleksi Mandiri),78,453,63,57,6,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP05,Pendidikan Guru Sekolah Dasar,S1,2026/2027,Tanpa Jalur Masuk,0,4,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP06,Pendidikan Anak Usia Dini,S1,2026/2027,JPM (SNBP),21,60,12,11,1,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP06,Pendidikan Anak Usia Dini,S1,2026/2027,UTM (SNBT),28,81,17,15,2,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP06,Pendidikan Anak Usia Dini,S1,2026/2027,SMM (Seleksi Mandiri),21,64,16,13,3,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP06,Pendidikan Anak Usia Dini,S1,2026/2027,Tanpa Jalur Masuk,0,8,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP07,Pendidikan Jasmani,S1,2026/2027,JPM (SNBP),33,144,26,22,4,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP07,Pendidikan Jasmani,S1,2026/2027,UTM (SNBT),44,192,34,30,4,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP07,Pendidikan Jasmani,S1,2026/2027,SMM (Seleksi Mandiri),33,145,27,24,3,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP07,Pendidikan Jasmani,S1,2026/2027,Tanpa Jalur Masuk,0,12,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP08,Bimbingan dan Konseling,S1,2026/2027,JPM (SNBP),24,137,20,18,2,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP08,Bimbingan dan Konseling,S1,2026/2027,UTM (SNBT),32,183,27,24,3,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP08,Bimbingan dan Konseling,S1,2026/2027,SMM (Seleksi Mandiri),24,137,20,18,2,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP08,Bimbingan dan Konseling,S1,2026/2027,Tanpa Jalur Masuk,0,13,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP09,Magister Teknologi Pendidikan,S2,2026/2027,Seleksi Pascasarjana Gelombang 1,20,58,14,12,2,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP09,Magister Teknologi Pendidikan,S2,2026/2027,Seleksi Pascasarjana Gelombang 2,20,60,16,13,3,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP09,Magister Teknologi Pendidikan,S2,2026/2027,Tanpa Jalur Masuk,0,10,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP10,Magister Pendidikan Bahasa,S2,2026/2027,Seleksi Pascasarjana Gelombang 1,15,39,9,8,1,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP10,Magister Pendidikan Bahasa,S2,2026/2027,Seleksi Pascasarjana Gelombang 2,15,41,11,9,2,INTERNAL MU - Jalur Masuk dan Kuota
+FKIP10,Magister Pendidikan Bahasa,S2,2026/2027,Tanpa Jalur Masuk,0,4,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA01,Agroteknologi,S1,2026/2027,JPM (SNBP),36,237,32,29,3,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA01,Agroteknologi,S1,2026/2027,UTM (SNBT),48,315,42,38,4,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA01,Agroteknologi,S1,2026/2027,SMM (Seleksi Mandiri),36,240,35,30,5,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA01,Agroteknologi,S1,2026/2027,Tanpa Jalur Masuk,0,8,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA02,Agribisnis,S1,2026/2027,JPM (SNBP),39,155,38,32,6,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA02,Agribisnis,S1,2026/2027,UTM (SNBT),52,204,48,43,5,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA02,Agribisnis,S1,2026/2027,SMM (Seleksi Mandiri),39,156,39,34,5,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA02,Agribisnis,S1,2026/2027,Tanpa Jalur Masuk,0,17,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA03,Peternakan,S1,2026/2027,JPM (SNBP),27,139,23,21,2,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA03,Peternakan,S1,2026/2027,UTM (SNBT),36,186,32,28,4,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA03,Peternakan,S1,2026/2027,SMM (Seleksi Mandiri),27,143,27,23,4,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA03,Peternakan,S1,2026/2027,Tanpa Jalur Masuk,0,7,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA04,Budidaya Perairan,S1,2026/2027,JPM (SNBP),24,150,16,14,2,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA04,Budidaya Perairan,S1,2026/2027,UTM (SNBT),32,200,21,18,3,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA04,Budidaya Perairan,S1,2026/2027,SMM (Seleksi Mandiri),24,151,17,15,2,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA04,Budidaya Perairan,S1,2026/2027,Tanpa Jalur Masuk,0,3,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA05,Ilmu Kelautan,S1,2026/2027,JPM (SNBP),15,57,14,12,2,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA05,Ilmu Kelautan,S1,2026/2027,UTM (SNBT),20,77,19,16,3,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA05,Ilmu Kelautan,S1,2026/2027,SMM (Seleksi Mandiri),15,59,16,13,3,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA05,Ilmu Kelautan,S1,2026/2027,Tanpa Jalur Masuk,0,4,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA06,Kehutanan,S1,2026/2027,JPM (SNBP),18,82,12,10,2,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA06,Kehutanan,S1,2026/2027,UTM (SNBT),24,110,17,14,3,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA06,Kehutanan,S1,2026/2027,SMM (Seleksi Mandiri),18,84,14,12,2,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA06,Kehutanan,S1,2026/2027,Tanpa Jalur Masuk,0,9,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA07,Magister Agribisnis,S2,2026/2027,Seleksi Pascasarjana Gelombang 1,20,117,13,12,1,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA07,Magister Agribisnis,S2,2026/2027,Seleksi Pascasarjana Gelombang 2,20,119,15,13,2,INTERNAL MU - Jalur Masuk dan Kuota
+FAPERTA07,Magister Agribisnis,S2,2026/2027,Tanpa Jalur Masuk,0,6,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FST01,Matematika,S1,2026/2027,JPM (SNBP),21,81,14,12,2,INTERNAL MU - Jalur Masuk dan Kuota
+FST01,Matematika,S1,2026/2027,UTM (SNBT),28,107,18,16,2,INTERNAL MU - Jalur Masuk dan Kuota
+FST01,Matematika,S1,2026/2027,SMM (Seleksi Mandiri),21,82,15,13,2,INTERNAL MU - Jalur Masuk dan Kuota
+FST01,Matematika,S1,2026/2027,Tanpa Jalur Masuk,0,11,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FST02,Biologi,S1,2026/2027,JPM (SNBP),30,156,21,18,3,INTERNAL MU - Jalur Masuk dan Kuota
+FST02,Biologi,S1,2026/2027,UTM (SNBT),40,207,27,24,3,INTERNAL MU - Jalur Masuk dan Kuota
+FST02,Biologi,S1,2026/2027,SMM (Seleksi Mandiri),30,157,22,19,3,INTERNAL MU - Jalur Masuk dan Kuota
+FST02,Biologi,S1,2026/2027,Tanpa Jalur Masuk,0,4,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FST03,Kimia,S1,2026/2027,JPM (SNBP),24,158,19,17,2,INTERNAL MU - Jalur Masuk dan Kuota
+FST03,Kimia,S1,2026/2027,UTM (SNBT),32,211,26,23,3,INTERNAL MU - Jalur Masuk dan Kuota
+FST03,Kimia,S1,2026/2027,SMM (Seleksi Mandiri),24,161,22,19,3,INTERNAL MU - Jalur Masuk dan Kuota
+FST03,Kimia,S1,2026/2027,Tanpa Jalur Masuk,0,5,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FST04,Fisika,S1,2026/2027,JPM (SNBP),18,70,15,13,2,INTERNAL MU - Jalur Masuk dan Kuota
+FST04,Fisika,S1,2026/2027,UTM (SNBT),24,93,19,17,2,INTERNAL MU - Jalur Masuk dan Kuota
+FST04,Fisika,S1,2026/2027,SMM (Seleksi Mandiri),18,72,17,14,3,INTERNAL MU - Jalur Masuk dan Kuota
+FST04,Fisika,S1,2026/2027,Tanpa Jalur Masuk,0,4,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FST05,Statistika,S1,2026/2027,JPM (SNBP),33,175,30,27,3,INTERNAL MU - Jalur Masuk dan Kuota
+FST05,Statistika,S1,2026/2027,UTM (SNBT),44,234,41,36,5,INTERNAL MU - Jalur Masuk dan Kuota
+FST05,Statistika,S1,2026/2027,SMM (Seleksi Mandiri),33,177,32,28,4,INTERNAL MU - Jalur Masuk dan Kuota
+FST05,Statistika,S1,2026/2027,Tanpa Jalur Masuk,0,13,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FST06,Sains Data,S1,2026/2027,JPM (SNBP),39,254,32,29,3,INTERNAL MU - Jalur Masuk dan Kuota
+FST06,Sains Data,S1,2026/2027,UTM (SNBT),52,341,45,39,6,INTERNAL MU - Jalur Masuk dan Kuota
+FST06,Sains Data,S1,2026/2027,SMM (Seleksi Mandiri),39,258,36,31,5,INTERNAL MU - Jalur Masuk dan Kuota
+FST06,Sains Data,S1,2026/2027,Tanpa Jalur Masuk,0,4,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FST07,Magister Sains Data,S2,2026/2027,Seleksi Pascasarjana Gelombang 1,30,115,25,22,3,INTERNAL MU - Jalur Masuk dan Kuota
+FST07,Magister Sains Data,S2,2026/2027,Seleksi Pascasarjana Gelombang 2,30,115,25,22,3,INTERNAL MU - Jalur Masuk dan Kuota
+FST07,Magister Sains Data,S2,2026/2027,Tanpa Jalur Masuk,0,11,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FPSI01,Psikologi,S1,2026/2027,JPM (SNBP),84,460,66,58,8,INTERNAL MU - Jalur Masuk dan Kuota
+FPSI01,Psikologi,S1,2026/2027,UTM (SNBT),112,611,85,78,7,INTERNAL MU - Jalur Masuk dan Kuota
+FPSI01,Psikologi,S1,2026/2027,SMM (Seleksi Mandiri),84,462,68,59,9,INTERNAL MU - Jalur Masuk dan Kuota
+FPSI01,Psikologi,S1,2026/2027,Tanpa Jalur Masuk,0,27,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FPSI02,Magister Psikologi,S2,2026/2027,Seleksi Pascasarjana Gelombang 1,20,59,19,16,3,INTERNAL MU - Jalur Masuk dan Kuota
+FPSI02,Magister Psikologi,S2,2026/2027,Seleksi Pascasarjana Gelombang 2,20,58,18,16,2,INTERNAL MU - Jalur Masuk dan Kuota
+FPSI02,Magister Psikologi,S2,2026/2027,Tanpa Jalur Masuk,0,4,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FDKV01,Desain Komunikasi Visual,S1,2026/2027,JPM (SNBP),42,159,38,34,4,INTERNAL MU - Jalur Masuk dan Kuota
+FDKV01,Desain Komunikasi Visual,S1,2026/2027,UTM (SNBT),56,214,52,45,7,INTERNAL MU - Jalur Masuk dan Kuota
+FDKV01,Desain Komunikasi Visual,S1,2026/2027,SMM (Seleksi Mandiri),42,162,41,35,6,INTERNAL MU - Jalur Masuk dan Kuota
+FDKV01,Desain Komunikasi Visual,S1,2026/2027,Tanpa Jalur Masuk,0,9,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FDKV02,Desain Produk,S1,2026/2027,JPM (SNBP),21,106,18,16,2,INTERNAL MU - Jalur Masuk dan Kuota
+FDKV02,Desain Produk,S1,2026/2027,UTM (SNBT),28,143,26,22,4,INTERNAL MU - Jalur Masuk dan Kuota
+FDKV02,Desain Produk,S1,2026/2027,SMM (Seleksi Mandiri),21,108,20,17,3,INTERNAL MU - Jalur Masuk dan Kuota
+FDKV02,Desain Produk,S1,2026/2027,Tanpa Jalur Masuk,0,6,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FDKV03,Film dan Televisi,S1,2026/2027,JPM (SNBP),18,111,12,10,2,INTERNAL MU - Jalur Masuk dan Kuota
+FDKV03,Film dan Televisi,S1,2026/2027,UTM (SNBT),24,148,16,14,2,INTERNAL MU - Jalur Masuk dan Kuota
+FDKV03,Film dan Televisi,S1,2026/2027,SMM (Seleksi Mandiri),18,113,14,12,2,INTERNAL MU - Jalur Masuk dan Kuota
+FDKV03,Film dan Televisi,S1,2026/2027,Tanpa Jalur Masuk,0,3,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FV01,Manajemen Informatika,D3,2026/2027,JPM (SNBP),18,73,14,12,2,INTERNAL MU - Jalur Masuk dan Kuota
+FV01,Manajemen Informatika,D3,2026/2027,UTM (SNBT),24,98,19,17,2,INTERNAL MU - Jalur Masuk dan Kuota
+FV01,Manajemen Informatika,D3,2026/2027,SMM (Seleksi Mandiri),18,75,16,14,2,INTERNAL MU - Jalur Masuk dan Kuota
+FV01,Manajemen Informatika,D3,2026/2027,Tanpa Jalur Masuk,0,3,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FV02,Akuntansi,D3,2026/2027,JPM (SNBP),21,108,12,10,2,INTERNAL MU - Jalur Masuk dan Kuota
+FV02,Akuntansi,D3,2026/2027,UTM (SNBT),28,144,16,14,2,INTERNAL MU - Jalur Masuk dan Kuota
+FV02,Akuntansi,D3,2026/2027,SMM (Seleksi Mandiri),21,110,14,12,2,INTERNAL MU - Jalur Masuk dan Kuota
+FV02,Akuntansi,D3,2026/2027,Tanpa Jalur Masuk,0,8,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FV03,Teknologi Rekayasa Perangkat Lunak,D4,2026/2027,JPM (SNBP),21,134,11,10,1,INTERNAL MU - Jalur Masuk dan Kuota
+FV03,Teknologi Rekayasa Perangkat Lunak,D4,2026/2027,UTM (SNBT),28,181,16,14,2,INTERNAL MU - Jalur Masuk dan Kuota
+FV03,Teknologi Rekayasa Perangkat Lunak,D4,2026/2027,SMM (Seleksi Mandiri),21,137,14,12,2,INTERNAL MU - Jalur Masuk dan Kuota
+FV03,Teknologi Rekayasa Perangkat Lunak,D4,2026/2027,Tanpa Jalur Masuk,0,13,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota
+FV04,Akuntansi Sektor Publik,D4,2026/2027,JPM (SNBP),15,55,7,6,1,INTERNAL MU - Jalur Masuk dan Kuota
+FV04,Akuntansi Sektor Publik,D4,2026/2027,UTM (SNBT),20,73,9,8,1,INTERNAL MU - Jalur Masuk dan Kuota
+FV04,Akuntansi Sektor Publik,D4,2026/2027,SMM (Seleksi Mandiri),15,55,7,6,1,INTERNAL MU - Jalur Masuk dan Kuota
+FV04,Akuntansi Sektor Publik,D4,2026/2027,Tanpa Jalur Masuk,0,8,0,0,0,INTERNAL MU - Jalur Masuk dan Kuota

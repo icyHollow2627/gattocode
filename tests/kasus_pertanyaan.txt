@@ -1,0 +1,141 @@
+# pertanyaan ||| teks yang harus muncul di jawaban
+# --- huruf besar/kecil tidak berpengaruh ---
+APA ITU SPP ||| Sumbangan Pembinaan Pendidikan
+apa itu spp ||| Sumbangan Pembinaan Pendidikan
+ApA iTu SpP? ||| Sumbangan Pembinaan Pendidikan
+CARA BAYAR SPP ||| 7712
+cara bayar spp ||| 7712
+KaPaN wIsUdA ||| 12 dan 13 Desember 2026
+# --- bentuk pertanyaan berbeda untuk hal yang sama ---
+spp itu apa? ||| Sumbangan Pembinaan Pendidikan
+pengertian spp ||| Sumbangan Pembinaan Pendidikan
+arti spp ||| Sumbangan Pembinaan Pendidikan
+kepanjangan spp ||| Sumbangan Pembinaan Pendidikan
+spp singkatan dari apa ||| Sumbangan Pembinaan Pendidikan
+apa sih yang dimaksud dengan ukt ||| Sumbangan Pembinaan Pendidikan
+ukt itu apa ya kak ||| Sumbangan Pembinaan Pendidikan
+bagaimana cara membayar spp ||| 7712
+gimana sih bayar spp nya ||| 7712
+gmn cara byr spp ||| 7712
+spp dibayar lewat mana ||| 7712
+tolong jelaskan cara pembayaran ukt ||| 7712
+mau tanya dong, caranya bayar spp gimana ya ||| 7712
+bayar spp lewat bsi mobile ||| BSI Mobile
+bayar spp pakai hp ||| BSI Mobile
+gimana sih cara bayar spp lewat bsi mobile di hp ||| BSI Mobile
+bayar spp di atm bsi ||| ATM BSI
+bayar spp lewat atm bank lain ||| 4519007712
+transfer spp dari bank lain ||| 4519007712
+kode bayar spp berapa ||| 7712
+berapa kode bsi meowford ||| 7712
+struk bukti pembayaran spp ||| struk
+# --- urutan kata dibalik / kata sambung ---
+spp bayar cara ||| 7712
+wisuda kapan ||| 12 dan 13 Desember 2026
+kapan sih wisuda itu dilaksanakan ||| 12 dan 13 Desember 2026
+tanggal wisuda berapa ||| 12 dan 13 Desember 2026
+wisuda dilaksanakan tanggal berapa ||| 12 dan 13 Desember 2026
+kapan batas daftar wisuda ||| 16 sampai 22 November 2026
+bagaimana cara mendaftar wisuda ||| ijazah.meowford.ac.id
+syarat untuk ikut wisuda apa ||| SK Kelulusan
+kuota wisuda berapa orang ||| 1.500
+# --- tarif ---
+berapa spp ti ||| Teknik Informatika
+berapa spp teknik informatika ||| SPP 1 Rp1.000.000
+spp 3 berapa ||| Rp4.400.000
+berapa nominal spp 5 ||| Rp10.000.000
+ukt golongan 7 ||| Rp19.000.000
+berapa ipi teknik informatika ||| Rp7.000.000
+spp jalur jpm ||| Jalur JPM 2026
+biaya kuliah lewat jalur mandiri ||| SMC
+apakah jalur utm kena ipi ||| tidak dikenakan IPI
+# --- keringanan ---
+spp terlalu mahal gimana ||| peninjauan kembali
+syarat keringanan ukt ||| meninggal
+berkas untuk keringanan spp apa saja ||| Berkas yang diperlukan
+bisa cicil spp ga ||| mengangsur
+bayar spp pas cuti ||| dibebaskan
+# --- KRS ---
+krs itu apa sih ||| Kartu Rencana Studi (KRS) adalah dokumen
+apa itu krs ||| Kartu Rencana Studi (KRS) adalah dokumen
+jadwal krs mahasiswa lama ||| 14 Agustus sampai 4 September 2026
+kapan krs semester genap ||| 18 Januari sampai 4 Maret 2027
+krs maba gimana ||| kolektif
+mahasiswa baru perlu isi krs sendiri ga ||| kolektif
+siapa dosen pa ||| Dosen Penasihat Akademik
+batas maksimal sks ||| SKS
+cara ubah krs ||| PKRS
+membatalkan mata kuliah ||| Pembatalan Mata Kuliah
+# --- kalender ---
+kapan uts gasal ||| 26 sampai 30 Oktober 2026
+jadwal ujian tengah semester ganjil ||| 26 sampai 30 Oktober 2026
+kapan uas genap ||| 26 Juli sampai 6 Agustus 2027
+kapan mulai kuliah semester genap ||| 22 Maret 2027
+perkuliahan gasal dimulai tanggal berapa ||| 7 September 2026
+kapan pkkmb ||| 31 Agustus–3 September 2026
+kapan dies natalis ||| Juni 2027
+# --- cuti, pindah, status ---
+kapan pengajuan cuti akademik genap ||| 25 Maret 2027
+bagaimana cara mengajukan cuti ||| online
+apa beda cuti dan terminal kuliah ||| terminal
+apa itu terminal kuliah ||| penundaan registrasi
+setelah cuti gimana cara aktif lagi ||| surat
+pindah ke kampus lain syaratnya apa ||| 2 semester
+syarat pindah prodi dalam satu fakultas ||| satu fakultas
+masa studi maksimal s1 berapa lama ||| masa studi
+ipk minimal lulus sarjana ||| IPK
+apa itu mahasiswa aktif ||| registrasi
+# --- e-learning, portal, email ---
+cara login elearning ||| elearning.meowford.ac.id
+login e-learning gimana ||| elearning.meowford.ac.id
+gabisa masuk e learning ||| elearning.meowford.ac.id
+lupa password email kampus ||| reset
+lupa sandi email mahasiswa ||| reset
+email kampus saya diblokir ||| Blokir
+link portal akademik ||| portal.meowford.ac.id
+format nim ||| 12 digit
+format email mahasiswa ||| namamhsNIM@meowford.ac.id
+# --- beasiswa ---
+ada beasiswa apa aja ||| KIP Kuliah
+info beasiswa terbaru ||| 20 November 2026
+beasiswa bank indonesia ||| Bank Indonesia
+kontak beasiswa ||| Kemahasiswaan
+# --- skripsi / yudisium ---
+syarat sidang skripsi ||| ujian akhir
+alur skripsi gimana ||| bimbingan
+syarat yudisium ||| bebas tanggungan
+syarat cum laude ||| 3,51
+berapa sks skripsi ||| 6 SKS
+# --- profil & statistik ---
+ada berapa fakultas di meowford ||| 12 fakultas
+jumlah prodi ||| 73
+berapa jumlah mahasiswa aktif ||| 18452
+berapa mahasiswa fakultas teknik ||| 7.800
+teknik informatika ada di fakultas apa ||| Fakultas Teknik
+# --- salah ketik ---
+cara bayar sp ||| STATUS:SUGGEST
+cara pembayarn spp ||| 7712
+jadwl krs mahasiswa lama ||| 14 Agustus sampai 4 September 2026
+pendaftran wisuda ||| ijazah.meowford.ac.id
+login elerning ||| elearning.meowford.ac.id
+kapan wisda ||| 12 dan 13 Desember 2026
+syarat yudisum ||| bebas tanggungan
+# --- sapaan & percakapan ---
+halo ||| Halo! Aku GattoCode
+hai gatto ||| Halo! Aku GattoCode
+siapa kamu ||| GattoCode
+kamu itu siapa sih ||| GattoCode
+makasih ya ||| Sama-sama
+terima kasih banyak ||| Sama-sama
+kamu bisa apa aja ||| Kamu bisa bertanya
+# --- kalimat panjang / berbelit ---
+halo kak saya mahasiswa baru jalur smm mau tanya gimana sih cara bayar spp lewat bsi mobile ya ||| BSI Mobile
+permisi min, saya mau nanya kapan ya tanggal wisuda angkatan 40 ||| 12 dan 13 Desember 2026
+selamat pagi, saya lupa password email kampus, bagaimana cara mengatasinya ||| reset
+# --- beberapa pertanyaan sekaligus ---
+kapan uts gasal dan uas genap ||| UAS Semester Genap
+cara bayar spp dan kapan wisuda ||| Desember 2026
+# --- di luar topik ---
+resep nasi goreng enak ||| STATUS:NONE
+siapa presiden indonesia ||| STATUS:NONE
+cuaca hari ini ||| STATUS:NONE

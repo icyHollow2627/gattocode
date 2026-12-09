@@ -1,0 +1,348 @@
+MEOWFORD UNIVERSITY (MU) - MASTER PROFIL UNIVERSITAS
+Versi data: 5.1 - Konsolidasi profil institusi, penerimaan mahasiswa baru, fasilitas kampus, akademik, SDM, layanan, kalender, PKKMB, organisasi mahasiswa, dan UKM
+Snapshot statistik mahasiswa: 30 September 2026 (Semester Gasal 2026/2027)
+STATUS: SELURUH DATA PADA FILE INI ADALAH DATA INTERNAL PROYEK CHATBOT MEOWFORD UNIVERSITY.
+
+1. PROFIL SINGKAT
+Nama institusi: Meowford University (MU)
+Jenis perguruan tinggi: Perguruan Tinggi Swasta (PTS)
+Jumlah fakultas: 12
+Jumlah program studi aktif: 73
+Jumlah mahasiswa tercatat: 50000 orang
+Jumlah mahasiswa aktif: 18452 orang
+Basis penghitungan: mahasiswa tercatat adalah seluruh record di mahasiswa.txt, lintas semua status akademik termasuk Aktif, Terdaftar, Lulus, Cuti Akademik, Tidak Terdaftar, Evaluasi Studi, Pindah, Mengundurkan Diri, dan Gagal Studi/Drop Out.
+Definisi status Aktif: sesuai FAQ CUTI AKADEMIK, PINDAH, DAN STATUS MAHASISWA, mahasiswa berstatus Aktif setelah menyelesaikan registrasi administrasi dan registrasi akademik. Hanya record dengan status akhir Aktif dihitung sebagai mahasiswa aktif; status Terdaftar tidak digabungkan ke hitungan Aktif.
+Jangkauan chatbot: layanan informasi akademik tingkat universitas untuk seluruh fakultas, program studi, dan jenjang yang tercantum pada master data.
+
+2. KOMPOSISI PROGRAM STUDI MENURUT JENJANG
+Diploma Tiga (D3): 2 program studi
+Sarjana Terapan (D4): 2 program studi
+Sarjana (S1): 50 program studi
+Profesi (Profesi): 3 program studi
+Magister (S2): 13 program studi
+Doktor (S3): 3 program studi
+Total: 73 program studi
+
+3. DAFTAR FAKULTAS DAN JUMLAH MAHASISWA
+Kolom jumlah mahasiswa tercatat mencakup seluruh status; jumlah mahasiswa aktif hanya status akhir Aktif.
+FT | Fakultas Teknik | 13 program studi | 7800 mahasiswa tercatat | 2912 mahasiswa aktif
+FEB | Fakultas Ekonomi dan Bisnis | 7 program studi | 6200 mahasiswa tercatat | 2298 mahasiswa aktif
+FH | Fakultas Hukum | 3 program studi | 3000 mahasiswa tercatat | 1101 mahasiswa aktif
+FISIP | Fakultas Ilmu Sosial dan Ilmu Politik | 6 program studi | 4400 mahasiswa tercatat | 1668 mahasiswa aktif
+FK | Fakultas Kedokteran | 3 program studi | 2800 mahasiswa tercatat | 985 mahasiswa aktif
+FIKES | Fakultas Ilmu Kesehatan | 8 program studi | 5200 mahasiswa tercatat | 1855 mahasiswa aktif
+FKIP | Fakultas Keguruan dan Ilmu Pendidikan | 10 program studi | 6600 mahasiswa tercatat | 2511 mahasiswa aktif
+FAPERTA | Fakultas Pertanian | 7 program studi | 3900 mahasiswa tercatat | 1427 mahasiswa aktif
+FST | Fakultas Sains dan Teknologi | 7 program studi | 4300 mahasiswa tercatat | 1546 mahasiswa aktif
+FPSI | Fakultas Psikologi | 2 program studi | 2300 mahasiswa tercatat | 850 mahasiswa aktif
+FDKV | Fakultas Desain dan Industri Kreatif | 3 program studi | 1900 mahasiswa tercatat | 729 mahasiswa aktif
+FV | Fakultas Vokasi | 4 program studi | 1600 mahasiswa tercatat | 570 mahasiswa aktif
+TOTAL | 12 fakultas | 73 program studi | 50000 mahasiswa tercatat | 18452 mahasiswa aktif
+
+4. RINGKASAN STATUS MAHASISWA
+Aktif: 18452
+Cuti Akademik: 1291
+Evaluasi Studi: 2064
+Gagal Studi/Drop Out: 3138
+Lulus: 15977
+Mengundurkan Diri: 1125
+Pindah: 1096
+Terdaftar: 3383
+Terminal Kuliah: 463
+Tidak Terdaftar: 3011
+
+5. CATATAN KONSISTENSI DAN PENGGUNAAN
+- Seluruh statistik di bagian 1 sampai 4 dihasilkan otomatis oleh rekap_statistik.sh; jangan mengubah angka secara manual.
+- mahasiswa.txt adalah sumber jumlah record, status akhir, fakultas, dan program studi; prodi.txt menjadi peta kode numerik ke prodi dan fakultas.
+- Nama-nama prodi Teknik pada pedoman Fakultas Teknik di database lama dipertahankan; ruang lingkup sumber lama tetap mengikuti keterangan masing-masing FAQ.
+- Untuk tarif Teknik Informatika, gunakan tarif pada spp.txt sebagai acuan; tarif program studi lain mengacu pada tabel di TARIF_SPP_SEMUA_PROGRAM_STUDI.csv.
+- Kalender akademik diperbarui dalam KALENDER_PER_JENJANG.csv untuk S2, S3, dan Profesi. Gunakan tanggal sesuai kolom jenjang; jangan memindahkan tanggal satu jenjang ke jenjang lain. FAQ kalender.txt mencatat PKKMB 31 Agustus–3 September 2026.
+- Identitas, statistik mahasiswa, alamat layanan, kelompok biaya, dan tarif tambahan dikelola sebagai data internal proyek MU.
+- Email berbasis domain meowford.ac.id merupakan alamat unit layanan MU, bukan alamat orang nyata.
+
+6. IDENTITAS KELEMBAGAAN DAN TATA KELOLA
+Nama resmi: Meowford University
+Nama singkat: MU
+Bentuk perguruan tinggi: Perguruan Tinggi Swasta (PTS)
+Cakupan organisasi akademik: 12 fakultas dan 73 program studi aktif.
+Pimpinan universitas dan fakultas: 1 Rektor dan 12 Dekan; data nama, gelar, JFA, email layanan, masa jabatan, serta nomor SK mengikuti PIMPINAN_MU.csv.
+Rektor: Dr. Rafi Ramadhan, S.Kom., M.Kom. | Masa jabatan 15 Januari 2026–14 Januari 2030 | rektorat@meowford.ac.id.
+Dekan Fakultas Teknik: Dr. Gavin Tristan Kayana, S.T., M.T. | FT | masa jabatan 2026-01-15–2030-01-14 | dekan.ft@meowford.ac.id.
+Dekan Fakultas Ekonomi dan Bisnis: Dr. Brian Greenhoff, S.E., M.Si. | FEB | masa jabatan 2026-01-15–2030-01-14 | dekan.feb@meowford.ac.id.
+Dekan Fakultas Hukum: Dr. Walter Cartwright, S.H., M.H. | FH | masa jabatan 2026-01-15–2030-01-14 | dekan.fh@meowford.ac.id.
+Dekan Fakultas Ilmu Sosial dan Ilmu Politik: Dr. Clayton Blackmore, S.Sos., M.Si. | FISIP | masa jabatan 2026-01-15–2030-01-14 | dekan.fisip@meowford.ac.id.
+Dekan Fakultas Kedokteran: Dr. dr. Dimitar Berbatov, M.Biomed. | FK | masa jabatan 2026-01-15–2030-01-14 | dekan.fk@meowford.ac.id.
+Dekan Fakultas Ilmu Kesehatan: Dr. Casemiro, S.Gz., M.Gz. | FIKES | masa jabatan 2026-01-15–2030-01-14 | dekan.fikes@meowford.ac.id.
+Dekan Fakultas Keguruan dan Ilmu Pendidikan: Dr. Robin van Persie, S.Pd., M.Pd. | FKIP | masa jabatan 2026-01-15–2030-01-14 | dekan.fkip@meowford.ac.id.
+Dekan Fakultas Pertanian: Dr. Bebe, S.P., M.P. | FAPERTA | masa jabatan 2026-01-15–2030-01-14 | dekan.faperta@meowford.ac.id.
+Dekan Fakultas Sains dan Teknologi: Dr. Sergio Reguilon, S.Si., M.Si. | FST | masa jabatan 2026-01-15–2030-01-14 | dekan.fst@meowford.ac.id.
+Dekan Fakultas Psikologi: Dr. Danny Welbeck, S.Psi., M.Psi., Psikolog | FPSI | masa jabatan 2026-01-15–2030-01-14 | dekan.fpsi@meowford.ac.id.
+Dekan Fakultas Desain dan Industri Kreatif: Dr. Tommy Docherty, S.Ds., M.Ds. | FDKV | masa jabatan 2026-01-15–2030-01-14 | dekan.fdkv@meowford.ac.id.
+Dekan Fakultas Vokasi: Dr. Jimmy Greenhoff, S.Ak., M.Ak. | FV | masa jabatan 2026-01-15–2030-01-14 | dekan.fv@meowford.ac.id.
+
+7. KOMPOSISI SUMBER DAYA AKADEMIK
+Jumlah dosen dalam DOSEN_PER_PRODI.csv: 996 record.
+Distribusi jabatan fungsional dosen: Asisten Ahli 292; Lektor 454; Lektor Kepala 230; Guru Besar 20.
+Jumlah kaprodi: 73 record pada KAPRODI_PER_PRODI.csv.
+Jumlah pimpinan: 13 record pada PIMPINAN_MU.csv (1 rektor dan 12 dekan).
+Catatan hitung personel: jangan menjumlahkan pimpinan ke dosen apabila ID personel yang sama sudah tercakup di DOSEN_PER_PRODI.csv; gunakan ID pegawai sebagai kunci deduplikasi.
+
+8. DAFTAR FAKULTAS DAN PROGRAM STUDI
+Daftar resmi kode fakultas, nama fakultas, kode prodi, nama prodi, jenjang, status, dan email akademik mengikuti DIREKTORI_FAKULTAS_DAN_PROGRAM_STUDI.csv. Jumlah program studi per fakultas:
+FT | Fakultas Teknik | 13 prodi | FT01 Teknik Sipil (S1), FT02 Teknik Mesin (S1), FT03 Teknik Industri (S1), FT04 Teknik Kimia (S1), FT05 Arsitektur (S1), FT06 Teknik Elektro (S1), FT07 Teknik Informatika (S1), FT08 Sistem Informasi (S1), FT09 Teknik Material (S1), FT10 Teknik Logistik (S1), FT11 Magister Teknik Sipil (S2), FT12 Magister Teknologi Informasi (S2), FT13 Doktor Ilmu Teknik (S3).
+FEB | Fakultas Ekonomi dan Bisnis | 7 prodi | FEB01 Manajemen (S1), FEB02 Akuntansi (S1), FEB03 Ekonomi Pembangunan (S1), FEB04 Bisnis Digital (S1), FEB05 Magister Manajemen (S2), FEB06 Magister Akuntansi (S2), FEB07 Doktor Ilmu Ekonomi (S3).
+FH | Fakultas Hukum | 3 prodi | FH01 Ilmu Hukum (S1), FH02 Magister Hukum (S2), FH03 Doktor Ilmu Hukum (S3).
+FISIP | Fakultas Ilmu Sosial dan Ilmu Politik | 6 prodi | FISIP01 Administrasi Publik (S1), FISIP02 Ilmu Komunikasi (S1), FISIP03 Ilmu Politik (S1), FISIP04 Sosiologi (S1), FISIP05 Hubungan Internasional (S1), FISIP06 Magister Administrasi Publik (S2).
+FK | Fakultas Kedokteran | 3 prodi | FK01 Pendidikan Dokter (S1), FK02 Profesi Dokter (Profesi), FK03 Magister Ilmu Biomedis (S2).
+FIKES | Fakultas Ilmu Kesehatan | 8 prodi | FIKES01 Keperawatan (S1), FIKES02 Kebidanan (S1), FIKES03 Kesehatan Masyarakat (S1), FIKES04 Gizi (S1), FIKES05 Farmasi (S1), FIKES06 Profesi Ners (Profesi), FIKES07 Profesi Bidan (Profesi), FIKES08 Magister Kesehatan Masyarakat (S2).
+FKIP | Fakultas Keguruan dan Ilmu Pendidikan | 10 prodi | FKIP01 Pendidikan Matematika (S1), FKIP02 Pendidikan Bahasa Inggris (S1), FKIP03 Pendidikan Bahasa Indonesia (S1), FKIP04 Pendidikan Biologi (S1), FKIP05 Pendidikan Guru Sekolah Dasar (S1), FKIP06 Pendidikan Anak Usia Dini (S1), FKIP07 Pendidikan Jasmani (S1), FKIP08 Bimbingan dan Konseling (S1), FKIP09 Magister Teknologi Pendidikan (S2), FKIP10 Magister Pendidikan Bahasa (S2).
+FAPERTA | Fakultas Pertanian | 7 prodi | FAPERTA01 Agroteknologi (S1), FAPERTA02 Agribisnis (S1), FAPERTA03 Peternakan (S1), FAPERTA04 Budidaya Perairan (S1), FAPERTA05 Ilmu Kelautan (S1), FAPERTA06 Kehutanan (S1), FAPERTA07 Magister Agribisnis (S2).
+FST | Fakultas Sains dan Teknologi | 7 prodi | FST01 Matematika (S1), FST02 Biologi (S1), FST03 Kimia (S1), FST04 Fisika (S1), FST05 Statistika (S1), FST06 Sains Data (S1), FST07 Magister Sains Data (S2).
+FPSI | Fakultas Psikologi | 2 prodi | FPSI01 Psikologi (S1), FPSI02 Magister Psikologi (S2).
+FDKV | Fakultas Desain dan Industri Kreatif | 3 prodi | FDKV01 Desain Komunikasi Visual (S1), FDKV02 Desain Produk (S1), FDKV03 Film dan Televisi (S1).
+FV | Fakultas Vokasi | 4 prodi | FV01 Manajemen Informatika (D3), FV02 Akuntansi (D3), FV03 Teknologi Rekayasa Perangkat Lunak (D4), FV04 Akuntansi Sektor Publik (D4).
+
+9. LAYANAN UNIVERSITAS DAN KONTAK RESMI UNIT
+Kontak unit dan cakupan layanan mengikuti KONTAK_UNIT_AKADEMIK.csv. Kontak prodi dan jam layanan mengikuti KONTAK_PROGRAM_STUDI.csv.
+BAAK | Biro Administrasi Akademik dan Kemahasiswaan | baak@meowford.ac.id | Cakupan: Kalender akademik universitas, status registrasi, surat akademik, informasi mahasiswa lintas fakultas.
+KEU | Biro Keuangan dan Pembayaran | keuangan@meowford.ac.id | Cakupan: Tagihan, pembayaran, kuitansi, klarifikasi tarif dan administrasi keuangan.
+PMB | Admisi dan Penerimaan Mahasiswa Baru | pmb@meowford.ac.id | Cakupan: Jalur masuk, persyaratan pendaftaran, hasil seleksi, daftar ulang calon mahasiswa.
+BEA | Pusat Layanan Beasiswa | beasiswa@meowford.ac.id | Cakupan: Informasi beasiswa internal dan eksternal, persyaratan, seleksi, pelaporan penerima.
+TIK | UPT Teknologi Informasi dan Komunikasi | puskom@meowford.ac.id | Cakupan: Akun institusi, portal akademik, e-learning, email kampus, gangguan layanan digital.
+PASCA | Direktorat Pascasarjana | pascasarjana@meowford.ac.id | Cakupan: Informasi akademik S2 dan S3, kalender pascasarjana, tesis, disertasi, administrasi pascasarjana.
+PROF | Koordinator Pendidikan Profesi | profesi@meowford.ac.id | Cakupan: Administrasi akademik program profesi dan koordinasi praktik profesi.
+KARIR | Pusat Karier dan Alumni | karir.alumni@meowford.ac.id | Cakupan: Tracer study, layanan alumni, karier, informasi kegiatan pascalulus.
+FT | Bagian Akademik Fakultas Teknik | akademik.ft@meowford.ac.id | Cakupan: Perwalian, jadwal lokal, kurikulum, dosen, layanan prodi, yudisium dan administrasi tingkat fakultas.
+FEB | Bagian Akademik Fakultas Ekonomi dan Bisnis | akademik.feb@meowford.ac.id | Cakupan: Perwalian, jadwal lokal, kurikulum, dosen, layanan prodi, yudisium dan administrasi tingkat fakultas.
+FH | Bagian Akademik Fakultas Hukum | akademik.fh@meowford.ac.id | Cakupan: Perwalian, jadwal lokal, kurikulum, dosen, layanan prodi, yudisium dan administrasi tingkat fakultas.
+FISIP | Bagian Akademik Fakultas Ilmu Sosial dan Ilmu Politik | akademik.fisip@meowford.ac.id | Cakupan: Perwalian, jadwal lokal, kurikulum, dosen, layanan prodi, yudisium dan administrasi tingkat fakultas.
+FK | Bagian Akademik Fakultas Kedokteran | akademik.fk@meowford.ac.id | Cakupan: Perwalian, jadwal lokal, kurikulum, dosen, layanan prodi, yudisium dan administrasi tingkat fakultas.
+FIKES | Bagian Akademik Fakultas Ilmu Kesehatan | akademik.fikes@meowford.ac.id | Cakupan: Perwalian, jadwal lokal, kurikulum, dosen, layanan prodi, yudisium dan administrasi tingkat fakultas.
+FKIP | Bagian Akademik Fakultas Keguruan dan Ilmu Pendidikan | akademik.fkip@meowford.ac.id | Cakupan: Perwalian, jadwal lokal, kurikulum, dosen, layanan prodi, yudisium dan administrasi tingkat fakultas.
+FAPERTA | Bagian Akademik Fakultas Pertanian | akademik.faperta@meowford.ac.id | Cakupan: Perwalian, jadwal lokal, kurikulum, dosen, layanan prodi, yudisium dan administrasi tingkat fakultas.
+FST | Bagian Akademik Fakultas Sains dan Teknologi | akademik.fst@meowford.ac.id | Cakupan: Perwalian, jadwal lokal, kurikulum, dosen, layanan prodi, yudisium dan administrasi tingkat fakultas.
+FPSI | Bagian Akademik Fakultas Psikologi | akademik.fpsi@meowford.ac.id | Cakupan: Perwalian, jadwal lokal, kurikulum, dosen, layanan prodi, yudisium dan administrasi tingkat fakultas.
+FDKV | Bagian Akademik Fakultas Desain dan Industri Kreatif | akademik.fdkv@meowford.ac.id | Cakupan: Perwalian, jadwal lokal, kurikulum, dosen, layanan prodi, yudisium dan administrasi tingkat fakultas.
+FV | Bagian Akademik Fakultas Vokasi | akademik.fv@meowford.ac.id | Cakupan: Perwalian, jadwal lokal, kurikulum, dosen, layanan prodi, yudisium dan administrasi tingkat fakultas.
+
+10. KEMAHASISWAAN DAN ORGANISASI MAHASISWA
+Unit layanan umum kemahasiswaan: kemahasiswaan@meowford.ac.id.
+Organisasi tingkat universitas: BEM MU (eksekutif) dan DPM MU (legislatif/perwakilan).
+Organisasi tingkat fakultas: 12 BEM Fakultas dan 12 DPM Fakultas, satu pasang untuk setiap kode fakultas pada direktori.
+Organisasi tingkat program studi: 73 Himpunan Mahasiswa Program Studi, satu record untuk setiap kode prodi pada direktori. Kode organisasi menggunakan HIMA-[kode_prodi].
+Unit Kegiatan Mahasiswa: 48 UKM aktif menurut UKM_MEOWFORD.txt, terdiri atas 19 UKM tingkat universitas dan 29 UKM tingkat fakultas.
+Rincian PKKMB terdapat pada PKKMB_MEOWFORD.txt. Rincian direktori BEM, DPM, dan 73 Himpunan Mahasiswa terdapat pada ORGANISASI_KEMAHASISWAAN_MU.txt. Kedua file menggunakan format FAQ pipe-delimited untuk integrasi dengan retrieval GattoCode.
+BEM adalah lembaga eksekutif; DPM adalah lembaga legislatif/perwakilan dan pengawasan; Himpunan Mahasiswa adalah organisasi tingkat prodi; UKM adalah organisasi minat/bakat. Keempat jenis organisasi tidak boleh disamakan.
+
+11. PKKMB DAN ORIENTASI MAHASISWA BARU
+PKKMB MU Tahun Akademik 2026/2027: 31 Agustus–3 September 2026, sesuai FAQ kalender.txt.
+Orientasi mahasiswa baru pascasarjana S2 dan S3: 8–10 September 2026, sesuai KALENDER_PER_JENJANG.csv; catat terpisah dari PKKMB.
+Orientasi dan pembekalan profesi: 7–11 September 2026, sesuai KALENDER_PER_JENJANG.csv; catat terpisah dari PKKMB.
+Kerangka tujuan, tema harian, hak/kewajiban peserta, keselamatan, pengaduan, registrasi, perlengkapan, absensi, sertifikat, dan evaluasi PKKMB mengikuti PKKMB_MEOWFORD.txt.
+Tanggal PKKMB tahun berikutnya belum tercantum pada kalender sumber yang diperiksa. Jangan menyalin tanggal 2026 ke tahun akademik berikutnya.
+
+12. FASILITAS, AKADEMIK, DAN DATA PENDUKUNG
+Data fasilitas dan laboratorium per prodi: FASILITAS_LABORATORIUM_PRODI.csv.
+Kurikulum dan mata kuliah: KURIKULUM_MATA_KULIAH_PER_PRODI.csv.
+Jadwal kuliah: JADWAL_KULIAH_PER_PRODI_PER_SEMESTER.csv.
+Data tarif SPP: TARIF_SPP_SEMUA_PROGRAM_STUDI.csv dan spp.txt untuk ketentuan khusus Teknik Informatika.
+Data beasiswa: FAQ beasiswa.txt.
+Data status mahasiswa: CUTI AKADEMIK, PINDAH, DAN STATUS MAHASISWA.txt serta KRITERIA_STATUS_MAHASISWA.csv.
+Data wisuda dan tugas akhir: FAQ wisuda, skripsi, yuridisium.txt dan kalender per jenjang.
+
+13. DATA INSTITUSI DAN IDENTITAS KELEMBAGAAN
+Data alamat, lokasi, luas kawasan, inventaris kampus, fasilitas umum, pusat penelitian, serta dokumen institusi dirangkum pada bagian 18 dan 19. Data fakultas dan program studi tetap mengikuti direktori induk. Nomor SK pendirian, nomor SK akreditasi institusi, serta dokumen legal yang belum dicantumkan pada bagian 19 tidak digunakan sebagai dasar klaim administratif.
+Nama pengurus perorangan BEM/DPM/Himpunan, nomor SK kepengurusan, dan tanggal pelantikan: harus dimasukkan setelah SK kepengurusan resmi tersedia.
+Rundown PKKMB per jam, lokasi ruang, nama panitia, dan daftar kelompok peserta: harus mengikuti pengumuman teknis panitia.
+
+14. ATURAN KONSISTENSI MASTER PROFIL
+Angka statistik mahasiswa pada bagian 1–4 tetap mengikuti hasil rekap otomatis; jangan mengubah manual.
+Jumlah fakultas dan prodi harus sama dengan DIREKTORI_FAKULTAS_DAN_PROGRAM_STUDI.csv.
+Jumlah dosen dan distribusi JFA harus dihitung dari DOSEN_PER_PRODI.csv, bukan diketik ulang tanpa audit.
+Daftar pimpinan harus mengikuti PIMPINAN_MU.csv; satu fakultas hanya memiliki satu record dekan aktif pada periode yang sama.
+Jumlah UKM dan daftar nama harus mengikuti UKM_MEOWFORD.txt.
+Tanggal kegiatan harus mengikuti FAQ kalender.txt atau KALENDER_PER_JENJANG.csv sesuai jenjang dan tahun akademik.
+Setiap perubahan data kelembagaan harus mencantumkan sumber, tanggal berlaku, unit penanggung jawab, dan nomor dokumen keputusan jika tersedia.
+
+
+15. CAKUPAN LENGKAP LAYANAN DAN BASIS DATA PROYEK
+
+15.1 Akademik dan penerimaan mahasiswa
+- Direktori fakultas/program studi, kode, jenjang, status, dan email: DIREKTORI_FAKULTAS_DAN_PROGRAM_STUDI.csv.
+- Jalur penerimaan dan kuota: JALUR_MASUK_DAN_KUOTA.csv.
+- Prosedur PMB dan daftar ulang: FAQ_LAYANAN_AKADEMIK_UNIVERSITAS_ALL_PRODI.txt; mencakup akun Portal PMB, pengisian biodata, pemilihan prodi, unggah dokumen, tagihan, pembayaran, verifikasi berkas, koreksi dokumen, dan aktivasi akun mahasiswa.
+- Kontak penerimaan dan pembayaran calon mahasiswa: KONTAK_UNIT_AKADEMIK.csv (unit PMB dan Biro Keuangan).
+- Kurikulum dan mata kuliah: KURIKULUM_MATA_KULIAH_PER_PRODI.csv.
+- Jadwal kuliah per mata kuliah, prodi, dan semester: JADWAL_KULIAH_PER_PRODI_PER_SEMESTER.csv.
+- Kalender lintas jenjang: FAQ kalender.txt untuk cakupan yang dinyatakan pada sumber tersebut; KALENDER_PER_JENJANG.csv untuk S2, S3, dan Profesi.
+- KRS, registrasi, cuti, pindah, status akademik, dan pembayaran: FAQ KRS.txt; CUTI AKADEMIK, PINDAH, DAN STATUS MAHASISWA.txt; faq_pembayaran_spp.txt; spp.txt.
+- Tarif SPP dan biaya lain per prodi: TARIF_SPP_SEMUA_PROGRAM_STUDI.csv dan BIAYA_LAIN_PER_PRODI.csv. Ketentuan khusus Teknik Informatika tetap merujuk spp.txt.
+- Jalur beasiswa dan layanan: FAQ beasiswa.txt serta KONTAK_UNIT_AKADEMIK.csv.
+- Wisuda, skripsi, dan yudisium: FAQ wisuda, skripsi, yuridisium.txt serta kalender per jenjang.
+
+15.2 Sumber daya manusia akademik
+- Direktori dosen: 996 record pada DOSEN_PER_PRODI.csv. Distribusi JFA: Asisten Ahli 292; Lektor 454; Lektor Kepala 230; Guru Besar 20.
+- Ketua program studi: 73 record pada KAPRODI_PER_PRODI.csv.
+- Pimpinan: 13 record pada PIMPINAN_MU.csv, terdiri dari 1 Rektor dan 12 Dekan.
+- Riwayat dan struktur JFA, beban kerja, penelitian, penugasan mengajar, pembimbingan, dan evaluasi mengikuti file dataset dosen yang tersedia di DATABASE.
+- Dosen, kaprodi, dan pimpinan dapat memiliki penugasan berbeda; deduplikasi personel harus memakai ID personel/pegawai, bukan menjumlahkan jumlah record antarfile secara langsung.
+
+15.3 Kemahasiswaan dan organisasi
+- PKKMB S1/Diploma TA 2026/2027: PKKMB_MEOWFORD.txt; tanggal 31 Agustus–3 September 2026 bersumber dari FAQ kalender.txt.
+- Orientasi S2/S3 8–10 September 2026 dan orientasi Profesi 7–11 September 2026 tetap merupakan kegiatan terpisah pada KALENDER_PER_JENJANG.csv.
+- Direktori organisasi inti: 99 record pada ORGANISASI_KEMAHASISWAAN_MU.txt, yaitu 1 BEM universitas, 1 DPM universitas, 12 BEM fakultas, 12 DPM fakultas, dan 73 Himpunan Mahasiswa Program Studi.
+- UKM: 48 record aktif menurut UKM_MEOWFORD.txt, terdiri atas 19 tingkat universitas dan 29 tingkat fakultas. UKM bukan BEM, DPM, atau Himpunan.
+- Nama pengurus personal, NIM pengurus, SK pengesahan, tanggal pemilihan/pelantikan, dan masa bakti aktual belum tersedia kecuali jika tercatat pada dokumen organisasi/SK periode berjalan.
+
+15.4 Fasilitas, layanan, dan dukungan
+- Fasilitas dan laboratorium tingkat prodi: FASILITAS_LABORATORIUM_PRODI.csv.
+- Fasilitas universitas dan inventaris kampus utama: bagian 18 pada file master profil ini; mencakup perpustakaan, asrama, kantin, klinik, sarana olahraga, fasilitas umum, dan pusat penelitian.
+- Kontak unit universitas: 20 record pada KONTAK_UNIT_AKADEMIK.csv.
+- Kontak prodi: 73 record pada KONTAK_PROGRAM_STUDI.csv.
+- Portal akademik dan e-learning: E learning dan portal akademik.txt serta unit TIK.
+- Pusat Karier dan Alumni tersedia sebagai unit layanan; dataset tracer study, daftar alumni, dan hasil penelusuran alumni belum tersedia sebagai data rinci.
+
+16. IDENTITAS STRATEGIS DAN INFORMASI INSTITUSI YANG MASIH MEMERLUKAN DOKUMEN
+Bagian ini sengaja membedakan informasi yang sudah tercatat dari informasi yang belum ditemukan. Informasi yang belum ditemukan tidak boleh diisi dengan perkiraan.
+- Nomor/tanggal SK pendirian dan badan penyelenggara: belum ditemukan pada sumber database yang diaudit.
+- Nomor SK pendirian badan hukum dan nomor SK akreditasi institusi dikelola sebagai dokumen legal tersendiri; nomor dan tanggal dokumen yang belum tercantum pada bagian 19 tidak boleh ditebak.
+- Alamat, koordinat, luas kawasan, kampus utama, dan zona layanan tercantum pada bagian 18.
+- Profil sejarah, visi, misi, tujuan, nilai institusi, dan rencana strategis dirangkum pada bagian 19 sebagai identitas kelembagaan MU.
+- Pusat penelitian dan fasilitas riset universitas tercantum pada bagian 18; daftar kerja sama/MoU/MoA yang memerlukan nomor dokumen harus mengikuti arsip kerja sama universitas.
+- Prestasi institusi dan mahasiswa, kompetisi, penghargaan, serta tahun perolehan: belum tersedia sebagai rekap terstruktur.
+- Tracer study, statistik lulusan, serapan kerja, dan daftar alumni: unit Pusat Karier dan Alumni tersedia, tetapi dataset hasilnya belum tersedia.
+- Jadwal teknis PKKMB per jam, ruang, kelompok, narasumber, nama panitia, dan nomor SK panitia: belum ditemukan pada kalender induk.
+- Pengurus BEM/DPM/Himpunan, nama dan NIM, AD/ART, SK pengesahan, hasil pemilihan, tanggal pelantikan, masa bakti aktual, dan laporan pertanggungjawaban: belum ditemukan pada sumber proyek.
+
+17. ATURAN PEMELIHARAAN DAN SINKRONISASI
+1. DIREKTORI_FAKULTAS_DAN_PROGRAM_STUDI.csv menjadi sumber kunci untuk 12 kode fakultas dan 73 kode prodi.
+2. KONTAK_PROGRAM_STUDI.csv menjadi sumber email, lokasi, dan jam layanan prodi; jangan membentuk email dari pola jika tidak ada di sumber.
+3. STATISTIK_MAHASISWA_DAN_PRODI.csv dan REKAP_MAHASISWA_PRODI_ANGKATAN_STATUS.csv menjadi sumber statistik sesuai snapshot masing-masing. Cantumkan tanggal snapshot saat menyebut angka.
+4. DOSEN_PER_PRODI.csv menjadi sumber jumlah dosen dan JFA; KAPRODI_PER_PRODI.csv untuk kaprodi; PIMPINAN_MU.csv untuk Rektor/Dekan. Gunakan ID sebagai kunci deduplikasi.
+5. UKM_MEOWFORD.txt menjadi sumber tunggal cakupan 48 UKM; ORGANISASI_KEMAHASISWAAN_MU.txt menjadi sumber direktori 99 BEM/DPM/Himpunan. Jangan mencampur kategori.
+6. PKKMB_MEOWFORD.txt hanya berlaku untuk PKKMB dan detail peserta yang dinyatakan di dalamnya. Orientasi pascasarjana/profesi mengikuti kalender jenjang.
+7. Setiap perubahan tanggal, tarif, status organisasi, pejabat, atau pengurus harus disertai sumber yang dapat dilacak, tanggal berlaku, unit penanggung jawab, dan nomor dokumen jika tersedia.
+8. Jika informasi tidak ada di sumber, jawab belum tersedia dan sebutkan unit kontak yang relevan; jangan mengarang data untuk menutup kekosongan.
+
+
+18. PROFIL KAMPUS, LOKASI, INVENTARIS, DAN FASILITAS UNIVERSITAS
+
+18.1 Identitas lokasi kampus utama
+Nama kampus: Kampus Utama Purrington.
+Alamat: Jalan Cendekia Utama No. 1, Kawasan Pendidikan Purrington, Kota Purrington, Kode Pos 40180.
+Koordinat titik pusat kampus: 5.144000° LU, 97.144000° BT.
+Luas kawasan kampus utama: 42,5 hektare (425.000 m²).
+Status lokasi: satu kawasan kampus utama terpadu; fakultas, layanan administrasi, fasilitas umum, pusat riset, dan fasilitas olahraga berada di dalam kawasan Purrington.
+Akses utama: Gerbang Utama Jalan Cendekia Utama; akses kendaraan layanan dan logistik melalui Gerbang Timur.
+Titik layanan informasi: Gedung Rektorat, Lantai 1.
+Catatan alamat: alamat jalan dan koordinat di atas menjadi rujukan internal untuk seluruh direktori layanan kampus MU.
+
+18.2 Inventaris zona dan gedung kampus
+- Zona Rektorat dan Administrasi: Gedung Rektorat; Biro Administrasi Akademik dan Kemahasiswaan (BAAK); Biro Keuangan dan Pembayaran; Admisi dan Penerimaan Mahasiswa Baru; ruang layanan terpadu.
+- Zona Fakultas Teknik: Gedung FT; ruang kuliah; ruang dosen; Laboratorium Pemrograman; Laboratorium Jaringan Komputer; Laboratorium Kecerdasan Buatan; laboratorium dan studio teknik lain sesuai FASILITAS_LABORATORIUM_PRODI.csv.
+- Zona Ekonomi dan Sosial: Gedung FEB; Gedung FH; Gedung FISIP; ruang kuliah, ruang diskusi, ruang sidang, dan layanan akademik fakultas.
+- Zona Kesehatan: Gedung FK; Gedung FIKES; laboratorium pendidikan kesehatan; ruang keterampilan klinik; ruang simulasi pembelajaran klinik; fasilitas praktik sesuai kurikulum.
+- Zona Pendidikan dan Sains: Gedung FKIP; Gedung FAPERTA; Gedung FST; laboratorium pendidikan, sains, pertanian, dan fasilitas praktik lapangan.
+- Zona Kreatif dan Vokasi: Gedung FPSI; Gedung FDKV; Gedung FV; studio desain, studio produksi, ruang praktik, dan ruang kerja proyek.
+- Zona Perpustakaan dan Pembelajaran: Perpustakaan Pusat; ruang baca; ruang koleksi; ruang diskusi; ruang komputer dan akses sumber belajar digital.
+- Zona Kemahasiswaan: Gedung Kemahasiswaan; sekretariat BEM/DPM/UKM; ruang kegiatan organisasi; ruang konseling dan pengembangan mahasiswa.
+- Zona Hunian: Asrama Mahasiswa Putra; Asrama Mahasiswa Putri; area komunal; ruang belajar penghuni.
+- Zona Olahraga dan Terbuka: Stadion/Lapangan Sepak Bola; Lapangan Futsal; Lapangan Basket; Lapangan Voli; GOR Bulu Tangkis; lapangan terbuka dan jalur pedestrian.
+- Zona Kesehatan dan Layanan Harian: Klinik Pratama MU; kantin utama; koperasi mahasiswa; masjid kampus; area parkir; pos keamanan; halte internal.
+
+18.3 Pusat penelitian dan pengembangan
+- Lembaga Penelitian dan Pengabdian kepada Masyarakat (LPPM): koordinasi penelitian, pengabdian kepada masyarakat, pendanaan internal, luaran penelitian, dan administrasi proposal.
+- Pusat Riset Kecerdasan Buatan dan Sains Data: riset AI, machine learning, data engineering, analitik, dan komputasi.
+- Pusat Riset Energi dan Material Berkelanjutan: riset energi, material, proses industri, dan teknologi rendah emisi.
+- Pusat Riset Pesisir, Kelautan, dan Lingkungan: riset ekosistem pesisir, sumber daya perairan, konservasi, dan lingkungan.
+- Pusat Studi Kebijakan Publik dan Tata Kelola: riset administrasi publik, hukum, kebijakan, dan pembangunan.
+- Pusat Kajian Kesehatan Masyarakat dan Biomedis: riset kesehatan masyarakat, biomedis, promosi kesehatan, dan layanan preventif.
+- Pusat Inovasi dan Inkubasi Bisnis: hilirisasi hasil riset, pengembangan prototipe, kewirausahaan, dan pendampingan inovasi.
+Koordinasi administratif pusat penelitian berada di bawah LPPM. Ketersediaan laboratorium, peralatan, jadwal penggunaan, dan layanan kolaborasi mengikuti unit pengelola masing-masing.
+
+18.4 Fasilitas layanan mahasiswa dan umum
+Perpustakaan Pusat
+Lokasi: Gedung Perpustakaan Pusat, Zona Perpustakaan dan Pembelajaran.
+Layanan: peminjaman dan pengembalian buku, ruang baca, koleksi referensi, jurnal elektronik, repositori institusi, akses komputer, ruang diskusi, dan layanan literasi informasi.
+Jam layanan: Senin–Jumat 08.00–20.00 WIB; Sabtu 09.00–15.00 WIB; Minggu dan hari libur nasional tutup.
+Akses: kartu mahasiswa atau akun perpustakaan MU. Peminjaman koleksi mengikuti status keanggotaan dan ketentuan sirkulasi.
+
+Asrama Mahasiswa
+Lokasi: Zona Hunian Kampus Purrington.
+Unit: Asrama Putra dan Asrama Putri.
+Fasilitas: kamar hunian, kamar mandi, ruang belajar bersama, ruang komunal, area laundry, jaringan internet, dan pengawasan pengelola.
+Kapasitas layanan: 600 penghuni untuk seluruh blok asrama.
+Pendaftaran: mahasiswa mengajukan permohonan kepada Pengelola Asrama; penerimaan mempertimbangkan ketersediaan kamar, status mahasiswa, dan ketentuan hunian.
+Kontak: asrama@meowford.ac.id.
+
+Kantin dan koperasi
+Lokasi: Kantin Utama di Zona Kemahasiswaan serta kantin fakultas di area gedung fakultas.
+Layanan: makanan dan minuman, area makan, kebutuhan harian, alat tulis, dan kebutuhan perkuliahan.
+Jam operasional umum: Senin–Sabtu 07.00–18.00 WIB; jam tiap gerai dapat berbeda.
+Koperasi Mahasiswa berada di Gedung Kemahasiswaan.
+
+Klinik Pratama MU
+Lokasi: Zona Kesehatan dan Layanan Harian, bersebelahan dengan area parkir timur.
+Layanan: konsultasi kesehatan dasar, pemeriksaan umum, pertolongan pertama, pemeriksaan kesehatan mahasiswa, dan rujukan ke fasilitas kesehatan lanjutan.
+Jam layanan: Senin–Jumat 08.00–16.00 WIB; layanan pertolongan pertama kampus tersedia melalui petugas keamanan di luar jam layanan.
+Kontak: klinik@meowford.ac.id.
+
+Sarana olahraga
+- Lapangan Sepak Bola Kampus Purrington: kegiatan UKM sepak bola dan aktivitas olahraga universitas.
+- Lapangan Futsal: kegiatan UKM futsal dan pemakaian terjadwal.
+- Lapangan Basket: kegiatan UKM basket dan latihan fakultas.
+- Lapangan Voli: kegiatan UKM voli dan kegiatan kemahasiswaan.
+- GOR Bulu Tangkis: latihan UKM bulu tangkis dan pemakaian terjadwal.
+- Pusat Kebugaran Mahasiswa: latihan kebugaran dengan akses berdasarkan registrasi pengguna.
+Pemesanan fasilitas olahraga dilakukan melalui Unit Sarana dan Prasarana atau pengelola fasilitas; kegiatan UKM mengikuti jadwal UKM_MEOWFORD.txt.
+
+Fasilitas pendukung lain
+- Masjid Kampus: ibadah dan kegiatan pembinaan kerohanian.
+- Gedung Kemahasiswaan: sekretariat organisasi, UKM, dan layanan kemahasiswaan.
+- Aula Utama: kegiatan universitas, seminar, kuliah umum, dan acara kemahasiswaan.
+- Auditorium Purrington: konferensi, sidang terbuka, dan kegiatan akademik berskala universitas.
+- Ruang Konseling Mahasiswa: konsultasi pengembangan diri dan dukungan mahasiswa melalui unit kemahasiswaan.
+- Area parkir: parkir terpisah untuk sepeda motor, mobil, dan kendaraan operasional.
+- Pos keamanan dan layanan kehilangan barang: berada di Gerbang Utama dan Gerbang Timur.
+
+18.5 Tata kelola penggunaan fasilitas
+Penggunaan ruang kuliah, laboratorium, studio, aula, auditorium, dan sarana olahraga harus mengikuti jadwal serta persetujuan unit pengelola. Fasilitas yang berada di bawah program studi mengikuti FASILITAS_LABORATORIUM_PRODI.csv. Jam operasional dapat berubah pada masa ujian, libur akademik, pemeliharaan, atau kegiatan universitas.
+
+19. DOKUMEN DAN IDENTITAS INSTITUSI
+
+19.1 Identitas strategis
+Visi: Menjadi universitas unggul, adaptif, dan berdampak melalui pendidikan, penelitian, inovasi, serta pengabdian kepada masyarakat yang berorientasi pada keberlanjutan.
+Misi:
+1. Menyelenggarakan pendidikan tinggi yang bermutu, inklusif, dan relevan dengan perkembangan ilmu pengetahuan, teknologi, serta kebutuhan masyarakat.
+2. Mengembangkan penelitian interdisipliner yang menghasilkan ilmu, inovasi, dan solusi atas persoalan nyata.
+3. Melaksanakan pengabdian kepada masyarakat berbasis kepakaran, kolaborasi, dan keberlanjutan.
+4. Memperkuat tata kelola universitas yang transparan, akuntabel, efektif, dan berorientasi pada layanan.
+5. Membangun kemitraan akademik, industri, pemerintah, dan masyarakat pada tingkat nasional maupun internasional.
+Tujuan strategis: menghasilkan lulusan berintegritas dan kompeten; meningkatkan mutu penelitian dan publikasi; memperluas hilirisasi inovasi; meningkatkan dampak pengabdian; serta memperkuat tata kelola dan layanan digital.
+Nilai institusi: integritas, keunggulan, kolaborasi, inklusivitas, tanggung jawab, dan inovasi.
+
+19.2 Dokumen institusi yang dikelola
+- Statuta Meowford University: dokumen dasar penyelenggaraan, tata kelola, organ universitas, dan kewenangan.
+- Rencana Strategis Universitas: arah pengembangan, sasaran strategis, indikator kinerja, dan program prioritas.
+- Rencana Operasional Universitas: program kerja dan target tahunan unit.
+- Peraturan Akademik Universitas: ketentuan penyelenggaraan pendidikan, registrasi, pembelajaran, evaluasi, dan kelulusan.
+- Pedoman Penerimaan Mahasiswa Baru: jalur seleksi, persyaratan, verifikasi, penetapan hasil, dan daftar ulang.
+- Pedoman Kemahasiswaan: organisasi, kegiatan, layanan, dan pembinaan mahasiswa.
+- Pedoman Penelitian dan Pengabdian kepada Masyarakat: pengajuan, pelaksanaan, pendanaan, etik, dan pelaporan.
+- Standar Operasional Prosedur layanan administrasi: alur layanan, waktu penyelesaian, dan penanggung jawab.
+- Dokumen akreditasi institusi dan program studi: instrumen, evaluasi diri, bukti kinerja, dan keputusan akreditasi.
+- Dokumen kerja sama: naskah kerja sama, ruang lingkup, unit pelaksana, masa berlaku, dan evaluasi.
+Pengelolaan dokumen berada pada unit terkait. Nomor, tanggal penetapan, masa berlaku, dan status dokumen harus dibaca dari salinan keputusan yang berlaku; jangan menyimpulkan nomor keputusan dari nama dokumen.
+
+19.3 Unit penanggung jawab
+- Sekretariat Universitas: statuta, keputusan rektor, dan dokumen tata kelola.
+- Biro Akademik dan Kemahasiswaan (BAAK): peraturan akademik, kalender, registrasi, dan layanan mahasiswa.
+- Admisi dan Penerimaan Mahasiswa Baru: pedoman PMB, seleksi, verifikasi, dan daftar ulang.
+- Lembaga Penelitian dan Pengabdian kepada Masyarakat (LPPM): pedoman penelitian, etik, pendanaan, dan luaran riset.
+- Unit Penjaminan Mutu: dokumen mutu, evaluasi, dan akreditasi.
+- Biro Kerja Sama: dokumen kemitraan dan pelaksanaan kerja sama.
+- Unit Sarana dan Prasarana: inventaris, pemeliharaan, dan penggunaan fasilitas.
+
+
+PEMBARUAN 4 DESEMBER 2026
+Profil lokasi dan fasilitas Kampus Purrington, pusat penelitian, inventaris gedung, dokumen institusi, serta FAQ penerimaan dan daftar ulang ditambahkan ke master profil dan FAQ layanan universitas. Cakupan PMB mencakup proses portal, berkas, pembayaran, verifikasi, dan daftar ulang. Kontak Admisi dan Biro Keuangan diselaraskan pada KONTAK_UNIT_AKADEMIK.csv. Direktori program studi, jalur masuk/kuota, kalender, tarif, dan fasilitas laboratorium yang telah ada tetap dipakai sebagai rujukan data terstruktur.

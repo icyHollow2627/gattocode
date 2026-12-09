@@ -1,0 +1,39 @@
+kalender akademik,kalender akademik meowford,ta 2026 2027|Kalender Akademik MU TA 2026/2027 ditetapkan lewat SK Rektor Nomor 441/MU/KP/2026 (23 Juni 2026), berlaku untuk program S1 dan DIII.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026/2027
+jpm,snbp|Pengumuman JPM: 31 Maret 2026. Daftar ulang JPM: 1 April sampai 20 Mei 2026.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026
+utm,snbt|Pengumuman UTM: 25 Mei 2026. Daftar ulang UTM: 2 sampai 22 Juni 2026.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026
+smm,seleksi mandiri,smmptn|Pengumuman SMM: 30 Juni 2026. Daftar ulang SMM: 2 sampai 28 Juli 2026.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026
+mahasiswa asing,mahasiswa internasional|Pendaftaran mahasiswa baru bagi mahasiswa asing dijadwalkan Juni sampai Juli 2026.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026
+spp gasal,pembayaran spp mahasiswa lama,registrasi semester gasal,ukt gasal,pembayaran ukt mahasiswa lama|Pembayaran SPP mahasiswa lama untuk Semester Gasal 2026/2027: 14 Agustus sampai 3 September 2026.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026
+krs gasal,krs mahasiswa lama,perwalian gasal|Pengisian KRS dan perwalian online mahasiswa lama (Semester Gasal): 14 Agustus sampai 4 September 2026.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026
+pindah kuliah|Pengajuan pindah kuliah dijadwalkan 14 Agustus sampai 4 September 2026.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026
+cuti gasal,cuti akademik gasal|Pengajuan cuti akademik Semester Gasal: 14 Agustus sampai 18 September 2026.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026
+krs mahasiswa baru|Pengisian KRS mahasiswa baru: 14 Agustus sampai 4 September 2026.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026
+pkkmb,orientasi mahasiswa baru|PKKMB berlangsung 31 Agustus sampai 3 September 2026.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026
+semester antara pendaftaran,krs semester antara,perwalian semester antara|Pendaftaran, KRS, dan perwalian Semester Antara: 14 sampai 17 Juli 2026.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026
+semester antara kuliah,ujian semester antara|Kuliah Semester Antara termasuk ujian: 20 Juli sampai 20 Agustus 2026.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026
+nilai semester antara|Batas akhir input nilai Semester Antara: 27 Agustus 2026.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026
+awal kuliah gasal,mulai kuliah gasal|Perkuliahan Semester Gasal dimulai 7 September 2026.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026
+uts gasal|UTS Semester Gasal: 26 sampai 30 Oktober 2026.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026
+uas gasal|UAS Semester Gasal: 28 Desember 2026 sampai 8 Januari 2027.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026/2027
+kkn tematik gasal|KKN Tematik Semester Gasal: September sampai Desember 2026.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026
+pelaksanaan kkn gasal,kkn januari|Pelaksanaan KKN: Januari sampai Februari 2027.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2027
+wisuda oktober,wisuda 2026|Wisuda dijadwalkan Oktober 2026.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026
+sanggah nilai gasal,input nilai gasal|Masa input serta sanggah/perubahan/perbaikan nilai Semester Gasal: 29 Desember 2026 sampai 15 Januari 2027.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2026/2027
+nilai sidang gasal,nilai praktikum gasal|Batas input nilai sidang/ujian akhir dan mata kuliah praktikum ke SIA (Semester Gasal): 22 Februari 2027.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2027
+spp genap,daftar ulang genap,registrasi semester genap,ukt genap|Pembayaran SPP atau pendaftaran ulang Semester Genap: 18 Januari sampai 26 Februari 2027.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2027
+krs genap,bimbingan akademik genap|Pengisian KRS dan bimbingan akademik Semester Genap: 18 Januari sampai 4 Maret 2027.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2027
+cuti genap,cuti akademik genap|Pengajuan cuti akademik Semester Genap: 18 Januari sampai 25 Maret 2027.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2027
+awal kuliah genap,mulai kuliah genap|Perkuliahan Semester Genap dimulai 22 Maret 2027.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2027
+uts genap|UTS Semester Genap: 10 sampai 28 Mei 2027.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2027
+uas genap|UAS Semester Genap: 26 Juli sampai 6 Agustus 2027.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2027
+wisuda april,wisuda 2027|Wisuda dijadwalkan April 2027.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2027
+dies natalis|Dies Natalis dijadwalkan Juni 2027.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2027
+kkn tematik genap|KKN Tematik Semester Genap: Maret sampai Juni 2027.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2027
+kkn agustus|Pelaksanaan KKN: Agustus 2027.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2027
+sanggah nilai genap,input nilai genap|Masa input serta sanggah/perubahan/perbaikan nilai Semester Genap: 27 Juli sampai 13 Agustus 2027.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2027
+nilai sidang genap,nilai praktikum genap|Batas input nilai ujian akhir/sidang dan mata kuliah praktikum ke SIA (Semester Genap): 28 Agustus 2027.|SK Rektor 441/UN45/KP/2026 (data internal MU, rujukan aturan FAQ MU)|2027
+uts,ujian tengah semester|Maksudnya UTS semester gasal atau genap? Coba tulis "UTS gasal" atau "UTS genap".|- (data internal MU, rujukan aturan FAQ MU)|-
+uas,ujian akhir semester|Maksudnya UAS semester gasal atau genap? Coba tulis "UAS gasal" atau "UAS genap".|- (data internal MU, rujukan aturan FAQ MU)|-
+krs,isi krs|KRS untuk semester gasal atau genap, mahasiswa lama atau baru? Sebutkan salah satunya.|- (data internal MU, rujukan aturan FAQ MU)|-
+cuti,cuti akademik|Cuti akademik untuk semester gasal atau genap? Sebutkan salah satunya.|- (data internal MU, rujukan aturan FAQ MU)|-
+spp,bayar spp,ukt,bayar ukt|SPP untuk semester gasal atau genap? Sebutkan salah satunya.|- (data internal MU, rujukan aturan FAQ MU)|-

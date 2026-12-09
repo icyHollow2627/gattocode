@@ -1,0 +1,74 @@
+HASIL PENGUJIAN GENERATOR MEOWFORD UNIVERSITY - VERSI 3.1
+Seluruh data yang dihasilkan merupakan data contoh internal.
+Lingkungan uji: Bash, awk mawk 1.3.4, LC_ALL=C.
+Seed pengujian: 42.
+
+UJI WAJIB 50.000 MAHASISWA
+Perintah yang dijalankan:
+  ./generate_data.sh 50000 42
+  ./rekap_statistik.sh ./data
+  ./verify_data.sh ./data 50000
+
+Hasil: SEMUA PEMERIKSAAN LULUS.
+Termasuk pemeriksaan NIM, email, status akademik, kurikulum, IPS/IPK/SKS,
+jumlah record, kuota per prodi, kode prodi lama, dan label jumlah mahasiswa.
+
+Jumlah baris data:
+  prodi.txt        73
+  matakuliah.txt   4.088
+  mahasiswa.txt    50.000
+  ips.txt          416.559
+  nilai.txt        1.907.245
+  README.txt       103
+
+DISTRIBUSI STATUS MAHASISWA (50.000 RECORD DATA CONTOH INTERNAL)
+  Aktif                    18.452
+  Cuti Akademik             1.291
+  Evaluasi Studi            2.064
+  Gagal Studi/Drop Out      3.138
+  Lulus                    15.977
+  Mengundurkan Diri         1.125
+  Pindah                    1.096
+  Terdaftar                 3.383
+  Terminal Kuliah             463
+  Tidak Terdaftar           3.011
+
+Rekap menghasilkan 50.000 mahasiswa tercatat dan 18.452 mahasiswa berstatus
+Aktif. Status Terdaftar tetap terpisah dari Aktif. Definisi Aktif mengikuti
+FAQ CUTI AKADEMIK, PINDAH, DAN STATUS MAHASISWA: registrasi administrasi dan
+registrasi akademik telah diselesaikan.
+
+UJI REPRODUKSIBILITAS
+Perintah:
+  ./test_reproducibility.sh 50000 42
+
+Hasil: LULUS. Dua eksekusi dengan seed yang sama menghasilkan MD5 identik
+untuk keenam file di data/.
+
+BATAS PENGUJIAN LINTAS AWK
+Lingkungan ini hanya menyediakan mawk 1.3.4; gawk tidak terpasang. Karena itu,
+perbandingan byte demi byte antara mawk dan gawk belum dapat dijalankan di sini.
+Skrip test_reproducibility.sh akan menjalankan pembandingan lintas mawk/gawk
+secara otomatis bila keduanya tersedia.
+
+PEMBARUAN 30 NOVEMBER 2026 - PEMBERSIHAN LABEL DAN SINKRONISASI DATA
+  Nama mata kuliah kode MU*0503 di semester 5 diganti menjadi "Pemodelan Sistem" (kode, SKS, semester tidak berubah).
+  generate_data.sh menghasilkan keluaran identik dengan folder data/ (README, prodi, matakuliah, mahasiswa, ips, nilai).
+  verify_data.sh                  : SEMUA PEMERIKSAAN LULUS
+  test_reproducibility.sh         : MD5 seluruh file identik pada dua eksekusi
+  ./gattocode.sh --cek-db         : HASIL: konsisten (50.000 tercatat / 18.452 Aktif)
+  bash tests/uji_faq.sh           : Lulus 124, Gagal 0
+
+PEMBARUAN 1 DESEMBER 2026 - PENGAYAAN DATABASE SEMUA 73 PRODI (hasil perintah nyata, mawk 1.3.4)
+  grep -rIli kata terlarang di seluruh proyek (kecuali .git) : kosong
+  find nama file berisi kata terlarang                      : kosong
+  bash -n untuk seluruh *.sh                                : semua ok
+  ./gattocode.sh --cek-db                                   : semua [OK]; REKAP 50.000/18.452; KURIKULUM 4.088 (73 x 56); JALUR 5.114 = angkatan 2026; HASIL: konsisten
+  bash tests/uji_faq.sh                                     : selftest 1143 kata kunci 0 gagal; kasus FAQ lama 124/124; kasus mesin data 36/36; TOTAL 160, Gagal 0
+  gattocode.sh --cari vs gattocode_prototype.sh --cari      : 18 pertanyaan identik, 0 beda
+  meowford_generator/verify_data.sh                         : SEMUA PEMERIKSAAN LULUS
+  meowford_generator/test_reproducibility.sh                : MD5 enam berkas identik pada dua eksekusi
+  enrich_database.sh dijalankan dua kali                    : keluaran dan md5 sepuluh CSV identik (idempoten)
+  generate_data.sh 50000 42: mahasiswa.txt, prodi.txt, ips.txt, nilai.txt identik byte demi byte dengan versi sebelumnya; matakuliah.txt berubah nama saja
+    (4.088 baris; kode, SKS, semester, prodi sama; tidak ada nama ganda dalam satu prodi; 1.875 nama unik).
+  Belum diuji: perbandingan lintas mawk/gawk (gawk tidak tersedia).

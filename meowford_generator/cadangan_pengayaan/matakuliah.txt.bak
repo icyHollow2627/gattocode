@@ -1,0 +1,4088 @@
+MU0010101|Pengantar Teknik Sipil|3|1|00001
+MU0010102|Konsep Dasar Teknik Sipil|3|1|00001
+MU0010103|Matematika Dasar untuk Teknik Sipil|3|1|00001
+MU0010104|Praktikum Dasar Teknik Sipil|3|1|00001
+MU0010105|Literasi Digital|2|1|00001
+MU0010106|Bahasa Indonesia Akademik|2|1|00001
+MU0010107|Pendidikan Pancasila|2|1|00001
+MU0010201|Teori dan Praktik Teknik Sipil|3|2|00001
+MU0010202|Metode Analisis Teknik Sipil|3|2|00001
+MU0010203|Statistika Dasar|3|2|00001
+MU0010204|Praktikum Teknik Sipil|3|2|00001
+MU0010205|Aplikasi Komputer|2|2|00001
+MU0010206|Bahasa Inggris Akademik|2|2|00001
+MU0010207|Kewarganegaraan|2|2|00001
+MU0010301|Analisis Lanjut Teknik Sipil|3|3|00001
+MU0010302|Perancangan Teknik Sipil|3|3|00001
+MU0010303|Metode Kuantitatif Terapan|3|3|00001
+MU0010304|Laboratorium Teknik Sipil|3|3|00001
+MU0010305|Komunikasi Akademik|2|3|00001
+MU0010306|Agama dan Etika|2|3|00001
+MU0010307|Kreativitas dan Inovasi|2|3|00001
+MU0010401|Aplikasi Terapan Teknik Sipil|3|4|00001
+MU0010402|Manajemen Teknik Sipil|3|4|00001
+MU0010403|Analisis Data Bidang Studi|3|4|00001
+MU0010404|Praktik Lapangan Teknik Sipil|3|4|00001
+MU0010405|Kewirausahaan|2|4|00001
+MU0010406|Hukum dan Kebijakan|2|4|00001
+MU0010407|Bahasa Inggris Profesi|2|4|00001
+MU0010501|Pengembangan Teknik Sipil|3|5|00001
+MU0010502|Evaluasi Teknik Sipil|3|5|00001
+MU0010503|Pemodelan Sistem|3|5|00001
+MU0010504|Praktikum Lanjut Teknik Sipil|3|5|00001
+MU0010505|Etika Profesi|2|5|00001
+MU0010506|Kepemimpinan|2|5|00001
+MU0010507|Manajemen Proyek|2|5|00001
+MU0010601|Integrasi Keilmuan Teknik Sipil|3|6|00001
+MU0010602|Inovasi Teknik Sipil|3|6|00001
+MU0010603|Metodologi Penelitian|3|6|00001
+MU0010604|Studio Terapan Teknik Sipil|3|6|00001
+MU0010605|Analitik dan Pengambilan Keputusan|2|6|00001
+MU0010606|Pengembangan Karier|2|6|00001
+MU0010607|Pilihan Bidang Studi|2|6|00001
+MU0010701|Proyek Terapan Teknik Sipil|3|7|00001
+MU0010702|Seminar Bidang Studi|3|7|00001
+MU0010703|Riset Terapan|3|7|00001
+MU0010704|Praktik Profesional Teknik Sipil|3|7|00001
+MU0010705|Manajemen Mutu|2|7|00001
+MU0010706|Magang atau Praktik Industri|2|7|00001
+MU0010707|Proposal Penelitian|2|7|00001
+MU0010801|Seminar dan Pendalaman Teknik Sipil|3|8|00001
+MU0010802|Topik Khusus Teknik Sipil|3|8|00001
+MU0010803|Publikasi Ilmiah|3|8|00001
+MU0010804|Skripsi|3|8|00001
+MU0010805|Seminar Hasil|2|8|00001
+MU0010806|Inovasi Bidang Studi|2|8|00001
+MU0010807|Etika Penelitian|2|8|00001
+MU0020101|Pengantar Teknik Mesin|3|1|00002
+MU0020102|Konsep Dasar Teknik Mesin|3|1|00002
+MU0020103|Matematika Dasar untuk Teknik Mesin|3|1|00002
+MU0020104|Praktikum Dasar Teknik Mesin|3|1|00002
+MU0020105|Literasi Digital|2|1|00002
+MU0020106|Bahasa Indonesia Akademik|2|1|00002
+MU0020107|Pendidikan Pancasila|2|1|00002
+MU0020201|Teori dan Praktik Teknik Mesin|3|2|00002
+MU0020202|Metode Analisis Teknik Mesin|3|2|00002
+MU0020203|Statistika Dasar|3|2|00002
+MU0020204|Praktikum Teknik Mesin|3|2|00002
+MU0020205|Aplikasi Komputer|2|2|00002
+MU0020206|Bahasa Inggris Akademik|2|2|00002
+MU0020207|Kewarganegaraan|2|2|00002
+MU0020301|Analisis Lanjut Teknik Mesin|3|3|00002
+MU0020302|Perancangan Teknik Mesin|3|3|00002
+MU0020303|Metode Kuantitatif Terapan|3|3|00002
+MU0020304|Laboratorium Teknik Mesin|3|3|00002
+MU0020305|Komunikasi Akademik|2|3|00002
+MU0020306|Agama dan Etika|2|3|00002
+MU0020307|Kreativitas dan Inovasi|2|3|00002
+MU0020401|Aplikasi Terapan Teknik Mesin|3|4|00002
+MU0020402|Manajemen Teknik Mesin|3|4|00002
+MU0020403|Analisis Data Bidang Studi|3|4|00002
+MU0020404|Praktik Lapangan Teknik Mesin|3|4|00002
+MU0020405|Kewirausahaan|2|4|00002
+MU0020406|Hukum dan Kebijakan|2|4|00002
+MU0020407|Bahasa Inggris Profesi|2|4|00002
+MU0020501|Pengembangan Teknik Mesin|3|5|00002
+MU0020502|Evaluasi Teknik Mesin|3|5|00002
+MU0020503|Pemodelan Sistem|3|5|00002
+MU0020504|Praktikum Lanjut Teknik Mesin|3|5|00002
+MU0020505|Etika Profesi|2|5|00002
+MU0020506|Kepemimpinan|2|5|00002
+MU0020507|Manajemen Proyek|2|5|00002
+MU0020601|Integrasi Keilmuan Teknik Mesin|3|6|00002
+MU0020602|Inovasi Teknik Mesin|3|6|00002
+MU0020603|Metodologi Penelitian|3|6|00002
+MU0020604|Studio Terapan Teknik Mesin|3|6|00002
+MU0020605|Analitik dan Pengambilan Keputusan|2|6|00002
+MU0020606|Pengembangan Karier|2|6|00002
+MU0020607|Pilihan Bidang Studi|2|6|00002
+MU0020701|Proyek Terapan Teknik Mesin|3|7|00002
+MU0020702|Seminar Bidang Studi|3|7|00002
+MU0020703|Riset Terapan|3|7|00002
+MU0020704|Praktik Profesional Teknik Mesin|3|7|00002
+MU0020705|Manajemen Mutu|2|7|00002
+MU0020706|Magang atau Praktik Industri|2|7|00002
+MU0020707|Proposal Penelitian|2|7|00002
+MU0020801|Seminar dan Pendalaman Teknik Mesin|3|8|00002
+MU0020802|Topik Khusus Teknik Mesin|3|8|00002
+MU0020803|Publikasi Ilmiah|3|8|00002
+MU0020804|Skripsi|3|8|00002
+MU0020805|Seminar Hasil|2|8|00002
+MU0020806|Inovasi Bidang Studi|2|8|00002
+MU0020807|Etika Penelitian|2|8|00002
+MU0030101|Pengantar Teknik Industri|3|1|00003
+MU0030102|Konsep Dasar Teknik Industri|3|1|00003
+MU0030103|Matematika Dasar untuk Teknik Industri|3|1|00003
+MU0030104|Praktikum Dasar Teknik Industri|3|1|00003
+MU0030105|Literasi Digital|2|1|00003
+MU0030106|Bahasa Indonesia Akademik|2|1|00003
+MU0030107|Pendidikan Pancasila|2|1|00003
+MU0030201|Teori dan Praktik Teknik Industri|3|2|00003
+MU0030202|Metode Analisis Teknik Industri|3|2|00003
+MU0030203|Statistika Dasar|3|2|00003
+MU0030204|Praktikum Teknik Industri|3|2|00003
+MU0030205|Aplikasi Komputer|2|2|00003
+MU0030206|Bahasa Inggris Akademik|2|2|00003
+MU0030207|Kewarganegaraan|2|2|00003
+MU0030301|Analisis Lanjut Teknik Industri|3|3|00003
+MU0030302|Perancangan Teknik Industri|3|3|00003
+MU0030303|Metode Kuantitatif Terapan|3|3|00003
+MU0030304|Laboratorium Teknik Industri|3|3|00003
+MU0030305|Komunikasi Akademik|2|3|00003
+MU0030306|Agama dan Etika|2|3|00003
+MU0030307|Kreativitas dan Inovasi|2|3|00003
+MU0030401|Aplikasi Terapan Teknik Industri|3|4|00003
+MU0030402|Manajemen Teknik Industri|3|4|00003
+MU0030403|Analisis Data Bidang Studi|3|4|00003
+MU0030404|Praktik Lapangan Teknik Industri|3|4|00003
+MU0030405|Kewirausahaan|2|4|00003
+MU0030406|Hukum dan Kebijakan|2|4|00003
+MU0030407|Bahasa Inggris Profesi|2|4|00003
+MU0030501|Pengembangan Teknik Industri|3|5|00003
+MU0030502|Evaluasi Teknik Industri|3|5|00003
+MU0030503|Pemodelan Sistem|3|5|00003
+MU0030504|Praktikum Lanjut Teknik Industri|3|5|00003
+MU0030505|Etika Profesi|2|5|00003
+MU0030506|Kepemimpinan|2|5|00003
+MU0030507|Manajemen Proyek|2|5|00003
+MU0030601|Integrasi Keilmuan Teknik Industri|3|6|00003
+MU0030602|Inovasi Teknik Industri|3|6|00003
+MU0030603|Metodologi Penelitian|3|6|00003
+MU0030604|Studio Terapan Teknik Industri|3|6|00003
+MU0030605|Analitik dan Pengambilan Keputusan|2|6|00003
+MU0030606|Pengembangan Karier|2|6|00003
+MU0030607|Pilihan Bidang Studi|2|6|00003
+MU0030701|Proyek Terapan Teknik Industri|3|7|00003
+MU0030702|Seminar Bidang Studi|3|7|00003
+MU0030703|Riset Terapan|3|7|00003
+MU0030704|Praktik Profesional Teknik Industri|3|7|00003
+MU0030705|Manajemen Mutu|2|7|00003
+MU0030706|Magang atau Praktik Industri|2|7|00003
+MU0030707|Proposal Penelitian|2|7|00003
+MU0030801|Seminar dan Pendalaman Teknik Industri|3|8|00003
+MU0030802|Topik Khusus Teknik Industri|3|8|00003
+MU0030803|Publikasi Ilmiah|3|8|00003
+MU0030804|Skripsi|3|8|00003
+MU0030805|Seminar Hasil|2|8|00003
+MU0030806|Inovasi Bidang Studi|2|8|00003
+MU0030807|Etika Penelitian|2|8|00003
+MU0040101|Pengantar Teknik Kimia|3|1|00004
+MU0040102|Konsep Dasar Teknik Kimia|3|1|00004
+MU0040103|Matematika Dasar untuk Teknik Kimia|3|1|00004
+MU0040104|Praktikum Dasar Teknik Kimia|3|1|00004
+MU0040105|Literasi Digital|2|1|00004
+MU0040106|Bahasa Indonesia Akademik|2|1|00004
+MU0040107|Pendidikan Pancasila|2|1|00004
+MU0040201|Teori dan Praktik Teknik Kimia|3|2|00004
+MU0040202|Metode Analisis Teknik Kimia|3|2|00004
+MU0040203|Statistika Dasar|3|2|00004
+MU0040204|Praktikum Teknik Kimia|3|2|00004
+MU0040205|Aplikasi Komputer|2|2|00004
+MU0040206|Bahasa Inggris Akademik|2|2|00004
+MU0040207|Kewarganegaraan|2|2|00004
+MU0040301|Analisis Lanjut Teknik Kimia|3|3|00004
+MU0040302|Perancangan Teknik Kimia|3|3|00004
+MU0040303|Metode Kuantitatif Terapan|3|3|00004
+MU0040304|Laboratorium Teknik Kimia|3|3|00004
+MU0040305|Komunikasi Akademik|2|3|00004
+MU0040306|Agama dan Etika|2|3|00004
+MU0040307|Kreativitas dan Inovasi|2|3|00004
+MU0040401|Aplikasi Terapan Teknik Kimia|3|4|00004
+MU0040402|Manajemen Teknik Kimia|3|4|00004
+MU0040403|Analisis Data Bidang Studi|3|4|00004
+MU0040404|Praktik Lapangan Teknik Kimia|3|4|00004
+MU0040405|Kewirausahaan|2|4|00004
+MU0040406|Hukum dan Kebijakan|2|4|00004
+MU0040407|Bahasa Inggris Profesi|2|4|00004
+MU0040501|Pengembangan Teknik Kimia|3|5|00004
+MU0040502|Evaluasi Teknik Kimia|3|5|00004
+MU0040503|Pemodelan Sistem|3|5|00004
+MU0040504|Praktikum Lanjut Teknik Kimia|3|5|00004
+MU0040505|Etika Profesi|2|5|00004
+MU0040506|Kepemimpinan|2|5|00004
+MU0040507|Manajemen Proyek|2|5|00004
+MU0040601|Integrasi Keilmuan Teknik Kimia|3|6|00004
+MU0040602|Inovasi Teknik Kimia|3|6|00004
+MU0040603|Metodologi Penelitian|3|6|00004
+MU0040604|Studio Terapan Teknik Kimia|3|6|00004
+MU0040605|Analitik dan Pengambilan Keputusan|2|6|00004
+MU0040606|Pengembangan Karier|2|6|00004
+MU0040607|Pilihan Bidang Studi|2|6|00004
+MU0040701|Proyek Terapan Teknik Kimia|3|7|00004
+MU0040702|Seminar Bidang Studi|3|7|00004
+MU0040703|Riset Terapan|3|7|00004
+MU0040704|Praktik Profesional Teknik Kimia|3|7|00004
+MU0040705|Manajemen Mutu|2|7|00004
+MU0040706|Magang atau Praktik Industri|2|7|00004
+MU0040707|Proposal Penelitian|2|7|00004
+MU0040801|Seminar dan Pendalaman Teknik Kimia|3|8|00004
+MU0040802|Topik Khusus Teknik Kimia|3|8|00004
+MU0040803|Publikasi Ilmiah|3|8|00004
+MU0040804|Skripsi|3|8|00004
+MU0040805|Seminar Hasil|2|8|00004
+MU0040806|Inovasi Bidang Studi|2|8|00004
+MU0040807|Etika Penelitian|2|8|00004
+MU0050101|Pengantar Arsitektur|3|1|00005
+MU0050102|Konsep Dasar Arsitektur|3|1|00005
+MU0050103|Matematika Dasar untuk Arsitektur|3|1|00005
+MU0050104|Praktikum Dasar Arsitektur|3|1|00005
+MU0050105|Literasi Digital|2|1|00005
+MU0050106|Bahasa Indonesia Akademik|2|1|00005
+MU0050107|Pendidikan Pancasila|2|1|00005
+MU0050201|Teori dan Praktik Arsitektur|3|2|00005
+MU0050202|Metode Analisis Arsitektur|3|2|00005
+MU0050203|Statistika Dasar|3|2|00005
+MU0050204|Praktikum Arsitektur|3|2|00005
+MU0050205|Aplikasi Komputer|2|2|00005
+MU0050206|Bahasa Inggris Akademik|2|2|00005
+MU0050207|Kewarganegaraan|2|2|00005
+MU0050301|Analisis Lanjut Arsitektur|3|3|00005
+MU0050302|Perancangan Arsitektur|3|3|00005
+MU0050303|Metode Kuantitatif Terapan|3|3|00005
+MU0050304|Laboratorium Arsitektur|3|3|00005
+MU0050305|Komunikasi Akademik|2|3|00005
+MU0050306|Agama dan Etika|2|3|00005
+MU0050307|Kreativitas dan Inovasi|2|3|00005
+MU0050401|Aplikasi Terapan Arsitektur|3|4|00005
+MU0050402|Manajemen Arsitektur|3|4|00005
+MU0050403|Analisis Data Bidang Studi|3|4|00005
+MU0050404|Praktik Lapangan Arsitektur|3|4|00005
+MU0050405|Kewirausahaan|2|4|00005
+MU0050406|Hukum dan Kebijakan|2|4|00005
+MU0050407|Bahasa Inggris Profesi|2|4|00005
+MU0050501|Pengembangan Arsitektur|3|5|00005
+MU0050502|Evaluasi Arsitektur|3|5|00005
+MU0050503|Pemodelan Sistem|3|5|00005
+MU0050504|Praktikum Lanjut Arsitektur|3|5|00005
+MU0050505|Etika Profesi|2|5|00005
+MU0050506|Kepemimpinan|2|5|00005
+MU0050507|Manajemen Proyek|2|5|00005
+MU0050601|Integrasi Keilmuan Arsitektur|3|6|00005
+MU0050602|Inovasi Arsitektur|3|6|00005
+MU0050603|Metodologi Penelitian|3|6|00005
+MU0050604|Studio Terapan Arsitektur|3|6|00005
+MU0050605|Analitik dan Pengambilan Keputusan|2|6|00005
+MU0050606|Pengembangan Karier|2|6|00005
+MU0050607|Pilihan Bidang Studi|2|6|00005
+MU0050701|Proyek Terapan Arsitektur|3|7|00005
+MU0050702|Seminar Bidang Studi|3|7|00005
+MU0050703|Riset Terapan|3|7|00005
+MU0050704|Praktik Profesional Arsitektur|3|7|00005
+MU0050705|Manajemen Mutu|2|7|00005
+MU0050706|Magang atau Praktik Industri|2|7|00005
+MU0050707|Proposal Penelitian|2|7|00005
+MU0050801|Seminar dan Pendalaman Arsitektur|3|8|00005
+MU0050802|Topik Khusus Arsitektur|3|8|00005
+MU0050803|Publikasi Ilmiah|3|8|00005
+MU0050804|Skripsi|3|8|00005
+MU0050805|Seminar Hasil|2|8|00005
+MU0050806|Inovasi Bidang Studi|2|8|00005
+MU0050807|Etika Penelitian|2|8|00005
+MU0060101|Pengantar Teknik Elektro|3|1|00006
+MU0060102|Konsep Dasar Teknik Elektro|3|1|00006
+MU0060103|Matematika Dasar untuk Teknik Elektro|3|1|00006
+MU0060104|Praktikum Dasar Teknik Elektro|3|1|00006
+MU0060105|Literasi Digital|2|1|00006
+MU0060106|Bahasa Indonesia Akademik|2|1|00006
+MU0060107|Pendidikan Pancasila|2|1|00006
+MU0060201|Teori dan Praktik Teknik Elektro|3|2|00006
+MU0060202|Metode Analisis Teknik Elektro|3|2|00006
+MU0060203|Statistika Dasar|3|2|00006
+MU0060204|Praktikum Teknik Elektro|3|2|00006
+MU0060205|Aplikasi Komputer|2|2|00006
+MU0060206|Bahasa Inggris Akademik|2|2|00006
+MU0060207|Kewarganegaraan|2|2|00006
+MU0060301|Analisis Lanjut Teknik Elektro|3|3|00006
+MU0060302|Perancangan Teknik Elektro|3|3|00006
+MU0060303|Metode Kuantitatif Terapan|3|3|00006
+MU0060304|Laboratorium Teknik Elektro|3|3|00006
+MU0060305|Komunikasi Akademik|2|3|00006
+MU0060306|Agama dan Etika|2|3|00006
+MU0060307|Kreativitas dan Inovasi|2|3|00006
+MU0060401|Aplikasi Terapan Teknik Elektro|3|4|00006
+MU0060402|Manajemen Teknik Elektro|3|4|00006
+MU0060403|Analisis Data Bidang Studi|3|4|00006
+MU0060404|Praktik Lapangan Teknik Elektro|3|4|00006
+MU0060405|Kewirausahaan|2|4|00006
+MU0060406|Hukum dan Kebijakan|2|4|00006
+MU0060407|Bahasa Inggris Profesi|2|4|00006
+MU0060501|Pengembangan Teknik Elektro|3|5|00006
+MU0060502|Evaluasi Teknik Elektro|3|5|00006
+MU0060503|Pemodelan Sistem|3|5|00006
+MU0060504|Praktikum Lanjut Teknik Elektro|3|5|00006
+MU0060505|Etika Profesi|2|5|00006
+MU0060506|Kepemimpinan|2|5|00006
+MU0060507|Manajemen Proyek|2|5|00006
+MU0060601|Integrasi Keilmuan Teknik Elektro|3|6|00006
+MU0060602|Inovasi Teknik Elektro|3|6|00006
+MU0060603|Metodologi Penelitian|3|6|00006
+MU0060604|Studio Terapan Teknik Elektro|3|6|00006
+MU0060605|Analitik dan Pengambilan Keputusan|2|6|00006
+MU0060606|Pengembangan Karier|2|6|00006
+MU0060607|Pilihan Bidang Studi|2|6|00006
+MU0060701|Proyek Terapan Teknik Elektro|3|7|00006
+MU0060702|Seminar Bidang Studi|3|7|00006
+MU0060703|Riset Terapan|3|7|00006
+MU0060704|Praktik Profesional Teknik Elektro|3|7|00006
+MU0060705|Manajemen Mutu|2|7|00006
+MU0060706|Magang atau Praktik Industri|2|7|00006
+MU0060707|Proposal Penelitian|2|7|00006
+MU0060801|Seminar dan Pendalaman Teknik Elektro|3|8|00006
+MU0060802|Topik Khusus Teknik Elektro|3|8|00006
+MU0060803|Publikasi Ilmiah|3|8|00006
+MU0060804|Skripsi|3|8|00006
+MU0060805|Seminar Hasil|2|8|00006
+MU0060806|Inovasi Bidang Studi|2|8|00006
+MU0060807|Etika Penelitian|2|8|00006
+MU0070101|Pengantar Teknologi Informasi|3|1|00007
+MU0070102|Matematika Diskrit|3|1|00007
+MU0070103|Logika Informatika|3|1|00007
+MU0070104|Algoritma dan Pemrograman I|3|1|00007
+MU0070105|Sistem Digital|2|1|00007
+MU0070106|Bahasa Indonesia Akademik|2|1|00007
+MU0070107|Pendidikan Pancasila|2|1|00007
+MU0070201|Struktur Data|3|2|00007
+MU0070202|Kalkulus|3|2|00007
+MU0070203|Algoritma dan Pemrograman II|3|2|00007
+MU0070204|Arsitektur dan Organisasi Komputer|3|2|00007
+MU0070205|Sistem Operasi|2|2|00007
+MU0070206|Bahasa Inggris Akademik|2|2|00007
+MU0070207|Kewarganegaraan|2|2|00007
+MU0070301|Pemrograman Berorientasi Objek|3|3|00007
+MU0070302|Basis Data|3|3|00007
+MU0070303|Jaringan Komputer|3|3|00007
+MU0070304|Statistika dan Probabilitas|3|3|00007
+MU0070305|Analisis Algoritma|2|3|00007
+MU0070306|Interaksi Manusia dan Komputer|2|3|00007
+MU0070307|Etika Profesi|2|3|00007
+MU0070401|Pemrograman Web|3|4|00007
+MU0070402|Rekayasa Perangkat Lunak|3|4|00007
+MU0070403|Sistem Manajemen Basis Data|3|4|00007
+MU0070404|Administrasi Sistem|3|4|00007
+MU0070405|Jaringan Komputer Lanjut|2|4|00007
+MU0070406|Pemrograman Mobile|2|4|00007
+MU0070407|Matematika Komputasi|2|4|00007
+MU0070501|Kecerdasan Buatan|3|5|00007
+MU0070502|Pembelajaran Mesin|3|5|00007
+MU0070503|Keamanan Informasi|3|5|00007
+MU0070504|Komputasi Awan|3|5|00007
+MU0070505|Data Mining|2|5|00007
+MU0070506|Analisis dan Desain Sistem|2|5|00007
+MU0070507|Metodologi Penelitian|2|5|00007
+MU0070601|Pembelajaran Mendalam|3|6|00007
+MU0070602|Sistem Terdistribusi|3|6|00007
+MU0070603|DevOps dan Otomasi|3|6|00007
+MU0070604|Rekayasa Data|3|6|00007
+MU0070605|Desain Pengalaman Pengguna|2|6|00007
+MU0070606|Pengujian Perangkat Lunak|2|6|00007
+MU0070607|Kewirausahaan Digital|2|6|00007
+MU0070701|Big Data Analytics|3|7|00007
+MU0070702|Pemrosesan Bahasa Alami|3|7|00007
+MU0070703|Computer Vision|3|7|00007
+MU0070704|Manajemen Proyek TI|3|7|00007
+MU0070705|Proposal Penelitian|2|7|00007
+MU0070706|Tata Kelola TI|2|7|00007
+MU0070707|Kerja Praktik|2|7|00007
+MU0070801|Arsitektur Enterprise|3|8|00007
+MU0070802|Forensik Digital|3|8|00007
+MU0070803|Audit Sistem Informasi|3|8|00007
+MU0070804|Skripsi|3|8|00007
+MU0070805|Seminar Hasil|2|8|00007
+MU0070806|Inovasi Produk Digital|2|8|00007
+MU0070807|Etika Penelitian|2|8|00007
+MU0080101|Pengantar Sistem Informasi|3|1|00008
+MU0080102|Konsep Dasar Sistem Informasi|3|1|00008
+MU0080103|Matematika Dasar untuk Sistem Informasi|3|1|00008
+MU0080104|Praktikum Dasar Sistem Informasi|3|1|00008
+MU0080105|Literasi Digital|2|1|00008
+MU0080106|Bahasa Indonesia Akademik|2|1|00008
+MU0080107|Pendidikan Pancasila|2|1|00008
+MU0080201|Teori dan Praktik Sistem Informasi|3|2|00008
+MU0080202|Metode Analisis Sistem Informasi|3|2|00008
+MU0080203|Statistika Dasar|3|2|00008
+MU0080204|Praktikum Sistem Informasi|3|2|00008
+MU0080205|Aplikasi Komputer|2|2|00008
+MU0080206|Bahasa Inggris Akademik|2|2|00008
+MU0080207|Kewarganegaraan|2|2|00008
+MU0080301|Analisis Lanjut Sistem Informasi|3|3|00008
+MU0080302|Perancangan Sistem Informasi|3|3|00008
+MU0080303|Metode Kuantitatif Terapan|3|3|00008
+MU0080304|Laboratorium Sistem Informasi|3|3|00008
+MU0080305|Komunikasi Akademik|2|3|00008
+MU0080306|Agama dan Etika|2|3|00008
+MU0080307|Kreativitas dan Inovasi|2|3|00008
+MU0080401|Aplikasi Terapan Sistem Informasi|3|4|00008
+MU0080402|Manajemen Sistem Informasi|3|4|00008
+MU0080403|Analisis Data Bidang Studi|3|4|00008
+MU0080404|Praktik Lapangan Sistem Informasi|3|4|00008
+MU0080405|Kewirausahaan|2|4|00008
+MU0080406|Hukum dan Kebijakan|2|4|00008
+MU0080407|Bahasa Inggris Profesi|2|4|00008
+MU0080501|Pengembangan Sistem Informasi|3|5|00008
+MU0080502|Evaluasi Sistem Informasi|3|5|00008
+MU0080503|Pemodelan Sistem|3|5|00008
+MU0080504|Praktikum Lanjut Sistem Informasi|3|5|00008
+MU0080505|Etika Profesi|2|5|00008
+MU0080506|Kepemimpinan|2|5|00008
+MU0080507|Manajemen Proyek|2|5|00008
+MU0080601|Integrasi Keilmuan Sistem Informasi|3|6|00008
+MU0080602|Inovasi Sistem Informasi|3|6|00008
+MU0080603|Metodologi Penelitian|3|6|00008
+MU0080604|Studio Terapan Sistem Informasi|3|6|00008
+MU0080605|Analitik dan Pengambilan Keputusan|2|6|00008
+MU0080606|Pengembangan Karier|2|6|00008
+MU0080607|Pilihan Bidang Studi|2|6|00008
+MU0080701|Proyek Terapan Sistem Informasi|3|7|00008
+MU0080702|Seminar Bidang Studi|3|7|00008
+MU0080703|Riset Terapan|3|7|00008
+MU0080704|Praktik Profesional Sistem Informasi|3|7|00008
+MU0080705|Manajemen Mutu|2|7|00008
+MU0080706|Magang atau Praktik Industri|2|7|00008
+MU0080707|Proposal Penelitian|2|7|00008
+MU0080801|Seminar dan Pendalaman Sistem Informasi|3|8|00008
+MU0080802|Topik Khusus Sistem Informasi|3|8|00008
+MU0080803|Publikasi Ilmiah|3|8|00008
+MU0080804|Skripsi|3|8|00008
+MU0080805|Seminar Hasil|2|8|00008
+MU0080806|Inovasi Bidang Studi|2|8|00008
+MU0080807|Etika Penelitian|2|8|00008
+MU0090101|Pengantar Teknik Material|3|1|00009
+MU0090102|Konsep Dasar Teknik Material|3|1|00009
+MU0090103|Matematika Dasar untuk Teknik Material|3|1|00009
+MU0090104|Praktikum Dasar Teknik Material|3|1|00009
+MU0090105|Literasi Digital|2|1|00009
+MU0090106|Bahasa Indonesia Akademik|2|1|00009
+MU0090107|Pendidikan Pancasila|2|1|00009
+MU0090201|Teori dan Praktik Teknik Material|3|2|00009
+MU0090202|Metode Analisis Teknik Material|3|2|00009
+MU0090203|Statistika Dasar|3|2|00009
+MU0090204|Praktikum Teknik Material|3|2|00009
+MU0090205|Aplikasi Komputer|2|2|00009
+MU0090206|Bahasa Inggris Akademik|2|2|00009
+MU0090207|Kewarganegaraan|2|2|00009
+MU0090301|Analisis Lanjut Teknik Material|3|3|00009
+MU0090302|Perancangan Teknik Material|3|3|00009
+MU0090303|Metode Kuantitatif Terapan|3|3|00009
+MU0090304|Laboratorium Teknik Material|3|3|00009
+MU0090305|Komunikasi Akademik|2|3|00009
+MU0090306|Agama dan Etika|2|3|00009
+MU0090307|Kreativitas dan Inovasi|2|3|00009
+MU0090401|Aplikasi Terapan Teknik Material|3|4|00009
+MU0090402|Manajemen Teknik Material|3|4|00009
+MU0090403|Analisis Data Bidang Studi|3|4|00009
+MU0090404|Praktik Lapangan Teknik Material|3|4|00009
+MU0090405|Kewirausahaan|2|4|00009
+MU0090406|Hukum dan Kebijakan|2|4|00009
+MU0090407|Bahasa Inggris Profesi|2|4|00009
+MU0090501|Pengembangan Teknik Material|3|5|00009
+MU0090502|Evaluasi Teknik Material|3|5|00009
+MU0090503|Pemodelan Sistem|3|5|00009
+MU0090504|Praktikum Lanjut Teknik Material|3|5|00009
+MU0090505|Etika Profesi|2|5|00009
+MU0090506|Kepemimpinan|2|5|00009
+MU0090507|Manajemen Proyek|2|5|00009
+MU0090601|Integrasi Keilmuan Teknik Material|3|6|00009
+MU0090602|Inovasi Teknik Material|3|6|00009
+MU0090603|Metodologi Penelitian|3|6|00009
+MU0090604|Studio Terapan Teknik Material|3|6|00009
+MU0090605|Analitik dan Pengambilan Keputusan|2|6|00009
+MU0090606|Pengembangan Karier|2|6|00009
+MU0090607|Pilihan Bidang Studi|2|6|00009
+MU0090701|Proyek Terapan Teknik Material|3|7|00009
+MU0090702|Seminar Bidang Studi|3|7|00009
+MU0090703|Riset Terapan|3|7|00009
+MU0090704|Praktik Profesional Teknik Material|3|7|00009
+MU0090705|Manajemen Mutu|2|7|00009
+MU0090706|Magang atau Praktik Industri|2|7|00009
+MU0090707|Proposal Penelitian|2|7|00009
+MU0090801|Seminar dan Pendalaman Teknik Material|3|8|00009
+MU0090802|Topik Khusus Teknik Material|3|8|00009
+MU0090803|Publikasi Ilmiah|3|8|00009
+MU0090804|Skripsi|3|8|00009
+MU0090805|Seminar Hasil|2|8|00009
+MU0090806|Inovasi Bidang Studi|2|8|00009
+MU0090807|Etika Penelitian|2|8|00009
+MU0100101|Pengantar Teknik Logistik|3|1|00010
+MU0100102|Konsep Dasar Teknik Logistik|3|1|00010
+MU0100103|Matematika Dasar untuk Teknik Logistik|3|1|00010
+MU0100104|Praktikum Dasar Teknik Logistik|3|1|00010
+MU0100105|Literasi Digital|2|1|00010
+MU0100106|Bahasa Indonesia Akademik|2|1|00010
+MU0100107|Pendidikan Pancasila|2|1|00010
+MU0100201|Teori dan Praktik Teknik Logistik|3|2|00010
+MU0100202|Metode Analisis Teknik Logistik|3|2|00010
+MU0100203|Statistika Dasar|3|2|00010
+MU0100204|Praktikum Teknik Logistik|3|2|00010
+MU0100205|Aplikasi Komputer|2|2|00010
+MU0100206|Bahasa Inggris Akademik|2|2|00010
+MU0100207|Kewarganegaraan|2|2|00010
+MU0100301|Analisis Lanjut Teknik Logistik|3|3|00010
+MU0100302|Perancangan Teknik Logistik|3|3|00010
+MU0100303|Metode Kuantitatif Terapan|3|3|00010
+MU0100304|Laboratorium Teknik Logistik|3|3|00010
+MU0100305|Komunikasi Akademik|2|3|00010
+MU0100306|Agama dan Etika|2|3|00010
+MU0100307|Kreativitas dan Inovasi|2|3|00010
+MU0100401|Aplikasi Terapan Teknik Logistik|3|4|00010
+MU0100402|Manajemen Teknik Logistik|3|4|00010
+MU0100403|Analisis Data Bidang Studi|3|4|00010
+MU0100404|Praktik Lapangan Teknik Logistik|3|4|00010
+MU0100405|Kewirausahaan|2|4|00010
+MU0100406|Hukum dan Kebijakan|2|4|00010
+MU0100407|Bahasa Inggris Profesi|2|4|00010
+MU0100501|Pengembangan Teknik Logistik|3|5|00010
+MU0100502|Evaluasi Teknik Logistik|3|5|00010
+MU0100503|Pemodelan Sistem|3|5|00010
+MU0100504|Praktikum Lanjut Teknik Logistik|3|5|00010
+MU0100505|Etika Profesi|2|5|00010
+MU0100506|Kepemimpinan|2|5|00010
+MU0100507|Manajemen Proyek|2|5|00010
+MU0100601|Integrasi Keilmuan Teknik Logistik|3|6|00010
+MU0100602|Inovasi Teknik Logistik|3|6|00010
+MU0100603|Metodologi Penelitian|3|6|00010
+MU0100604|Studio Terapan Teknik Logistik|3|6|00010
+MU0100605|Analitik dan Pengambilan Keputusan|2|6|00010
+MU0100606|Pengembangan Karier|2|6|00010
+MU0100607|Pilihan Bidang Studi|2|6|00010
+MU0100701|Proyek Terapan Teknik Logistik|3|7|00010
+MU0100702|Seminar Bidang Studi|3|7|00010
+MU0100703|Riset Terapan|3|7|00010
+MU0100704|Praktik Profesional Teknik Logistik|3|7|00010
+MU0100705|Manajemen Mutu|2|7|00010
+MU0100706|Magang atau Praktik Industri|2|7|00010
+MU0100707|Proposal Penelitian|2|7|00010
+MU0100801|Seminar dan Pendalaman Teknik Logistik|3|8|00010
+MU0100802|Topik Khusus Teknik Logistik|3|8|00010
+MU0100803|Publikasi Ilmiah|3|8|00010
+MU0100804|Skripsi|3|8|00010
+MU0100805|Seminar Hasil|2|8|00010
+MU0100806|Inovasi Bidang Studi|2|8|00010
+MU0100807|Etika Penelitian|2|8|00010
+MU0110101|Pengantar Magister Teknik Sipil|3|1|00011
+MU0110102|Konsep Dasar Magister Teknik Sipil|3|1|00011
+MU0110103|Matematika Dasar untuk Magister Teknik Sipil|3|1|00011
+MU0110104|Praktikum Dasar Magister Teknik Sipil|3|1|00011
+MU0110105|Literasi Digital|2|1|00011
+MU0110106|Bahasa Indonesia Akademik|2|1|00011
+MU0110107|Pendidikan Pancasila|2|1|00011
+MU0110201|Teori dan Praktik Magister Teknik Sipil|3|2|00011
+MU0110202|Metode Analisis Magister Teknik Sipil|3|2|00011
+MU0110203|Statistika Dasar|3|2|00011
+MU0110204|Praktikum Magister Teknik Sipil|3|2|00011
+MU0110205|Aplikasi Komputer|2|2|00011
+MU0110206|Bahasa Inggris Akademik|2|2|00011
+MU0110207|Kewarganegaraan|2|2|00011
+MU0110301|Analisis Lanjut Magister Teknik Sipil|3|3|00011
+MU0110302|Perancangan Magister Teknik Sipil|3|3|00011
+MU0110303|Metode Kuantitatif Terapan|3|3|00011
+MU0110304|Laboratorium Magister Teknik Sipil|3|3|00011
+MU0110305|Komunikasi Akademik|2|3|00011
+MU0110306|Agama dan Etika|2|3|00011
+MU0110307|Kreativitas dan Inovasi|2|3|00011
+MU0110401|Aplikasi Terapan Magister Teknik Sipil|3|4|00011
+MU0110402|Manajemen Magister Teknik Sipil|3|4|00011
+MU0110403|Analisis Data Bidang Studi|3|4|00011
+MU0110404|Praktik Lapangan Magister Teknik Sipil|3|4|00011
+MU0110405|Kewirausahaan|2|4|00011
+MU0110406|Hukum dan Kebijakan|2|4|00011
+MU0110407|Bahasa Inggris Profesi|2|4|00011
+MU0110501|Pengembangan Magister Teknik Sipil|3|5|00011
+MU0110502|Evaluasi Magister Teknik Sipil|3|5|00011
+MU0110503|Pemodelan Sistem|3|5|00011
+MU0110504|Praktikum Lanjut Magister Teknik Sipil|3|5|00011
+MU0110505|Etika Profesi|2|5|00011
+MU0110506|Kepemimpinan|2|5|00011
+MU0110507|Manajemen Proyek|2|5|00011
+MU0110601|Integrasi Keilmuan Magister Teknik Sipil|3|6|00011
+MU0110602|Inovasi Magister Teknik Sipil|3|6|00011
+MU0110603|Metodologi Penelitian|3|6|00011
+MU0110604|Studio Terapan Magister Teknik Sipil|3|6|00011
+MU0110605|Analitik dan Pengambilan Keputusan|2|6|00011
+MU0110606|Pengembangan Karier|2|6|00011
+MU0110607|Pilihan Bidang Studi|2|6|00011
+MU0110701|Proyek Terapan Magister Teknik Sipil|3|7|00011
+MU0110702|Seminar Bidang Studi|3|7|00011
+MU0110703|Riset Terapan|3|7|00011
+MU0110704|Praktik Profesional Magister Teknik Sipil|3|7|00011
+MU0110705|Manajemen Mutu|2|7|00011
+MU0110706|Magang atau Praktik Industri|2|7|00011
+MU0110707|Proposal Penelitian|2|7|00011
+MU0110801|Seminar dan Pendalaman Magister Teknik Sipil|3|8|00011
+MU0110802|Topik Khusus Magister Teknik Sipil|3|8|00011
+MU0110803|Publikasi Ilmiah|3|8|00011
+MU0110804|Skripsi|3|8|00011
+MU0110805|Seminar Hasil|2|8|00011
+MU0110806|Inovasi Bidang Studi|2|8|00011
+MU0110807|Etika Penelitian|2|8|00011
+MU0120101|Pengantar Magister Teknologi Informasi|3|1|00012
+MU0120102|Konsep Dasar Magister Teknologi Informasi|3|1|00012
+MU0120103|Matematika Dasar untuk Magister Teknologi Informasi|3|1|00012
+MU0120104|Praktikum Dasar Magister Teknologi Informasi|3|1|00012
+MU0120105|Literasi Digital|2|1|00012
+MU0120106|Bahasa Indonesia Akademik|2|1|00012
+MU0120107|Pendidikan Pancasila|2|1|00012
+MU0120201|Teori dan Praktik Magister Teknologi Informasi|3|2|00012
+MU0120202|Metode Analisis Magister Teknologi Informasi|3|2|00012
+MU0120203|Statistika Dasar|3|2|00012
+MU0120204|Praktikum Magister Teknologi Informasi|3|2|00012
+MU0120205|Aplikasi Komputer|2|2|00012
+MU0120206|Bahasa Inggris Akademik|2|2|00012
+MU0120207|Kewarganegaraan|2|2|00012
+MU0120301|Analisis Lanjut Magister Teknologi Informasi|3|3|00012
+MU0120302|Perancangan Magister Teknologi Informasi|3|3|00012
+MU0120303|Metode Kuantitatif Terapan|3|3|00012
+MU0120304|Laboratorium Magister Teknologi Informasi|3|3|00012
+MU0120305|Komunikasi Akademik|2|3|00012
+MU0120306|Agama dan Etika|2|3|00012
+MU0120307|Kreativitas dan Inovasi|2|3|00012
+MU0120401|Aplikasi Terapan Magister Teknologi Informasi|3|4|00012
+MU0120402|Manajemen Magister Teknologi Informasi|3|4|00012
+MU0120403|Analisis Data Bidang Studi|3|4|00012
+MU0120404|Praktik Lapangan Magister Teknologi Informasi|3|4|00012
+MU0120405|Kewirausahaan|2|4|00012
+MU0120406|Hukum dan Kebijakan|2|4|00012
+MU0120407|Bahasa Inggris Profesi|2|4|00012
+MU0120501|Pengembangan Magister Teknologi Informasi|3|5|00012
+MU0120502|Evaluasi Magister Teknologi Informasi|3|5|00012
+MU0120503|Pemodelan Sistem|3|5|00012
+MU0120504|Praktikum Lanjut Magister Teknologi Informasi|3|5|00012
+MU0120505|Etika Profesi|2|5|00012
+MU0120506|Kepemimpinan|2|5|00012
+MU0120507|Manajemen Proyek|2|5|00012
+MU0120601|Integrasi Keilmuan Magister Teknologi Informasi|3|6|00012
+MU0120602|Inovasi Magister Teknologi Informasi|3|6|00012
+MU0120603|Metodologi Penelitian|3|6|00012
+MU0120604|Studio Terapan Magister Teknologi Informasi|3|6|00012
+MU0120605|Analitik dan Pengambilan Keputusan|2|6|00012
+MU0120606|Pengembangan Karier|2|6|00012
+MU0120607|Pilihan Bidang Studi|2|6|00012
+MU0120701|Proyek Terapan Magister Teknologi Informasi|3|7|00012
+MU0120702|Seminar Bidang Studi|3|7|00012
+MU0120703|Riset Terapan|3|7|00012
+MU0120704|Praktik Profesional Magister Teknologi Informasi|3|7|00012
+MU0120705|Manajemen Mutu|2|7|00012
+MU0120706|Magang atau Praktik Industri|2|7|00012
+MU0120707|Proposal Penelitian|2|7|00012
+MU0120801|Seminar dan Pendalaman Magister Teknologi Informasi|3|8|00012
+MU0120802|Topik Khusus Magister Teknologi Informasi|3|8|00012
+MU0120803|Publikasi Ilmiah|3|8|00012
+MU0120804|Skripsi|3|8|00012
+MU0120805|Seminar Hasil|2|8|00012
+MU0120806|Inovasi Bidang Studi|2|8|00012
+MU0120807|Etika Penelitian|2|8|00012
+MU0130101|Pengantar Doktor Ilmu Teknik|3|1|00013
+MU0130102|Konsep Dasar Doktor Ilmu Teknik|3|1|00013
+MU0130103|Matematika Dasar untuk Doktor Ilmu Teknik|3|1|00013
+MU0130104|Praktikum Dasar Doktor Ilmu Teknik|3|1|00013
+MU0130105|Literasi Digital|2|1|00013
+MU0130106|Bahasa Indonesia Akademik|2|1|00013
+MU0130107|Pendidikan Pancasila|2|1|00013
+MU0130201|Teori dan Praktik Doktor Ilmu Teknik|3|2|00013
+MU0130202|Metode Analisis Doktor Ilmu Teknik|3|2|00013
+MU0130203|Statistika Dasar|3|2|00013
+MU0130204|Praktikum Doktor Ilmu Teknik|3|2|00013
+MU0130205|Aplikasi Komputer|2|2|00013
+MU0130206|Bahasa Inggris Akademik|2|2|00013
+MU0130207|Kewarganegaraan|2|2|00013
+MU0130301|Analisis Lanjut Doktor Ilmu Teknik|3|3|00013
+MU0130302|Perancangan Doktor Ilmu Teknik|3|3|00013
+MU0130303|Metode Kuantitatif Terapan|3|3|00013
+MU0130304|Laboratorium Doktor Ilmu Teknik|3|3|00013
+MU0130305|Komunikasi Akademik|2|3|00013
+MU0130306|Agama dan Etika|2|3|00013
+MU0130307|Kreativitas dan Inovasi|2|3|00013
+MU0130401|Aplikasi Terapan Doktor Ilmu Teknik|3|4|00013
+MU0130402|Manajemen Doktor Ilmu Teknik|3|4|00013
+MU0130403|Analisis Data Bidang Studi|3|4|00013
+MU0130404|Praktik Lapangan Doktor Ilmu Teknik|3|4|00013
+MU0130405|Kewirausahaan|2|4|00013
+MU0130406|Hukum dan Kebijakan|2|4|00013
+MU0130407|Bahasa Inggris Profesi|2|4|00013
+MU0130501|Pengembangan Doktor Ilmu Teknik|3|5|00013
+MU0130502|Evaluasi Doktor Ilmu Teknik|3|5|00013
+MU0130503|Pemodelan Sistem|3|5|00013
+MU0130504|Praktikum Lanjut Doktor Ilmu Teknik|3|5|00013
+MU0130505|Etika Profesi|2|5|00013
+MU0130506|Kepemimpinan|2|5|00013
+MU0130507|Manajemen Proyek|2|5|00013
+MU0130601|Integrasi Keilmuan Doktor Ilmu Teknik|3|6|00013
+MU0130602|Inovasi Doktor Ilmu Teknik|3|6|00013
+MU0130603|Metodologi Penelitian|3|6|00013
+MU0130604|Studio Terapan Doktor Ilmu Teknik|3|6|00013
+MU0130605|Analitik dan Pengambilan Keputusan|2|6|00013
+MU0130606|Pengembangan Karier|2|6|00013
+MU0130607|Pilihan Bidang Studi|2|6|00013
+MU0130701|Proyek Terapan Doktor Ilmu Teknik|3|7|00013
+MU0130702|Seminar Bidang Studi|3|7|00013
+MU0130703|Riset Terapan|3|7|00013
+MU0130704|Praktik Profesional Doktor Ilmu Teknik|3|7|00013
+MU0130705|Manajemen Mutu|2|7|00013
+MU0130706|Magang atau Praktik Industri|2|7|00013
+MU0130707|Proposal Penelitian|2|7|00013
+MU0130801|Seminar dan Pendalaman Doktor Ilmu Teknik|3|8|00013
+MU0130802|Topik Khusus Doktor Ilmu Teknik|3|8|00013
+MU0130803|Publikasi Ilmiah|3|8|00013
+MU0130804|Skripsi|3|8|00013
+MU0130805|Seminar Hasil|2|8|00013
+MU0130806|Inovasi Bidang Studi|2|8|00013
+MU0130807|Etika Penelitian|2|8|00013
+MU0140101|Pengantar Manajemen|3|1|00014
+MU0140102|Konsep Dasar Manajemen|3|1|00014
+MU0140103|Matematika Dasar untuk Manajemen|3|1|00014
+MU0140104|Praktikum Dasar Manajemen|3|1|00014
+MU0140105|Literasi Digital|2|1|00014
+MU0140106|Bahasa Indonesia Akademik|2|1|00014
+MU0140107|Pendidikan Pancasila|2|1|00014
+MU0140201|Teori dan Praktik Manajemen|3|2|00014
+MU0140202|Metode Analisis Manajemen|3|2|00014
+MU0140203|Statistika Dasar|3|2|00014
+MU0140204|Praktikum Manajemen|3|2|00014
+MU0140205|Aplikasi Komputer|2|2|00014
+MU0140206|Bahasa Inggris Akademik|2|2|00014
+MU0140207|Kewarganegaraan|2|2|00014
+MU0140301|Analisis Lanjut Manajemen|3|3|00014
+MU0140302|Perancangan Manajemen|3|3|00014
+MU0140303|Metode Kuantitatif Terapan|3|3|00014
+MU0140304|Laboratorium Manajemen|3|3|00014
+MU0140305|Komunikasi Akademik|2|3|00014
+MU0140306|Agama dan Etika|2|3|00014
+MU0140307|Kreativitas dan Inovasi|2|3|00014
+MU0140401|Aplikasi Terapan Manajemen|3|4|00014
+MU0140402|Manajemen Manajemen|3|4|00014
+MU0140403|Analisis Data Bidang Studi|3|4|00014
+MU0140404|Praktik Lapangan Manajemen|3|4|00014
+MU0140405|Kewirausahaan|2|4|00014
+MU0140406|Hukum dan Kebijakan|2|4|00014
+MU0140407|Bahasa Inggris Profesi|2|4|00014
+MU0140501|Pengembangan Manajemen|3|5|00014
+MU0140502|Evaluasi Manajemen|3|5|00014
+MU0140503|Pemodelan Sistem|3|5|00014
+MU0140504|Praktikum Lanjut Manajemen|3|5|00014
+MU0140505|Etika Profesi|2|5|00014
+MU0140506|Kepemimpinan|2|5|00014
+MU0140507|Manajemen Proyek|2|5|00014
+MU0140601|Integrasi Keilmuan Manajemen|3|6|00014
+MU0140602|Inovasi Manajemen|3|6|00014
+MU0140603|Metodologi Penelitian|3|6|00014
+MU0140604|Studio Terapan Manajemen|3|6|00014
+MU0140605|Analitik dan Pengambilan Keputusan|2|6|00014
+MU0140606|Pengembangan Karier|2|6|00014
+MU0140607|Pilihan Bidang Studi|2|6|00014
+MU0140701|Proyek Terapan Manajemen|3|7|00014
+MU0140702|Seminar Bidang Studi|3|7|00014
+MU0140703|Riset Terapan|3|7|00014
+MU0140704|Praktik Profesional Manajemen|3|7|00014
+MU0140705|Manajemen Mutu|2|7|00014
+MU0140706|Magang atau Praktik Industri|2|7|00014
+MU0140707|Proposal Penelitian|2|7|00014
+MU0140801|Seminar dan Pendalaman Manajemen|3|8|00014
+MU0140802|Topik Khusus Manajemen|3|8|00014
+MU0140803|Publikasi Ilmiah|3|8|00014
+MU0140804|Skripsi|3|8|00014
+MU0140805|Seminar Hasil|2|8|00014
+MU0140806|Inovasi Bidang Studi|2|8|00014
+MU0140807|Etika Penelitian|2|8|00014
+MU0150101|Pengantar Akuntansi|3|1|00015
+MU0150102|Konsep Dasar Akuntansi|3|1|00015
+MU0150103|Matematika Dasar untuk Akuntansi|3|1|00015
+MU0150104|Praktikum Dasar Akuntansi|3|1|00015
+MU0150105|Literasi Digital|2|1|00015
+MU0150106|Bahasa Indonesia Akademik|2|1|00015
+MU0150107|Pendidikan Pancasila|2|1|00015
+MU0150201|Teori dan Praktik Akuntansi|3|2|00015
+MU0150202|Metode Analisis Akuntansi|3|2|00015
+MU0150203|Statistika Dasar|3|2|00015
+MU0150204|Praktikum Akuntansi|3|2|00015
+MU0150205|Aplikasi Komputer|2|2|00015
+MU0150206|Bahasa Inggris Akademik|2|2|00015
+MU0150207|Kewarganegaraan|2|2|00015
+MU0150301|Analisis Lanjut Akuntansi|3|3|00015
+MU0150302|Perancangan Akuntansi|3|3|00015
+MU0150303|Metode Kuantitatif Terapan|3|3|00015
+MU0150304|Laboratorium Akuntansi|3|3|00015
+MU0150305|Komunikasi Akademik|2|3|00015
+MU0150306|Agama dan Etika|2|3|00015
+MU0150307|Kreativitas dan Inovasi|2|3|00015
+MU0150401|Aplikasi Terapan Akuntansi|3|4|00015
+MU0150402|Manajemen Akuntansi|3|4|00015
+MU0150403|Analisis Data Bidang Studi|3|4|00015
+MU0150404|Praktik Lapangan Akuntansi|3|4|00015
+MU0150405|Kewirausahaan|2|4|00015
+MU0150406|Hukum dan Kebijakan|2|4|00015
+MU0150407|Bahasa Inggris Profesi|2|4|00015
+MU0150501|Pengembangan Akuntansi|3|5|00015
+MU0150502|Evaluasi Akuntansi|3|5|00015
+MU0150503|Pemodelan Sistem|3|5|00015
+MU0150504|Praktikum Lanjut Akuntansi|3|5|00015
+MU0150505|Etika Profesi|2|5|00015
+MU0150506|Kepemimpinan|2|5|00015
+MU0150507|Manajemen Proyek|2|5|00015
+MU0150601|Integrasi Keilmuan Akuntansi|3|6|00015
+MU0150602|Inovasi Akuntansi|3|6|00015
+MU0150603|Metodologi Penelitian|3|6|00015
+MU0150604|Studio Terapan Akuntansi|3|6|00015
+MU0150605|Analitik dan Pengambilan Keputusan|2|6|00015
+MU0150606|Pengembangan Karier|2|6|00015
+MU0150607|Pilihan Bidang Studi|2|6|00015
+MU0150701|Proyek Terapan Akuntansi|3|7|00015
+MU0150702|Seminar Bidang Studi|3|7|00015
+MU0150703|Riset Terapan|3|7|00015
+MU0150704|Praktik Profesional Akuntansi|3|7|00015
+MU0150705|Manajemen Mutu|2|7|00015
+MU0150706|Magang atau Praktik Industri|2|7|00015
+MU0150707|Proposal Penelitian|2|7|00015
+MU0150801|Seminar dan Pendalaman Akuntansi|3|8|00015
+MU0150802|Topik Khusus Akuntansi|3|8|00015
+MU0150803|Publikasi Ilmiah|3|8|00015
+MU0150804|Skripsi|3|8|00015
+MU0150805|Seminar Hasil|2|8|00015
+MU0150806|Inovasi Bidang Studi|2|8|00015
+MU0150807|Etika Penelitian|2|8|00015
+MU0160101|Pengantar Ekonomi Pembangunan|3|1|00016
+MU0160102|Konsep Dasar Ekonomi Pembangunan|3|1|00016
+MU0160103|Matematika Dasar untuk Ekonomi Pembangunan|3|1|00016
+MU0160104|Praktikum Dasar Ekonomi Pembangunan|3|1|00016
+MU0160105|Literasi Digital|2|1|00016
+MU0160106|Bahasa Indonesia Akademik|2|1|00016
+MU0160107|Pendidikan Pancasila|2|1|00016
+MU0160201|Teori dan Praktik Ekonomi Pembangunan|3|2|00016
+MU0160202|Metode Analisis Ekonomi Pembangunan|3|2|00016
+MU0160203|Statistika Dasar|3|2|00016
+MU0160204|Praktikum Ekonomi Pembangunan|3|2|00016
+MU0160205|Aplikasi Komputer|2|2|00016
+MU0160206|Bahasa Inggris Akademik|2|2|00016
+MU0160207|Kewarganegaraan|2|2|00016
+MU0160301|Analisis Lanjut Ekonomi Pembangunan|3|3|00016
+MU0160302|Perancangan Ekonomi Pembangunan|3|3|00016
+MU0160303|Metode Kuantitatif Terapan|3|3|00016
+MU0160304|Laboratorium Ekonomi Pembangunan|3|3|00016
+MU0160305|Komunikasi Akademik|2|3|00016
+MU0160306|Agama dan Etika|2|3|00016
+MU0160307|Kreativitas dan Inovasi|2|3|00016
+MU0160401|Aplikasi Terapan Ekonomi Pembangunan|3|4|00016
+MU0160402|Manajemen Ekonomi Pembangunan|3|4|00016
+MU0160403|Analisis Data Bidang Studi|3|4|00016
+MU0160404|Praktik Lapangan Ekonomi Pembangunan|3|4|00016
+MU0160405|Kewirausahaan|2|4|00016
+MU0160406|Hukum dan Kebijakan|2|4|00016
+MU0160407|Bahasa Inggris Profesi|2|4|00016
+MU0160501|Pengembangan Ekonomi Pembangunan|3|5|00016
+MU0160502|Evaluasi Ekonomi Pembangunan|3|5|00016
+MU0160503|Pemodelan Sistem|3|5|00016
+MU0160504|Praktikum Lanjut Ekonomi Pembangunan|3|5|00016
+MU0160505|Etika Profesi|2|5|00016
+MU0160506|Kepemimpinan|2|5|00016
+MU0160507|Manajemen Proyek|2|5|00016
+MU0160601|Integrasi Keilmuan Ekonomi Pembangunan|3|6|00016
+MU0160602|Inovasi Ekonomi Pembangunan|3|6|00016
+MU0160603|Metodologi Penelitian|3|6|00016
+MU0160604|Studio Terapan Ekonomi Pembangunan|3|6|00016
+MU0160605|Analitik dan Pengambilan Keputusan|2|6|00016
+MU0160606|Pengembangan Karier|2|6|00016
+MU0160607|Pilihan Bidang Studi|2|6|00016
+MU0160701|Proyek Terapan Ekonomi Pembangunan|3|7|00016
+MU0160702|Seminar Bidang Studi|3|7|00016
+MU0160703|Riset Terapan|3|7|00016
+MU0160704|Praktik Profesional Ekonomi Pembangunan|3|7|00016
+MU0160705|Manajemen Mutu|2|7|00016
+MU0160706|Magang atau Praktik Industri|2|7|00016
+MU0160707|Proposal Penelitian|2|7|00016
+MU0160801|Seminar dan Pendalaman Ekonomi Pembangunan|3|8|00016
+MU0160802|Topik Khusus Ekonomi Pembangunan|3|8|00016
+MU0160803|Publikasi Ilmiah|3|8|00016
+MU0160804|Skripsi|3|8|00016
+MU0160805|Seminar Hasil|2|8|00016
+MU0160806|Inovasi Bidang Studi|2|8|00016
+MU0160807|Etika Penelitian|2|8|00016
+MU0170101|Pengantar Bisnis Digital|3|1|00017
+MU0170102|Konsep Dasar Bisnis Digital|3|1|00017
+MU0170103|Matematika Dasar untuk Bisnis Digital|3|1|00017
+MU0170104|Praktikum Dasar Bisnis Digital|3|1|00017
+MU0170105|Literasi Digital|2|1|00017
+MU0170106|Bahasa Indonesia Akademik|2|1|00017
+MU0170107|Pendidikan Pancasila|2|1|00017
+MU0170201|Teori dan Praktik Bisnis Digital|3|2|00017
+MU0170202|Metode Analisis Bisnis Digital|3|2|00017
+MU0170203|Statistika Dasar|3|2|00017
+MU0170204|Praktikum Bisnis Digital|3|2|00017
+MU0170205|Aplikasi Komputer|2|2|00017
+MU0170206|Bahasa Inggris Akademik|2|2|00017
+MU0170207|Kewarganegaraan|2|2|00017
+MU0170301|Analisis Lanjut Bisnis Digital|3|3|00017
+MU0170302|Perancangan Bisnis Digital|3|3|00017
+MU0170303|Metode Kuantitatif Terapan|3|3|00017
+MU0170304|Laboratorium Bisnis Digital|3|3|00017
+MU0170305|Komunikasi Akademik|2|3|00017
+MU0170306|Agama dan Etika|2|3|00017
+MU0170307|Kreativitas dan Inovasi|2|3|00017
+MU0170401|Aplikasi Terapan Bisnis Digital|3|4|00017
+MU0170402|Manajemen Bisnis Digital|3|4|00017
+MU0170403|Analisis Data Bidang Studi|3|4|00017
+MU0170404|Praktik Lapangan Bisnis Digital|3|4|00017
+MU0170405|Kewirausahaan|2|4|00017
+MU0170406|Hukum dan Kebijakan|2|4|00017
+MU0170407|Bahasa Inggris Profesi|2|4|00017
+MU0170501|Pengembangan Bisnis Digital|3|5|00017
+MU0170502|Evaluasi Bisnis Digital|3|5|00017
+MU0170503|Pemodelan Sistem|3|5|00017
+MU0170504|Praktikum Lanjut Bisnis Digital|3|5|00017
+MU0170505|Etika Profesi|2|5|00017
+MU0170506|Kepemimpinan|2|5|00017
+MU0170507|Manajemen Proyek|2|5|00017
+MU0170601|Integrasi Keilmuan Bisnis Digital|3|6|00017
+MU0170602|Inovasi Bisnis Digital|3|6|00017
+MU0170603|Metodologi Penelitian|3|6|00017
+MU0170604|Studio Terapan Bisnis Digital|3|6|00017
+MU0170605|Analitik dan Pengambilan Keputusan|2|6|00017
+MU0170606|Pengembangan Karier|2|6|00017
+MU0170607|Pilihan Bidang Studi|2|6|00017
+MU0170701|Proyek Terapan Bisnis Digital|3|7|00017
+MU0170702|Seminar Bidang Studi|3|7|00017
+MU0170703|Riset Terapan|3|7|00017
+MU0170704|Praktik Profesional Bisnis Digital|3|7|00017
+MU0170705|Manajemen Mutu|2|7|00017
+MU0170706|Magang atau Praktik Industri|2|7|00017
+MU0170707|Proposal Penelitian|2|7|00017
+MU0170801|Seminar dan Pendalaman Bisnis Digital|3|8|00017
+MU0170802|Topik Khusus Bisnis Digital|3|8|00017
+MU0170803|Publikasi Ilmiah|3|8|00017
+MU0170804|Skripsi|3|8|00017
+MU0170805|Seminar Hasil|2|8|00017
+MU0170806|Inovasi Bidang Studi|2|8|00017
+MU0170807|Etika Penelitian|2|8|00017
+MU0180101|Pengantar Magister Manajemen|3|1|00018
+MU0180102|Konsep Dasar Magister Manajemen|3|1|00018
+MU0180103|Matematika Dasar untuk Magister Manajemen|3|1|00018
+MU0180104|Praktikum Dasar Magister Manajemen|3|1|00018
+MU0180105|Literasi Digital|2|1|00018
+MU0180106|Bahasa Indonesia Akademik|2|1|00018
+MU0180107|Pendidikan Pancasila|2|1|00018
+MU0180201|Teori dan Praktik Magister Manajemen|3|2|00018
+MU0180202|Metode Analisis Magister Manajemen|3|2|00018
+MU0180203|Statistika Dasar|3|2|00018
+MU0180204|Praktikum Magister Manajemen|3|2|00018
+MU0180205|Aplikasi Komputer|2|2|00018
+MU0180206|Bahasa Inggris Akademik|2|2|00018
+MU0180207|Kewarganegaraan|2|2|00018
+MU0180301|Analisis Lanjut Magister Manajemen|3|3|00018
+MU0180302|Perancangan Magister Manajemen|3|3|00018
+MU0180303|Metode Kuantitatif Terapan|3|3|00018
+MU0180304|Laboratorium Magister Manajemen|3|3|00018
+MU0180305|Komunikasi Akademik|2|3|00018
+MU0180306|Agama dan Etika|2|3|00018
+MU0180307|Kreativitas dan Inovasi|2|3|00018
+MU0180401|Aplikasi Terapan Magister Manajemen|3|4|00018
+MU0180402|Manajemen Magister Manajemen|3|4|00018
+MU0180403|Analisis Data Bidang Studi|3|4|00018
+MU0180404|Praktik Lapangan Magister Manajemen|3|4|00018
+MU0180405|Kewirausahaan|2|4|00018
+MU0180406|Hukum dan Kebijakan|2|4|00018
+MU0180407|Bahasa Inggris Profesi|2|4|00018
+MU0180501|Pengembangan Magister Manajemen|3|5|00018
+MU0180502|Evaluasi Magister Manajemen|3|5|00018
+MU0180503|Pemodelan Sistem|3|5|00018
+MU0180504|Praktikum Lanjut Magister Manajemen|3|5|00018
+MU0180505|Etika Profesi|2|5|00018
+MU0180506|Kepemimpinan|2|5|00018
+MU0180507|Manajemen Proyek|2|5|00018
+MU0180601|Integrasi Keilmuan Magister Manajemen|3|6|00018
+MU0180602|Inovasi Magister Manajemen|3|6|00018
+MU0180603|Metodologi Penelitian|3|6|00018
+MU0180604|Studio Terapan Magister Manajemen|3|6|00018
+MU0180605|Analitik dan Pengambilan Keputusan|2|6|00018
+MU0180606|Pengembangan Karier|2|6|00018
+MU0180607|Pilihan Bidang Studi|2|6|00018
+MU0180701|Proyek Terapan Magister Manajemen|3|7|00018
+MU0180702|Seminar Bidang Studi|3|7|00018
+MU0180703|Riset Terapan|3|7|00018
+MU0180704|Praktik Profesional Magister Manajemen|3|7|00018
+MU0180705|Manajemen Mutu|2|7|00018
+MU0180706|Magang atau Praktik Industri|2|7|00018
+MU0180707|Proposal Penelitian|2|7|00018
+MU0180801|Seminar dan Pendalaman Magister Manajemen|3|8|00018
+MU0180802|Topik Khusus Magister Manajemen|3|8|00018
+MU0180803|Publikasi Ilmiah|3|8|00018
+MU0180804|Skripsi|3|8|00018
+MU0180805|Seminar Hasil|2|8|00018
+MU0180806|Inovasi Bidang Studi|2|8|00018
+MU0180807|Etika Penelitian|2|8|00018
+MU0190101|Pengantar Magister Akuntansi|3|1|00019
+MU0190102|Konsep Dasar Magister Akuntansi|3|1|00019
+MU0190103|Matematika Dasar untuk Magister Akuntansi|3|1|00019
+MU0190104|Praktikum Dasar Magister Akuntansi|3|1|00019
+MU0190105|Literasi Digital|2|1|00019
+MU0190106|Bahasa Indonesia Akademik|2|1|00019
+MU0190107|Pendidikan Pancasila|2|1|00019
+MU0190201|Teori dan Praktik Magister Akuntansi|3|2|00019
+MU0190202|Metode Analisis Magister Akuntansi|3|2|00019
+MU0190203|Statistika Dasar|3|2|00019
+MU0190204|Praktikum Magister Akuntansi|3|2|00019
+MU0190205|Aplikasi Komputer|2|2|00019
+MU0190206|Bahasa Inggris Akademik|2|2|00019
+MU0190207|Kewarganegaraan|2|2|00019
+MU0190301|Analisis Lanjut Magister Akuntansi|3|3|00019
+MU0190302|Perancangan Magister Akuntansi|3|3|00019
+MU0190303|Metode Kuantitatif Terapan|3|3|00019
+MU0190304|Laboratorium Magister Akuntansi|3|3|00019
+MU0190305|Komunikasi Akademik|2|3|00019
+MU0190306|Agama dan Etika|2|3|00019
+MU0190307|Kreativitas dan Inovasi|2|3|00019
+MU0190401|Aplikasi Terapan Magister Akuntansi|3|4|00019
+MU0190402|Manajemen Magister Akuntansi|3|4|00019
+MU0190403|Analisis Data Bidang Studi|3|4|00019
+MU0190404|Praktik Lapangan Magister Akuntansi|3|4|00019
+MU0190405|Kewirausahaan|2|4|00019
+MU0190406|Hukum dan Kebijakan|2|4|00019
+MU0190407|Bahasa Inggris Profesi|2|4|00019
+MU0190501|Pengembangan Magister Akuntansi|3|5|00019
+MU0190502|Evaluasi Magister Akuntansi|3|5|00019
+MU0190503|Pemodelan Sistem|3|5|00019
+MU0190504|Praktikum Lanjut Magister Akuntansi|3|5|00019
+MU0190505|Etika Profesi|2|5|00019
+MU0190506|Kepemimpinan|2|5|00019
+MU0190507|Manajemen Proyek|2|5|00019
+MU0190601|Integrasi Keilmuan Magister Akuntansi|3|6|00019
+MU0190602|Inovasi Magister Akuntansi|3|6|00019
+MU0190603|Metodologi Penelitian|3|6|00019
+MU0190604|Studio Terapan Magister Akuntansi|3|6|00019
+MU0190605|Analitik dan Pengambilan Keputusan|2|6|00019
+MU0190606|Pengembangan Karier|2|6|00019
+MU0190607|Pilihan Bidang Studi|2|6|00019
+MU0190701|Proyek Terapan Magister Akuntansi|3|7|00019
+MU0190702|Seminar Bidang Studi|3|7|00019
+MU0190703|Riset Terapan|3|7|00019
+MU0190704|Praktik Profesional Magister Akuntansi|3|7|00019
+MU0190705|Manajemen Mutu|2|7|00019
+MU0190706|Magang atau Praktik Industri|2|7|00019
+MU0190707|Proposal Penelitian|2|7|00019
+MU0190801|Seminar dan Pendalaman Magister Akuntansi|3|8|00019
+MU0190802|Topik Khusus Magister Akuntansi|3|8|00019
+MU0190803|Publikasi Ilmiah|3|8|00019
+MU0190804|Skripsi|3|8|00019
+MU0190805|Seminar Hasil|2|8|00019
+MU0190806|Inovasi Bidang Studi|2|8|00019
+MU0190807|Etika Penelitian|2|8|00019
+MU0200101|Pengantar Doktor Ilmu Ekonomi|3|1|00020
+MU0200102|Konsep Dasar Doktor Ilmu Ekonomi|3|1|00020
+MU0200103|Matematika Dasar untuk Doktor Ilmu Ekonomi|3|1|00020
+MU0200104|Praktikum Dasar Doktor Ilmu Ekonomi|3|1|00020
+MU0200105|Literasi Digital|2|1|00020
+MU0200106|Bahasa Indonesia Akademik|2|1|00020
+MU0200107|Pendidikan Pancasila|2|1|00020
+MU0200201|Teori dan Praktik Doktor Ilmu Ekonomi|3|2|00020
+MU0200202|Metode Analisis Doktor Ilmu Ekonomi|3|2|00020
+MU0200203|Statistika Dasar|3|2|00020
+MU0200204|Praktikum Doktor Ilmu Ekonomi|3|2|00020
+MU0200205|Aplikasi Komputer|2|2|00020
+MU0200206|Bahasa Inggris Akademik|2|2|00020
+MU0200207|Kewarganegaraan|2|2|00020
+MU0200301|Analisis Lanjut Doktor Ilmu Ekonomi|3|3|00020
+MU0200302|Perancangan Doktor Ilmu Ekonomi|3|3|00020
+MU0200303|Metode Kuantitatif Terapan|3|3|00020
+MU0200304|Laboratorium Doktor Ilmu Ekonomi|3|3|00020
+MU0200305|Komunikasi Akademik|2|3|00020
+MU0200306|Agama dan Etika|2|3|00020
+MU0200307|Kreativitas dan Inovasi|2|3|00020
+MU0200401|Aplikasi Terapan Doktor Ilmu Ekonomi|3|4|00020
+MU0200402|Manajemen Doktor Ilmu Ekonomi|3|4|00020
+MU0200403|Analisis Data Bidang Studi|3|4|00020
+MU0200404|Praktik Lapangan Doktor Ilmu Ekonomi|3|4|00020
+MU0200405|Kewirausahaan|2|4|00020
+MU0200406|Hukum dan Kebijakan|2|4|00020
+MU0200407|Bahasa Inggris Profesi|2|4|00020
+MU0200501|Pengembangan Doktor Ilmu Ekonomi|3|5|00020
+MU0200502|Evaluasi Doktor Ilmu Ekonomi|3|5|00020
+MU0200503|Pemodelan Sistem|3|5|00020
+MU0200504|Praktikum Lanjut Doktor Ilmu Ekonomi|3|5|00020
+MU0200505|Etika Profesi|2|5|00020
+MU0200506|Kepemimpinan|2|5|00020
+MU0200507|Manajemen Proyek|2|5|00020
+MU0200601|Integrasi Keilmuan Doktor Ilmu Ekonomi|3|6|00020
+MU0200602|Inovasi Doktor Ilmu Ekonomi|3|6|00020
+MU0200603|Metodologi Penelitian|3|6|00020
+MU0200604|Studio Terapan Doktor Ilmu Ekonomi|3|6|00020
+MU0200605|Analitik dan Pengambilan Keputusan|2|6|00020
+MU0200606|Pengembangan Karier|2|6|00020
+MU0200607|Pilihan Bidang Studi|2|6|00020
+MU0200701|Proyek Terapan Doktor Ilmu Ekonomi|3|7|00020
+MU0200702|Seminar Bidang Studi|3|7|00020
+MU0200703|Riset Terapan|3|7|00020
+MU0200704|Praktik Profesional Doktor Ilmu Ekonomi|3|7|00020
+MU0200705|Manajemen Mutu|2|7|00020
+MU0200706|Magang atau Praktik Industri|2|7|00020
+MU0200707|Proposal Penelitian|2|7|00020
+MU0200801|Seminar dan Pendalaman Doktor Ilmu Ekonomi|3|8|00020
+MU0200802|Topik Khusus Doktor Ilmu Ekonomi|3|8|00020
+MU0200803|Publikasi Ilmiah|3|8|00020
+MU0200804|Skripsi|3|8|00020
+MU0200805|Seminar Hasil|2|8|00020
+MU0200806|Inovasi Bidang Studi|2|8|00020
+MU0200807|Etika Penelitian|2|8|00020
+MU0210101|Pengantar Ilmu Hukum|3|1|00021
+MU0210102|Konsep Dasar Ilmu Hukum|3|1|00021
+MU0210103|Matematika Dasar untuk Ilmu Hukum|3|1|00021
+MU0210104|Praktikum Dasar Ilmu Hukum|3|1|00021
+MU0210105|Literasi Digital|2|1|00021
+MU0210106|Bahasa Indonesia Akademik|2|1|00021
+MU0210107|Pendidikan Pancasila|2|1|00021
+MU0210201|Teori dan Praktik Ilmu Hukum|3|2|00021
+MU0210202|Metode Analisis Ilmu Hukum|3|2|00021
+MU0210203|Statistika Dasar|3|2|00021
+MU0210204|Praktikum Ilmu Hukum|3|2|00021
+MU0210205|Aplikasi Komputer|2|2|00021
+MU0210206|Bahasa Inggris Akademik|2|2|00021
+MU0210207|Kewarganegaraan|2|2|00021
+MU0210301|Analisis Lanjut Ilmu Hukum|3|3|00021
+MU0210302|Perancangan Ilmu Hukum|3|3|00021
+MU0210303|Metode Kuantitatif Terapan|3|3|00021
+MU0210304|Laboratorium Ilmu Hukum|3|3|00021
+MU0210305|Komunikasi Akademik|2|3|00021
+MU0210306|Agama dan Etika|2|3|00021
+MU0210307|Kreativitas dan Inovasi|2|3|00021
+MU0210401|Aplikasi Terapan Ilmu Hukum|3|4|00021
+MU0210402|Manajemen Ilmu Hukum|3|4|00021
+MU0210403|Analisis Data Bidang Studi|3|4|00021
+MU0210404|Praktik Lapangan Ilmu Hukum|3|4|00021
+MU0210405|Kewirausahaan|2|4|00021
+MU0210406|Hukum dan Kebijakan|2|4|00021
+MU0210407|Bahasa Inggris Profesi|2|4|00021
+MU0210501|Pengembangan Ilmu Hukum|3|5|00021
+MU0210502|Evaluasi Ilmu Hukum|3|5|00021
+MU0210503|Pemodelan Sistem|3|5|00021
+MU0210504|Praktikum Lanjut Ilmu Hukum|3|5|00021
+MU0210505|Etika Profesi|2|5|00021
+MU0210506|Kepemimpinan|2|5|00021
+MU0210507|Manajemen Proyek|2|5|00021
+MU0210601|Integrasi Keilmuan Ilmu Hukum|3|6|00021
+MU0210602|Inovasi Ilmu Hukum|3|6|00021
+MU0210603|Metodologi Penelitian|3|6|00021
+MU0210604|Studio Terapan Ilmu Hukum|3|6|00021
+MU0210605|Analitik dan Pengambilan Keputusan|2|6|00021
+MU0210606|Pengembangan Karier|2|6|00021
+MU0210607|Pilihan Bidang Studi|2|6|00021
+MU0210701|Proyek Terapan Ilmu Hukum|3|7|00021
+MU0210702|Seminar Bidang Studi|3|7|00021
+MU0210703|Riset Terapan|3|7|00021
+MU0210704|Praktik Profesional Ilmu Hukum|3|7|00021
+MU0210705|Manajemen Mutu|2|7|00021
+MU0210706|Magang atau Praktik Industri|2|7|00021
+MU0210707|Proposal Penelitian|2|7|00021
+MU0210801|Seminar dan Pendalaman Ilmu Hukum|3|8|00021
+MU0210802|Topik Khusus Ilmu Hukum|3|8|00021
+MU0210803|Publikasi Ilmiah|3|8|00021
+MU0210804|Skripsi|3|8|00021
+MU0210805|Seminar Hasil|2|8|00021
+MU0210806|Inovasi Bidang Studi|2|8|00021
+MU0210807|Etika Penelitian|2|8|00021
+MU0220101|Pengantar Magister Hukum|3|1|00022
+MU0220102|Konsep Dasar Magister Hukum|3|1|00022
+MU0220103|Matematika Dasar untuk Magister Hukum|3|1|00022
+MU0220104|Praktikum Dasar Magister Hukum|3|1|00022
+MU0220105|Literasi Digital|2|1|00022
+MU0220106|Bahasa Indonesia Akademik|2|1|00022
+MU0220107|Pendidikan Pancasila|2|1|00022
+MU0220201|Teori dan Praktik Magister Hukum|3|2|00022
+MU0220202|Metode Analisis Magister Hukum|3|2|00022
+MU0220203|Statistika Dasar|3|2|00022
+MU0220204|Praktikum Magister Hukum|3|2|00022
+MU0220205|Aplikasi Komputer|2|2|00022
+MU0220206|Bahasa Inggris Akademik|2|2|00022
+MU0220207|Kewarganegaraan|2|2|00022
+MU0220301|Analisis Lanjut Magister Hukum|3|3|00022
+MU0220302|Perancangan Magister Hukum|3|3|00022
+MU0220303|Metode Kuantitatif Terapan|3|3|00022
+MU0220304|Laboratorium Magister Hukum|3|3|00022
+MU0220305|Komunikasi Akademik|2|3|00022
+MU0220306|Agama dan Etika|2|3|00022
+MU0220307|Kreativitas dan Inovasi|2|3|00022
+MU0220401|Aplikasi Terapan Magister Hukum|3|4|00022
+MU0220402|Manajemen Magister Hukum|3|4|00022
+MU0220403|Analisis Data Bidang Studi|3|4|00022
+MU0220404|Praktik Lapangan Magister Hukum|3|4|00022
+MU0220405|Kewirausahaan|2|4|00022
+MU0220406|Hukum dan Kebijakan|2|4|00022
+MU0220407|Bahasa Inggris Profesi|2|4|00022
+MU0220501|Pengembangan Magister Hukum|3|5|00022
+MU0220502|Evaluasi Magister Hukum|3|5|00022
+MU0220503|Pemodelan Sistem|3|5|00022
+MU0220504|Praktikum Lanjut Magister Hukum|3|5|00022
+MU0220505|Etika Profesi|2|5|00022
+MU0220506|Kepemimpinan|2|5|00022
+MU0220507|Manajemen Proyek|2|5|00022
+MU0220601|Integrasi Keilmuan Magister Hukum|3|6|00022
+MU0220602|Inovasi Magister Hukum|3|6|00022
+MU0220603|Metodologi Penelitian|3|6|00022
+MU0220604|Studio Terapan Magister Hukum|3|6|00022
+MU0220605|Analitik dan Pengambilan Keputusan|2|6|00022
+MU0220606|Pengembangan Karier|2|6|00022
+MU0220607|Pilihan Bidang Studi|2|6|00022
+MU0220701|Proyek Terapan Magister Hukum|3|7|00022
+MU0220702|Seminar Bidang Studi|3|7|00022
+MU0220703|Riset Terapan|3|7|00022
+MU0220704|Praktik Profesional Magister Hukum|3|7|00022
+MU0220705|Manajemen Mutu|2|7|00022
+MU0220706|Magang atau Praktik Industri|2|7|00022
+MU0220707|Proposal Penelitian|2|7|00022
+MU0220801|Seminar dan Pendalaman Magister Hukum|3|8|00022
+MU0220802|Topik Khusus Magister Hukum|3|8|00022
+MU0220803|Publikasi Ilmiah|3|8|00022
+MU0220804|Skripsi|3|8|00022
+MU0220805|Seminar Hasil|2|8|00022
+MU0220806|Inovasi Bidang Studi|2|8|00022
+MU0220807|Etika Penelitian|2|8|00022
+MU0230101|Pengantar Doktor Ilmu Hukum|3|1|00023
+MU0230102|Konsep Dasar Doktor Ilmu Hukum|3|1|00023
+MU0230103|Matematika Dasar untuk Doktor Ilmu Hukum|3|1|00023
+MU0230104|Praktikum Dasar Doktor Ilmu Hukum|3|1|00023
+MU0230105|Literasi Digital|2|1|00023
+MU0230106|Bahasa Indonesia Akademik|2|1|00023
+MU0230107|Pendidikan Pancasila|2|1|00023
+MU0230201|Teori dan Praktik Doktor Ilmu Hukum|3|2|00023
+MU0230202|Metode Analisis Doktor Ilmu Hukum|3|2|00023
+MU0230203|Statistika Dasar|3|2|00023
+MU0230204|Praktikum Doktor Ilmu Hukum|3|2|00023
+MU0230205|Aplikasi Komputer|2|2|00023
+MU0230206|Bahasa Inggris Akademik|2|2|00023
+MU0230207|Kewarganegaraan|2|2|00023
+MU0230301|Analisis Lanjut Doktor Ilmu Hukum|3|3|00023
+MU0230302|Perancangan Doktor Ilmu Hukum|3|3|00023
+MU0230303|Metode Kuantitatif Terapan|3|3|00023
+MU0230304|Laboratorium Doktor Ilmu Hukum|3|3|00023
+MU0230305|Komunikasi Akademik|2|3|00023
+MU0230306|Agama dan Etika|2|3|00023
+MU0230307|Kreativitas dan Inovasi|2|3|00023
+MU0230401|Aplikasi Terapan Doktor Ilmu Hukum|3|4|00023
+MU0230402|Manajemen Doktor Ilmu Hukum|3|4|00023
+MU0230403|Analisis Data Bidang Studi|3|4|00023
+MU0230404|Praktik Lapangan Doktor Ilmu Hukum|3|4|00023
+MU0230405|Kewirausahaan|2|4|00023
+MU0230406|Hukum dan Kebijakan|2|4|00023
+MU0230407|Bahasa Inggris Profesi|2|4|00023
+MU0230501|Pengembangan Doktor Ilmu Hukum|3|5|00023
+MU0230502|Evaluasi Doktor Ilmu Hukum|3|5|00023
+MU0230503|Pemodelan Sistem|3|5|00023
+MU0230504|Praktikum Lanjut Doktor Ilmu Hukum|3|5|00023
+MU0230505|Etika Profesi|2|5|00023
+MU0230506|Kepemimpinan|2|5|00023
+MU0230507|Manajemen Proyek|2|5|00023
+MU0230601|Integrasi Keilmuan Doktor Ilmu Hukum|3|6|00023
+MU0230602|Inovasi Doktor Ilmu Hukum|3|6|00023
+MU0230603|Metodologi Penelitian|3|6|00023
+MU0230604|Studio Terapan Doktor Ilmu Hukum|3|6|00023
+MU0230605|Analitik dan Pengambilan Keputusan|2|6|00023
+MU0230606|Pengembangan Karier|2|6|00023
+MU0230607|Pilihan Bidang Studi|2|6|00023
+MU0230701|Proyek Terapan Doktor Ilmu Hukum|3|7|00023
+MU0230702|Seminar Bidang Studi|3|7|00023
+MU0230703|Riset Terapan|3|7|00023
+MU0230704|Praktik Profesional Doktor Ilmu Hukum|3|7|00023
+MU0230705|Manajemen Mutu|2|7|00023
+MU0230706|Magang atau Praktik Industri|2|7|00023
+MU0230707|Proposal Penelitian|2|7|00023
+MU0230801|Seminar dan Pendalaman Doktor Ilmu Hukum|3|8|00023
+MU0230802|Topik Khusus Doktor Ilmu Hukum|3|8|00023
+MU0230803|Publikasi Ilmiah|3|8|00023
+MU0230804|Skripsi|3|8|00023
+MU0230805|Seminar Hasil|2|8|00023
+MU0230806|Inovasi Bidang Studi|2|8|00023
+MU0230807|Etika Penelitian|2|8|00023
+MU0240101|Pengantar Administrasi Publik|3|1|00024
+MU0240102|Konsep Dasar Administrasi Publik|3|1|00024
+MU0240103|Matematika Dasar untuk Administrasi Publik|3|1|00024
+MU0240104|Praktikum Dasar Administrasi Publik|3|1|00024
+MU0240105|Literasi Digital|2|1|00024
+MU0240106|Bahasa Indonesia Akademik|2|1|00024
+MU0240107|Pendidikan Pancasila|2|1|00024
+MU0240201|Teori dan Praktik Administrasi Publik|3|2|00024
+MU0240202|Metode Analisis Administrasi Publik|3|2|00024
+MU0240203|Statistika Dasar|3|2|00024
+MU0240204|Praktikum Administrasi Publik|3|2|00024
+MU0240205|Aplikasi Komputer|2|2|00024
+MU0240206|Bahasa Inggris Akademik|2|2|00024
+MU0240207|Kewarganegaraan|2|2|00024
+MU0240301|Analisis Lanjut Administrasi Publik|3|3|00024
+MU0240302|Perancangan Administrasi Publik|3|3|00024
+MU0240303|Metode Kuantitatif Terapan|3|3|00024
+MU0240304|Laboratorium Administrasi Publik|3|3|00024
+MU0240305|Komunikasi Akademik|2|3|00024
+MU0240306|Agama dan Etika|2|3|00024
+MU0240307|Kreativitas dan Inovasi|2|3|00024
+MU0240401|Aplikasi Terapan Administrasi Publik|3|4|00024
+MU0240402|Manajemen Administrasi Publik|3|4|00024
+MU0240403|Analisis Data Bidang Studi|3|4|00024
+MU0240404|Praktik Lapangan Administrasi Publik|3|4|00024
+MU0240405|Kewirausahaan|2|4|00024
+MU0240406|Hukum dan Kebijakan|2|4|00024
+MU0240407|Bahasa Inggris Profesi|2|4|00024
+MU0240501|Pengembangan Administrasi Publik|3|5|00024
+MU0240502|Evaluasi Administrasi Publik|3|5|00024
+MU0240503|Pemodelan Sistem|3|5|00024
+MU0240504|Praktikum Lanjut Administrasi Publik|3|5|00024
+MU0240505|Etika Profesi|2|5|00024
+MU0240506|Kepemimpinan|2|5|00024
+MU0240507|Manajemen Proyek|2|5|00024
+MU0240601|Integrasi Keilmuan Administrasi Publik|3|6|00024
+MU0240602|Inovasi Administrasi Publik|3|6|00024
+MU0240603|Metodologi Penelitian|3|6|00024
+MU0240604|Studio Terapan Administrasi Publik|3|6|00024
+MU0240605|Analitik dan Pengambilan Keputusan|2|6|00024
+MU0240606|Pengembangan Karier|2|6|00024
+MU0240607|Pilihan Bidang Studi|2|6|00024
+MU0240701|Proyek Terapan Administrasi Publik|3|7|00024
+MU0240702|Seminar Bidang Studi|3|7|00024
+MU0240703|Riset Terapan|3|7|00024
+MU0240704|Praktik Profesional Administrasi Publik|3|7|00024
+MU0240705|Manajemen Mutu|2|7|00024
+MU0240706|Magang atau Praktik Industri|2|7|00024
+MU0240707|Proposal Penelitian|2|7|00024
+MU0240801|Seminar dan Pendalaman Administrasi Publik|3|8|00024
+MU0240802|Topik Khusus Administrasi Publik|3|8|00024
+MU0240803|Publikasi Ilmiah|3|8|00024
+MU0240804|Skripsi|3|8|00024
+MU0240805|Seminar Hasil|2|8|00024
+MU0240806|Inovasi Bidang Studi|2|8|00024
+MU0240807|Etika Penelitian|2|8|00024
+MU0250101|Pengantar Ilmu Komunikasi|3|1|00025
+MU0250102|Konsep Dasar Ilmu Komunikasi|3|1|00025
+MU0250103|Matematika Dasar untuk Ilmu Komunikasi|3|1|00025
+MU0250104|Praktikum Dasar Ilmu Komunikasi|3|1|00025
+MU0250105|Literasi Digital|2|1|00025
+MU0250106|Bahasa Indonesia Akademik|2|1|00025
+MU0250107|Pendidikan Pancasila|2|1|00025
+MU0250201|Teori dan Praktik Ilmu Komunikasi|3|2|00025
+MU0250202|Metode Analisis Ilmu Komunikasi|3|2|00025
+MU0250203|Statistika Dasar|3|2|00025
+MU0250204|Praktikum Ilmu Komunikasi|3|2|00025
+MU0250205|Aplikasi Komputer|2|2|00025
+MU0250206|Bahasa Inggris Akademik|2|2|00025
+MU0250207|Kewarganegaraan|2|2|00025
+MU0250301|Analisis Lanjut Ilmu Komunikasi|3|3|00025
+MU0250302|Perancangan Ilmu Komunikasi|3|3|00025
+MU0250303|Metode Kuantitatif Terapan|3|3|00025
+MU0250304|Laboratorium Ilmu Komunikasi|3|3|00025
+MU0250305|Komunikasi Akademik|2|3|00025
+MU0250306|Agama dan Etika|2|3|00025
+MU0250307|Kreativitas dan Inovasi|2|3|00025
+MU0250401|Aplikasi Terapan Ilmu Komunikasi|3|4|00025
+MU0250402|Manajemen Ilmu Komunikasi|3|4|00025
+MU0250403|Analisis Data Bidang Studi|3|4|00025
+MU0250404|Praktik Lapangan Ilmu Komunikasi|3|4|00025
+MU0250405|Kewirausahaan|2|4|00025
+MU0250406|Hukum dan Kebijakan|2|4|00025
+MU0250407|Bahasa Inggris Profesi|2|4|00025
+MU0250501|Pengembangan Ilmu Komunikasi|3|5|00025
+MU0250502|Evaluasi Ilmu Komunikasi|3|5|00025
+MU0250503|Pemodelan Sistem|3|5|00025
+MU0250504|Praktikum Lanjut Ilmu Komunikasi|3|5|00025
+MU0250505|Etika Profesi|2|5|00025
+MU0250506|Kepemimpinan|2|5|00025
+MU0250507|Manajemen Proyek|2|5|00025
+MU0250601|Integrasi Keilmuan Ilmu Komunikasi|3|6|00025
+MU0250602|Inovasi Ilmu Komunikasi|3|6|00025
+MU0250603|Metodologi Penelitian|3|6|00025
+MU0250604|Studio Terapan Ilmu Komunikasi|3|6|00025
+MU0250605|Analitik dan Pengambilan Keputusan|2|6|00025
+MU0250606|Pengembangan Karier|2|6|00025
+MU0250607|Pilihan Bidang Studi|2|6|00025
+MU0250701|Proyek Terapan Ilmu Komunikasi|3|7|00025
+MU0250702|Seminar Bidang Studi|3|7|00025
+MU0250703|Riset Terapan|3|7|00025
+MU0250704|Praktik Profesional Ilmu Komunikasi|3|7|00025
+MU0250705|Manajemen Mutu|2|7|00025
+MU0250706|Magang atau Praktik Industri|2|7|00025
+MU0250707|Proposal Penelitian|2|7|00025
+MU0250801|Seminar dan Pendalaman Ilmu Komunikasi|3|8|00025
+MU0250802|Topik Khusus Ilmu Komunikasi|3|8|00025
+MU0250803|Publikasi Ilmiah|3|8|00025
+MU0250804|Skripsi|3|8|00025
+MU0250805|Seminar Hasil|2|8|00025
+MU0250806|Inovasi Bidang Studi|2|8|00025
+MU0250807|Etika Penelitian|2|8|00025
+MU0260101|Pengantar Ilmu Politik|3|1|00026
+MU0260102|Konsep Dasar Ilmu Politik|3|1|00026
+MU0260103|Matematika Dasar untuk Ilmu Politik|3|1|00026
+MU0260104|Praktikum Dasar Ilmu Politik|3|1|00026
+MU0260105|Literasi Digital|2|1|00026
+MU0260106|Bahasa Indonesia Akademik|2|1|00026
+MU0260107|Pendidikan Pancasila|2|1|00026
+MU0260201|Teori dan Praktik Ilmu Politik|3|2|00026
+MU0260202|Metode Analisis Ilmu Politik|3|2|00026
+MU0260203|Statistika Dasar|3|2|00026
+MU0260204|Praktikum Ilmu Politik|3|2|00026
+MU0260205|Aplikasi Komputer|2|2|00026
+MU0260206|Bahasa Inggris Akademik|2|2|00026
+MU0260207|Kewarganegaraan|2|2|00026
+MU0260301|Analisis Lanjut Ilmu Politik|3|3|00026
+MU0260302|Perancangan Ilmu Politik|3|3|00026
+MU0260303|Metode Kuantitatif Terapan|3|3|00026
+MU0260304|Laboratorium Ilmu Politik|3|3|00026
+MU0260305|Komunikasi Akademik|2|3|00026
+MU0260306|Agama dan Etika|2|3|00026
+MU0260307|Kreativitas dan Inovasi|2|3|00026
+MU0260401|Aplikasi Terapan Ilmu Politik|3|4|00026
+MU0260402|Manajemen Ilmu Politik|3|4|00026
+MU0260403|Analisis Data Bidang Studi|3|4|00026
+MU0260404|Praktik Lapangan Ilmu Politik|3|4|00026
+MU0260405|Kewirausahaan|2|4|00026
+MU0260406|Hukum dan Kebijakan|2|4|00026
+MU0260407|Bahasa Inggris Profesi|2|4|00026
+MU0260501|Pengembangan Ilmu Politik|3|5|00026
+MU0260502|Evaluasi Ilmu Politik|3|5|00026
+MU0260503|Pemodelan Sistem|3|5|00026
+MU0260504|Praktikum Lanjut Ilmu Politik|3|5|00026
+MU0260505|Etika Profesi|2|5|00026
+MU0260506|Kepemimpinan|2|5|00026
+MU0260507|Manajemen Proyek|2|5|00026
+MU0260601|Integrasi Keilmuan Ilmu Politik|3|6|00026
+MU0260602|Inovasi Ilmu Politik|3|6|00026
+MU0260603|Metodologi Penelitian|3|6|00026
+MU0260604|Studio Terapan Ilmu Politik|3|6|00026
+MU0260605|Analitik dan Pengambilan Keputusan|2|6|00026
+MU0260606|Pengembangan Karier|2|6|00026
+MU0260607|Pilihan Bidang Studi|2|6|00026
+MU0260701|Proyek Terapan Ilmu Politik|3|7|00026
+MU0260702|Seminar Bidang Studi|3|7|00026
+MU0260703|Riset Terapan|3|7|00026
+MU0260704|Praktik Profesional Ilmu Politik|3|7|00026
+MU0260705|Manajemen Mutu|2|7|00026
+MU0260706|Magang atau Praktik Industri|2|7|00026
+MU0260707|Proposal Penelitian|2|7|00026
+MU0260801|Seminar dan Pendalaman Ilmu Politik|3|8|00026
+MU0260802|Topik Khusus Ilmu Politik|3|8|00026
+MU0260803|Publikasi Ilmiah|3|8|00026
+MU0260804|Skripsi|3|8|00026
+MU0260805|Seminar Hasil|2|8|00026
+MU0260806|Inovasi Bidang Studi|2|8|00026
+MU0260807|Etika Penelitian|2|8|00026
+MU0270101|Pengantar Sosiologi|3|1|00027
+MU0270102|Konsep Dasar Sosiologi|3|1|00027
+MU0270103|Matematika Dasar untuk Sosiologi|3|1|00027
+MU0270104|Praktikum Dasar Sosiologi|3|1|00027
+MU0270105|Literasi Digital|2|1|00027
+MU0270106|Bahasa Indonesia Akademik|2|1|00027
+MU0270107|Pendidikan Pancasila|2|1|00027
+MU0270201|Teori dan Praktik Sosiologi|3|2|00027
+MU0270202|Metode Analisis Sosiologi|3|2|00027
+MU0270203|Statistika Dasar|3|2|00027
+MU0270204|Praktikum Sosiologi|3|2|00027
+MU0270205|Aplikasi Komputer|2|2|00027
+MU0270206|Bahasa Inggris Akademik|2|2|00027
+MU0270207|Kewarganegaraan|2|2|00027
+MU0270301|Analisis Lanjut Sosiologi|3|3|00027
+MU0270302|Perancangan Sosiologi|3|3|00027
+MU0270303|Metode Kuantitatif Terapan|3|3|00027
+MU0270304|Laboratorium Sosiologi|3|3|00027
+MU0270305|Komunikasi Akademik|2|3|00027
+MU0270306|Agama dan Etika|2|3|00027
+MU0270307|Kreativitas dan Inovasi|2|3|00027
+MU0270401|Aplikasi Terapan Sosiologi|3|4|00027
+MU0270402|Manajemen Sosiologi|3|4|00027
+MU0270403|Analisis Data Bidang Studi|3|4|00027
+MU0270404|Praktik Lapangan Sosiologi|3|4|00027
+MU0270405|Kewirausahaan|2|4|00027
+MU0270406|Hukum dan Kebijakan|2|4|00027
+MU0270407|Bahasa Inggris Profesi|2|4|00027
+MU0270501|Pengembangan Sosiologi|3|5|00027
+MU0270502|Evaluasi Sosiologi|3|5|00027
+MU0270503|Pemodelan Sistem|3|5|00027
+MU0270504|Praktikum Lanjut Sosiologi|3|5|00027
+MU0270505|Etika Profesi|2|5|00027
+MU0270506|Kepemimpinan|2|5|00027
+MU0270507|Manajemen Proyek|2|5|00027
+MU0270601|Integrasi Keilmuan Sosiologi|3|6|00027
+MU0270602|Inovasi Sosiologi|3|6|00027
+MU0270603|Metodologi Penelitian|3|6|00027
+MU0270604|Studio Terapan Sosiologi|3|6|00027
+MU0270605|Analitik dan Pengambilan Keputusan|2|6|00027
+MU0270606|Pengembangan Karier|2|6|00027
+MU0270607|Pilihan Bidang Studi|2|6|00027
+MU0270701|Proyek Terapan Sosiologi|3|7|00027
+MU0270702|Seminar Bidang Studi|3|7|00027
+MU0270703|Riset Terapan|3|7|00027
+MU0270704|Praktik Profesional Sosiologi|3|7|00027
+MU0270705|Manajemen Mutu|2|7|00027
+MU0270706|Magang atau Praktik Industri|2|7|00027
+MU0270707|Proposal Penelitian|2|7|00027
+MU0270801|Seminar dan Pendalaman Sosiologi|3|8|00027
+MU0270802|Topik Khusus Sosiologi|3|8|00027
+MU0270803|Publikasi Ilmiah|3|8|00027
+MU0270804|Skripsi|3|8|00027
+MU0270805|Seminar Hasil|2|8|00027
+MU0270806|Inovasi Bidang Studi|2|8|00027
+MU0270807|Etika Penelitian|2|8|00027
+MU0280101|Pengantar Hubungan Internasional|3|1|00028
+MU0280102|Konsep Dasar Hubungan Internasional|3|1|00028
+MU0280103|Matematika Dasar untuk Hubungan Internasional|3|1|00028
+MU0280104|Praktikum Dasar Hubungan Internasional|3|1|00028
+MU0280105|Literasi Digital|2|1|00028
+MU0280106|Bahasa Indonesia Akademik|2|1|00028
+MU0280107|Pendidikan Pancasila|2|1|00028
+MU0280201|Teori dan Praktik Hubungan Internasional|3|2|00028
+MU0280202|Metode Analisis Hubungan Internasional|3|2|00028
+MU0280203|Statistika Dasar|3|2|00028
+MU0280204|Praktikum Hubungan Internasional|3|2|00028
+MU0280205|Aplikasi Komputer|2|2|00028
+MU0280206|Bahasa Inggris Akademik|2|2|00028
+MU0280207|Kewarganegaraan|2|2|00028
+MU0280301|Analisis Lanjut Hubungan Internasional|3|3|00028
+MU0280302|Perancangan Hubungan Internasional|3|3|00028
+MU0280303|Metode Kuantitatif Terapan|3|3|00028
+MU0280304|Laboratorium Hubungan Internasional|3|3|00028
+MU0280305|Komunikasi Akademik|2|3|00028
+MU0280306|Agama dan Etika|2|3|00028
+MU0280307|Kreativitas dan Inovasi|2|3|00028
+MU0280401|Aplikasi Terapan Hubungan Internasional|3|4|00028
+MU0280402|Manajemen Hubungan Internasional|3|4|00028
+MU0280403|Analisis Data Bidang Studi|3|4|00028
+MU0280404|Praktik Lapangan Hubungan Internasional|3|4|00028
+MU0280405|Kewirausahaan|2|4|00028
+MU0280406|Hukum dan Kebijakan|2|4|00028
+MU0280407|Bahasa Inggris Profesi|2|4|00028
+MU0280501|Pengembangan Hubungan Internasional|3|5|00028
+MU0280502|Evaluasi Hubungan Internasional|3|5|00028
+MU0280503|Pemodelan Sistem|3|5|00028
+MU0280504|Praktikum Lanjut Hubungan Internasional|3|5|00028
+MU0280505|Etika Profesi|2|5|00028
+MU0280506|Kepemimpinan|2|5|00028
+MU0280507|Manajemen Proyek|2|5|00028
+MU0280601|Integrasi Keilmuan Hubungan Internasional|3|6|00028
+MU0280602|Inovasi Hubungan Internasional|3|6|00028
+MU0280603|Metodologi Penelitian|3|6|00028
+MU0280604|Studio Terapan Hubungan Internasional|3|6|00028
+MU0280605|Analitik dan Pengambilan Keputusan|2|6|00028
+MU0280606|Pengembangan Karier|2|6|00028
+MU0280607|Pilihan Bidang Studi|2|6|00028
+MU0280701|Proyek Terapan Hubungan Internasional|3|7|00028
+MU0280702|Seminar Bidang Studi|3|7|00028
+MU0280703|Riset Terapan|3|7|00028
+MU0280704|Praktik Profesional Hubungan Internasional|3|7|00028
+MU0280705|Manajemen Mutu|2|7|00028
+MU0280706|Magang atau Praktik Industri|2|7|00028
+MU0280707|Proposal Penelitian|2|7|00028
+MU0280801|Seminar dan Pendalaman Hubungan Internasional|3|8|00028
+MU0280802|Topik Khusus Hubungan Internasional|3|8|00028
+MU0280803|Publikasi Ilmiah|3|8|00028
+MU0280804|Skripsi|3|8|00028
+MU0280805|Seminar Hasil|2|8|00028
+MU0280806|Inovasi Bidang Studi|2|8|00028
+MU0280807|Etika Penelitian|2|8|00028
+MU0290101|Pengantar Magister Administrasi Publik|3|1|00029
+MU0290102|Konsep Dasar Magister Administrasi Publik|3|1|00029
+MU0290103|Matematika Dasar untuk Magister Administrasi Publik|3|1|00029
+MU0290104|Praktikum Dasar Magister Administrasi Publik|3|1|00029
+MU0290105|Literasi Digital|2|1|00029
+MU0290106|Bahasa Indonesia Akademik|2|1|00029
+MU0290107|Pendidikan Pancasila|2|1|00029
+MU0290201|Teori dan Praktik Magister Administrasi Publik|3|2|00029
+MU0290202|Metode Analisis Magister Administrasi Publik|3|2|00029
+MU0290203|Statistika Dasar|3|2|00029
+MU0290204|Praktikum Magister Administrasi Publik|3|2|00029
+MU0290205|Aplikasi Komputer|2|2|00029
+MU0290206|Bahasa Inggris Akademik|2|2|00029
+MU0290207|Kewarganegaraan|2|2|00029
+MU0290301|Analisis Lanjut Magister Administrasi Publik|3|3|00029
+MU0290302|Perancangan Magister Administrasi Publik|3|3|00029
+MU0290303|Metode Kuantitatif Terapan|3|3|00029
+MU0290304|Laboratorium Magister Administrasi Publik|3|3|00029
+MU0290305|Komunikasi Akademik|2|3|00029
+MU0290306|Agama dan Etika|2|3|00029
+MU0290307|Kreativitas dan Inovasi|2|3|00029
+MU0290401|Aplikasi Terapan Magister Administrasi Publik|3|4|00029
+MU0290402|Manajemen Magister Administrasi Publik|3|4|00029
+MU0290403|Analisis Data Bidang Studi|3|4|00029
+MU0290404|Praktik Lapangan Magister Administrasi Publik|3|4|00029
+MU0290405|Kewirausahaan|2|4|00029
+MU0290406|Hukum dan Kebijakan|2|4|00029
+MU0290407|Bahasa Inggris Profesi|2|4|00029
+MU0290501|Pengembangan Magister Administrasi Publik|3|5|00029
+MU0290502|Evaluasi Magister Administrasi Publik|3|5|00029
+MU0290503|Pemodelan Sistem|3|5|00029
+MU0290504|Praktikum Lanjut Magister Administrasi Publik|3|5|00029
+MU0290505|Etika Profesi|2|5|00029
+MU0290506|Kepemimpinan|2|5|00029
+MU0290507|Manajemen Proyek|2|5|00029
+MU0290601|Integrasi Keilmuan Magister Administrasi Publik|3|6|00029
+MU0290602|Inovasi Magister Administrasi Publik|3|6|00029
+MU0290603|Metodologi Penelitian|3|6|00029
+MU0290604|Studio Terapan Magister Administrasi Publik|3|6|00029
+MU0290605|Analitik dan Pengambilan Keputusan|2|6|00029
+MU0290606|Pengembangan Karier|2|6|00029
+MU0290607|Pilihan Bidang Studi|2|6|00029
+MU0290701|Proyek Terapan Magister Administrasi Publik|3|7|00029
+MU0290702|Seminar Bidang Studi|3|7|00029
+MU0290703|Riset Terapan|3|7|00029
+MU0290704|Praktik Profesional Magister Administrasi Publik|3|7|00029
+MU0290705|Manajemen Mutu|2|7|00029
+MU0290706|Magang atau Praktik Industri|2|7|00029
+MU0290707|Proposal Penelitian|2|7|00029
+MU0290801|Seminar dan Pendalaman Magister Administrasi Publik|3|8|00029
+MU0290802|Topik Khusus Magister Administrasi Publik|3|8|00029
+MU0290803|Publikasi Ilmiah|3|8|00029
+MU0290804|Skripsi|3|8|00029
+MU0290805|Seminar Hasil|2|8|00029
+MU0290806|Inovasi Bidang Studi|2|8|00029
+MU0290807|Etika Penelitian|2|8|00029
+MU0300101|Pengantar Pendidikan Dokter|3|1|00030
+MU0300102|Konsep Dasar Pendidikan Dokter|3|1|00030
+MU0300103|Matematika Dasar untuk Pendidikan Dokter|3|1|00030
+MU0300104|Praktikum Dasar Pendidikan Dokter|3|1|00030
+MU0300105|Literasi Digital|2|1|00030
+MU0300106|Bahasa Indonesia Akademik|2|1|00030
+MU0300107|Pendidikan Pancasila|2|1|00030
+MU0300201|Teori dan Praktik Pendidikan Dokter|3|2|00030
+MU0300202|Metode Analisis Pendidikan Dokter|3|2|00030
+MU0300203|Statistika Dasar|3|2|00030
+MU0300204|Praktikum Pendidikan Dokter|3|2|00030
+MU0300205|Aplikasi Komputer|2|2|00030
+MU0300206|Bahasa Inggris Akademik|2|2|00030
+MU0300207|Kewarganegaraan|2|2|00030
+MU0300301|Analisis Lanjut Pendidikan Dokter|3|3|00030
+MU0300302|Perancangan Pendidikan Dokter|3|3|00030
+MU0300303|Metode Kuantitatif Terapan|3|3|00030
+MU0300304|Laboratorium Pendidikan Dokter|3|3|00030
+MU0300305|Komunikasi Akademik|2|3|00030
+MU0300306|Agama dan Etika|2|3|00030
+MU0300307|Kreativitas dan Inovasi|2|3|00030
+MU0300401|Aplikasi Terapan Pendidikan Dokter|3|4|00030
+MU0300402|Manajemen Pendidikan Dokter|3|4|00030
+MU0300403|Analisis Data Bidang Studi|3|4|00030
+MU0300404|Praktik Lapangan Pendidikan Dokter|3|4|00030
+MU0300405|Kewirausahaan|2|4|00030
+MU0300406|Hukum dan Kebijakan|2|4|00030
+MU0300407|Bahasa Inggris Profesi|2|4|00030
+MU0300501|Pengembangan Pendidikan Dokter|3|5|00030
+MU0300502|Evaluasi Pendidikan Dokter|3|5|00030
+MU0300503|Pemodelan Sistem|3|5|00030
+MU0300504|Praktikum Lanjut Pendidikan Dokter|3|5|00030
+MU0300505|Etika Profesi|2|5|00030
+MU0300506|Kepemimpinan|2|5|00030
+MU0300507|Manajemen Proyek|2|5|00030
+MU0300601|Integrasi Keilmuan Pendidikan Dokter|3|6|00030
+MU0300602|Inovasi Pendidikan Dokter|3|6|00030
+MU0300603|Metodologi Penelitian|3|6|00030
+MU0300604|Studio Terapan Pendidikan Dokter|3|6|00030
+MU0300605|Analitik dan Pengambilan Keputusan|2|6|00030
+MU0300606|Pengembangan Karier|2|6|00030
+MU0300607|Pilihan Bidang Studi|2|6|00030
+MU0300701|Proyek Terapan Pendidikan Dokter|3|7|00030
+MU0300702|Seminar Bidang Studi|3|7|00030
+MU0300703|Riset Terapan|3|7|00030
+MU0300704|Praktik Profesional Pendidikan Dokter|3|7|00030
+MU0300705|Manajemen Mutu|2|7|00030
+MU0300706|Magang atau Praktik Industri|2|7|00030
+MU0300707|Proposal Penelitian|2|7|00030
+MU0300801|Seminar dan Pendalaman Pendidikan Dokter|3|8|00030
+MU0300802|Topik Khusus Pendidikan Dokter|3|8|00030
+MU0300803|Publikasi Ilmiah|3|8|00030
+MU0300804|Skripsi|3|8|00030
+MU0300805|Seminar Hasil|2|8|00030
+MU0300806|Inovasi Bidang Studi|2|8|00030
+MU0300807|Etika Penelitian|2|8|00030
+MU0310101|Pengantar Profesi Dokter|3|1|00031
+MU0310102|Konsep Dasar Profesi Dokter|3|1|00031
+MU0310103|Matematika Dasar untuk Profesi Dokter|3|1|00031
+MU0310104|Praktikum Dasar Profesi Dokter|3|1|00031
+MU0310105|Literasi Digital|2|1|00031
+MU0310106|Bahasa Indonesia Akademik|2|1|00031
+MU0310107|Pendidikan Pancasila|2|1|00031
+MU0310201|Teori dan Praktik Profesi Dokter|3|2|00031
+MU0310202|Metode Analisis Profesi Dokter|3|2|00031
+MU0310203|Statistika Dasar|3|2|00031
+MU0310204|Praktikum Profesi Dokter|3|2|00031
+MU0310205|Aplikasi Komputer|2|2|00031
+MU0310206|Bahasa Inggris Akademik|2|2|00031
+MU0310207|Kewarganegaraan|2|2|00031
+MU0310301|Analisis Lanjut Profesi Dokter|3|3|00031
+MU0310302|Perancangan Profesi Dokter|3|3|00031
+MU0310303|Metode Kuantitatif Terapan|3|3|00031
+MU0310304|Laboratorium Profesi Dokter|3|3|00031
+MU0310305|Komunikasi Akademik|2|3|00031
+MU0310306|Agama dan Etika|2|3|00031
+MU0310307|Kreativitas dan Inovasi|2|3|00031
+MU0310401|Aplikasi Terapan Profesi Dokter|3|4|00031
+MU0310402|Manajemen Profesi Dokter|3|4|00031
+MU0310403|Analisis Data Bidang Studi|3|4|00031
+MU0310404|Praktik Lapangan Profesi Dokter|3|4|00031
+MU0310405|Kewirausahaan|2|4|00031
+MU0310406|Hukum dan Kebijakan|2|4|00031
+MU0310407|Bahasa Inggris Profesi|2|4|00031
+MU0310501|Pengembangan Profesi Dokter|3|5|00031
+MU0310502|Evaluasi Profesi Dokter|3|5|00031
+MU0310503|Pemodelan Sistem|3|5|00031
+MU0310504|Praktikum Lanjut Profesi Dokter|3|5|00031
+MU0310505|Etika Profesi|2|5|00031
+MU0310506|Kepemimpinan|2|5|00031
+MU0310507|Manajemen Proyek|2|5|00031
+MU0310601|Integrasi Keilmuan Profesi Dokter|3|6|00031
+MU0310602|Inovasi Profesi Dokter|3|6|00031
+MU0310603|Metodologi Penelitian|3|6|00031
+MU0310604|Studio Terapan Profesi Dokter|3|6|00031
+MU0310605|Analitik dan Pengambilan Keputusan|2|6|00031
+MU0310606|Pengembangan Karier|2|6|00031
+MU0310607|Pilihan Bidang Studi|2|6|00031
+MU0310701|Proyek Terapan Profesi Dokter|3|7|00031
+MU0310702|Seminar Bidang Studi|3|7|00031
+MU0310703|Riset Terapan|3|7|00031
+MU0310704|Praktik Profesional Profesi Dokter|3|7|00031
+MU0310705|Manajemen Mutu|2|7|00031
+MU0310706|Magang atau Praktik Industri|2|7|00031
+MU0310707|Proposal Penelitian|2|7|00031
+MU0310801|Seminar dan Pendalaman Profesi Dokter|3|8|00031
+MU0310802|Topik Khusus Profesi Dokter|3|8|00031
+MU0310803|Publikasi Ilmiah|3|8|00031
+MU0310804|Skripsi|3|8|00031
+MU0310805|Seminar Hasil|2|8|00031
+MU0310806|Inovasi Bidang Studi|2|8|00031
+MU0310807|Etika Penelitian|2|8|00031
+MU0320101|Pengantar Magister Ilmu Biomedis|3|1|00032
+MU0320102|Konsep Dasar Magister Ilmu Biomedis|3|1|00032
+MU0320103|Matematika Dasar untuk Magister Ilmu Biomedis|3|1|00032
+MU0320104|Praktikum Dasar Magister Ilmu Biomedis|3|1|00032
+MU0320105|Literasi Digital|2|1|00032
+MU0320106|Bahasa Indonesia Akademik|2|1|00032
+MU0320107|Pendidikan Pancasila|2|1|00032
+MU0320201|Teori dan Praktik Magister Ilmu Biomedis|3|2|00032
+MU0320202|Metode Analisis Magister Ilmu Biomedis|3|2|00032
+MU0320203|Statistika Dasar|3|2|00032
+MU0320204|Praktikum Magister Ilmu Biomedis|3|2|00032
+MU0320205|Aplikasi Komputer|2|2|00032
+MU0320206|Bahasa Inggris Akademik|2|2|00032
+MU0320207|Kewarganegaraan|2|2|00032
+MU0320301|Analisis Lanjut Magister Ilmu Biomedis|3|3|00032
+MU0320302|Perancangan Magister Ilmu Biomedis|3|3|00032
+MU0320303|Metode Kuantitatif Terapan|3|3|00032
+MU0320304|Laboratorium Magister Ilmu Biomedis|3|3|00032
+MU0320305|Komunikasi Akademik|2|3|00032
+MU0320306|Agama dan Etika|2|3|00032
+MU0320307|Kreativitas dan Inovasi|2|3|00032
+MU0320401|Aplikasi Terapan Magister Ilmu Biomedis|3|4|00032
+MU0320402|Manajemen Magister Ilmu Biomedis|3|4|00032
+MU0320403|Analisis Data Bidang Studi|3|4|00032
+MU0320404|Praktik Lapangan Magister Ilmu Biomedis|3|4|00032
+MU0320405|Kewirausahaan|2|4|00032
+MU0320406|Hukum dan Kebijakan|2|4|00032
+MU0320407|Bahasa Inggris Profesi|2|4|00032
+MU0320501|Pengembangan Magister Ilmu Biomedis|3|5|00032
+MU0320502|Evaluasi Magister Ilmu Biomedis|3|5|00032
+MU0320503|Pemodelan Sistem|3|5|00032
+MU0320504|Praktikum Lanjut Magister Ilmu Biomedis|3|5|00032
+MU0320505|Etika Profesi|2|5|00032
+MU0320506|Kepemimpinan|2|5|00032
+MU0320507|Manajemen Proyek|2|5|00032
+MU0320601|Integrasi Keilmuan Magister Ilmu Biomedis|3|6|00032
+MU0320602|Inovasi Magister Ilmu Biomedis|3|6|00032
+MU0320603|Metodologi Penelitian|3|6|00032
+MU0320604|Studio Terapan Magister Ilmu Biomedis|3|6|00032
+MU0320605|Analitik dan Pengambilan Keputusan|2|6|00032
+MU0320606|Pengembangan Karier|2|6|00032
+MU0320607|Pilihan Bidang Studi|2|6|00032
+MU0320701|Proyek Terapan Magister Ilmu Biomedis|3|7|00032
+MU0320702|Seminar Bidang Studi|3|7|00032
+MU0320703|Riset Terapan|3|7|00032
+MU0320704|Praktik Profesional Magister Ilmu Biomedis|3|7|00032
+MU0320705|Manajemen Mutu|2|7|00032
+MU0320706|Magang atau Praktik Industri|2|7|00032
+MU0320707|Proposal Penelitian|2|7|00032
+MU0320801|Seminar dan Pendalaman Magister Ilmu Biomedis|3|8|00032
+MU0320802|Topik Khusus Magister Ilmu Biomedis|3|8|00032
+MU0320803|Publikasi Ilmiah|3|8|00032
+MU0320804|Skripsi|3|8|00032
+MU0320805|Seminar Hasil|2|8|00032
+MU0320806|Inovasi Bidang Studi|2|8|00032
+MU0320807|Etika Penelitian|2|8|00032
+MU0330101|Pengantar Keperawatan|3|1|00033
+MU0330102|Konsep Dasar Keperawatan|3|1|00033
+MU0330103|Matematika Dasar untuk Keperawatan|3|1|00033
+MU0330104|Praktikum Dasar Keperawatan|3|1|00033
+MU0330105|Literasi Digital|2|1|00033
+MU0330106|Bahasa Indonesia Akademik|2|1|00033
+MU0330107|Pendidikan Pancasila|2|1|00033
+MU0330201|Teori dan Praktik Keperawatan|3|2|00033
+MU0330202|Metode Analisis Keperawatan|3|2|00033
+MU0330203|Statistika Dasar|3|2|00033
+MU0330204|Praktikum Keperawatan|3|2|00033
+MU0330205|Aplikasi Komputer|2|2|00033
+MU0330206|Bahasa Inggris Akademik|2|2|00033
+MU0330207|Kewarganegaraan|2|2|00033
+MU0330301|Analisis Lanjut Keperawatan|3|3|00033
+MU0330302|Perancangan Keperawatan|3|3|00033
+MU0330303|Metode Kuantitatif Terapan|3|3|00033
+MU0330304|Laboratorium Keperawatan|3|3|00033
+MU0330305|Komunikasi Akademik|2|3|00033
+MU0330306|Agama dan Etika|2|3|00033
+MU0330307|Kreativitas dan Inovasi|2|3|00033
+MU0330401|Aplikasi Terapan Keperawatan|3|4|00033
+MU0330402|Manajemen Keperawatan|3|4|00033
+MU0330403|Analisis Data Bidang Studi|3|4|00033
+MU0330404|Praktik Lapangan Keperawatan|3|4|00033
+MU0330405|Kewirausahaan|2|4|00033
+MU0330406|Hukum dan Kebijakan|2|4|00033
+MU0330407|Bahasa Inggris Profesi|2|4|00033
+MU0330501|Pengembangan Keperawatan|3|5|00033
+MU0330502|Evaluasi Keperawatan|3|5|00033
+MU0330503|Pemodelan Sistem|3|5|00033
+MU0330504|Praktikum Lanjut Keperawatan|3|5|00033
+MU0330505|Etika Profesi|2|5|00033
+MU0330506|Kepemimpinan|2|5|00033
+MU0330507|Manajemen Proyek|2|5|00033
+MU0330601|Integrasi Keilmuan Keperawatan|3|6|00033
+MU0330602|Inovasi Keperawatan|3|6|00033
+MU0330603|Metodologi Penelitian|3|6|00033
+MU0330604|Studio Terapan Keperawatan|3|6|00033
+MU0330605|Analitik dan Pengambilan Keputusan|2|6|00033
+MU0330606|Pengembangan Karier|2|6|00033
+MU0330607|Pilihan Bidang Studi|2|6|00033
+MU0330701|Proyek Terapan Keperawatan|3|7|00033
+MU0330702|Seminar Bidang Studi|3|7|00033
+MU0330703|Riset Terapan|3|7|00033
+MU0330704|Praktik Profesional Keperawatan|3|7|00033
+MU0330705|Manajemen Mutu|2|7|00033
+MU0330706|Magang atau Praktik Industri|2|7|00033
+MU0330707|Proposal Penelitian|2|7|00033
+MU0330801|Seminar dan Pendalaman Keperawatan|3|8|00033
+MU0330802|Topik Khusus Keperawatan|3|8|00033
+MU0330803|Publikasi Ilmiah|3|8|00033
+MU0330804|Skripsi|3|8|00033
+MU0330805|Seminar Hasil|2|8|00033
+MU0330806|Inovasi Bidang Studi|2|8|00033
+MU0330807|Etika Penelitian|2|8|00033
+MU0340101|Pengantar Kebidanan|3|1|00034
+MU0340102|Konsep Dasar Kebidanan|3|1|00034
+MU0340103|Matematika Dasar untuk Kebidanan|3|1|00034
+MU0340104|Praktikum Dasar Kebidanan|3|1|00034
+MU0340105|Literasi Digital|2|1|00034
+MU0340106|Bahasa Indonesia Akademik|2|1|00034
+MU0340107|Pendidikan Pancasila|2|1|00034
+MU0340201|Teori dan Praktik Kebidanan|3|2|00034
+MU0340202|Metode Analisis Kebidanan|3|2|00034
+MU0340203|Statistika Dasar|3|2|00034
+MU0340204|Praktikum Kebidanan|3|2|00034
+MU0340205|Aplikasi Komputer|2|2|00034
+MU0340206|Bahasa Inggris Akademik|2|2|00034
+MU0340207|Kewarganegaraan|2|2|00034
+MU0340301|Analisis Lanjut Kebidanan|3|3|00034
+MU0340302|Perancangan Kebidanan|3|3|00034
+MU0340303|Metode Kuantitatif Terapan|3|3|00034
+MU0340304|Laboratorium Kebidanan|3|3|00034
+MU0340305|Komunikasi Akademik|2|3|00034
+MU0340306|Agama dan Etika|2|3|00034
+MU0340307|Kreativitas dan Inovasi|2|3|00034
+MU0340401|Aplikasi Terapan Kebidanan|3|4|00034
+MU0340402|Manajemen Kebidanan|3|4|00034
+MU0340403|Analisis Data Bidang Studi|3|4|00034
+MU0340404|Praktik Lapangan Kebidanan|3|4|00034
+MU0340405|Kewirausahaan|2|4|00034
+MU0340406|Hukum dan Kebijakan|2|4|00034
+MU0340407|Bahasa Inggris Profesi|2|4|00034
+MU0340501|Pengembangan Kebidanan|3|5|00034
+MU0340502|Evaluasi Kebidanan|3|5|00034
+MU0340503|Pemodelan Sistem|3|5|00034
+MU0340504|Praktikum Lanjut Kebidanan|3|5|00034
+MU0340505|Etika Profesi|2|5|00034
+MU0340506|Kepemimpinan|2|5|00034
+MU0340507|Manajemen Proyek|2|5|00034
+MU0340601|Integrasi Keilmuan Kebidanan|3|6|00034
+MU0340602|Inovasi Kebidanan|3|6|00034
+MU0340603|Metodologi Penelitian|3|6|00034
+MU0340604|Studio Terapan Kebidanan|3|6|00034
+MU0340605|Analitik dan Pengambilan Keputusan|2|6|00034
+MU0340606|Pengembangan Karier|2|6|00034
+MU0340607|Pilihan Bidang Studi|2|6|00034
+MU0340701|Proyek Terapan Kebidanan|3|7|00034
+MU0340702|Seminar Bidang Studi|3|7|00034
+MU0340703|Riset Terapan|3|7|00034
+MU0340704|Praktik Profesional Kebidanan|3|7|00034
+MU0340705|Manajemen Mutu|2|7|00034
+MU0340706|Magang atau Praktik Industri|2|7|00034
+MU0340707|Proposal Penelitian|2|7|00034
+MU0340801|Seminar dan Pendalaman Kebidanan|3|8|00034
+MU0340802|Topik Khusus Kebidanan|3|8|00034
+MU0340803|Publikasi Ilmiah|3|8|00034
+MU0340804|Skripsi|3|8|00034
+MU0340805|Seminar Hasil|2|8|00034
+MU0340806|Inovasi Bidang Studi|2|8|00034
+MU0340807|Etika Penelitian|2|8|00034
+MU0350101|Pengantar Kesehatan Masyarakat|3|1|00035
+MU0350102|Konsep Dasar Kesehatan Masyarakat|3|1|00035
+MU0350103|Matematika Dasar untuk Kesehatan Masyarakat|3|1|00035
+MU0350104|Praktikum Dasar Kesehatan Masyarakat|3|1|00035
+MU0350105|Literasi Digital|2|1|00035
+MU0350106|Bahasa Indonesia Akademik|2|1|00035
+MU0350107|Pendidikan Pancasila|2|1|00035
+MU0350201|Teori dan Praktik Kesehatan Masyarakat|3|2|00035
+MU0350202|Metode Analisis Kesehatan Masyarakat|3|2|00035
+MU0350203|Statistika Dasar|3|2|00035
+MU0350204|Praktikum Kesehatan Masyarakat|3|2|00035
+MU0350205|Aplikasi Komputer|2|2|00035
+MU0350206|Bahasa Inggris Akademik|2|2|00035
+MU0350207|Kewarganegaraan|2|2|00035
+MU0350301|Analisis Lanjut Kesehatan Masyarakat|3|3|00035
+MU0350302|Perancangan Kesehatan Masyarakat|3|3|00035
+MU0350303|Metode Kuantitatif Terapan|3|3|00035
+MU0350304|Laboratorium Kesehatan Masyarakat|3|3|00035
+MU0350305|Komunikasi Akademik|2|3|00035
+MU0350306|Agama dan Etika|2|3|00035
+MU0350307|Kreativitas dan Inovasi|2|3|00035
+MU0350401|Aplikasi Terapan Kesehatan Masyarakat|3|4|00035
+MU0350402|Manajemen Kesehatan Masyarakat|3|4|00035
+MU0350403|Analisis Data Bidang Studi|3|4|00035
+MU0350404|Praktik Lapangan Kesehatan Masyarakat|3|4|00035
+MU0350405|Kewirausahaan|2|4|00035
+MU0350406|Hukum dan Kebijakan|2|4|00035
+MU0350407|Bahasa Inggris Profesi|2|4|00035
+MU0350501|Pengembangan Kesehatan Masyarakat|3|5|00035
+MU0350502|Evaluasi Kesehatan Masyarakat|3|5|00035
+MU0350503|Pemodelan Sistem|3|5|00035
+MU0350504|Praktikum Lanjut Kesehatan Masyarakat|3|5|00035
+MU0350505|Etika Profesi|2|5|00035
+MU0350506|Kepemimpinan|2|5|00035
+MU0350507|Manajemen Proyek|2|5|00035
+MU0350601|Integrasi Keilmuan Kesehatan Masyarakat|3|6|00035
+MU0350602|Inovasi Kesehatan Masyarakat|3|6|00035
+MU0350603|Metodologi Penelitian|3|6|00035
+MU0350604|Studio Terapan Kesehatan Masyarakat|3|6|00035
+MU0350605|Analitik dan Pengambilan Keputusan|2|6|00035
+MU0350606|Pengembangan Karier|2|6|00035
+MU0350607|Pilihan Bidang Studi|2|6|00035
+MU0350701|Proyek Terapan Kesehatan Masyarakat|3|7|00035
+MU0350702|Seminar Bidang Studi|3|7|00035
+MU0350703|Riset Terapan|3|7|00035
+MU0350704|Praktik Profesional Kesehatan Masyarakat|3|7|00035
+MU0350705|Manajemen Mutu|2|7|00035
+MU0350706|Magang atau Praktik Industri|2|7|00035
+MU0350707|Proposal Penelitian|2|7|00035
+MU0350801|Seminar dan Pendalaman Kesehatan Masyarakat|3|8|00035
+MU0350802|Topik Khusus Kesehatan Masyarakat|3|8|00035
+MU0350803|Publikasi Ilmiah|3|8|00035
+MU0350804|Skripsi|3|8|00035
+MU0350805|Seminar Hasil|2|8|00035
+MU0350806|Inovasi Bidang Studi|2|8|00035
+MU0350807|Etika Penelitian|2|8|00035
+MU0360101|Pengantar Gizi|3|1|00036
+MU0360102|Konsep Dasar Gizi|3|1|00036
+MU0360103|Matematika Dasar untuk Gizi|3|1|00036
+MU0360104|Praktikum Dasar Gizi|3|1|00036
+MU0360105|Literasi Digital|2|1|00036
+MU0360106|Bahasa Indonesia Akademik|2|1|00036
+MU0360107|Pendidikan Pancasila|2|1|00036
+MU0360201|Teori dan Praktik Gizi|3|2|00036
+MU0360202|Metode Analisis Gizi|3|2|00036
+MU0360203|Statistika Dasar|3|2|00036
+MU0360204|Praktikum Gizi|3|2|00036
+MU0360205|Aplikasi Komputer|2|2|00036
+MU0360206|Bahasa Inggris Akademik|2|2|00036
+MU0360207|Kewarganegaraan|2|2|00036
+MU0360301|Analisis Lanjut Gizi|3|3|00036
+MU0360302|Perancangan Gizi|3|3|00036
+MU0360303|Metode Kuantitatif Terapan|3|3|00036
+MU0360304|Laboratorium Gizi|3|3|00036
+MU0360305|Komunikasi Akademik|2|3|00036
+MU0360306|Agama dan Etika|2|3|00036
+MU0360307|Kreativitas dan Inovasi|2|3|00036
+MU0360401|Aplikasi Terapan Gizi|3|4|00036
+MU0360402|Manajemen Gizi|3|4|00036
+MU0360403|Analisis Data Bidang Studi|3|4|00036
+MU0360404|Praktik Lapangan Gizi|3|4|00036
+MU0360405|Kewirausahaan|2|4|00036
+MU0360406|Hukum dan Kebijakan|2|4|00036
+MU0360407|Bahasa Inggris Profesi|2|4|00036
+MU0360501|Pengembangan Gizi|3|5|00036
+MU0360502|Evaluasi Gizi|3|5|00036
+MU0360503|Pemodelan Sistem|3|5|00036
+MU0360504|Praktikum Lanjut Gizi|3|5|00036
+MU0360505|Etika Profesi|2|5|00036
+MU0360506|Kepemimpinan|2|5|00036
+MU0360507|Manajemen Proyek|2|5|00036
+MU0360601|Integrasi Keilmuan Gizi|3|6|00036
+MU0360602|Inovasi Gizi|3|6|00036
+MU0360603|Metodologi Penelitian|3|6|00036
+MU0360604|Studio Terapan Gizi|3|6|00036
+MU0360605|Analitik dan Pengambilan Keputusan|2|6|00036
+MU0360606|Pengembangan Karier|2|6|00036
+MU0360607|Pilihan Bidang Studi|2|6|00036
+MU0360701|Proyek Terapan Gizi|3|7|00036
+MU0360702|Seminar Bidang Studi|3|7|00036
+MU0360703|Riset Terapan|3|7|00036
+MU0360704|Praktik Profesional Gizi|3|7|00036
+MU0360705|Manajemen Mutu|2|7|00036
+MU0360706|Magang atau Praktik Industri|2|7|00036
+MU0360707|Proposal Penelitian|2|7|00036
+MU0360801|Seminar dan Pendalaman Gizi|3|8|00036
+MU0360802|Topik Khusus Gizi|3|8|00036
+MU0360803|Publikasi Ilmiah|3|8|00036
+MU0360804|Skripsi|3|8|00036
+MU0360805|Seminar Hasil|2|8|00036
+MU0360806|Inovasi Bidang Studi|2|8|00036
+MU0360807|Etika Penelitian|2|8|00036
+MU0370101|Pengantar Farmasi|3|1|00037
+MU0370102|Konsep Dasar Farmasi|3|1|00037
+MU0370103|Matematika Dasar untuk Farmasi|3|1|00037
+MU0370104|Praktikum Dasar Farmasi|3|1|00037
+MU0370105|Literasi Digital|2|1|00037
+MU0370106|Bahasa Indonesia Akademik|2|1|00037
+MU0370107|Pendidikan Pancasila|2|1|00037
+MU0370201|Teori dan Praktik Farmasi|3|2|00037
+MU0370202|Metode Analisis Farmasi|3|2|00037
+MU0370203|Statistika Dasar|3|2|00037
+MU0370204|Praktikum Farmasi|3|2|00037
+MU0370205|Aplikasi Komputer|2|2|00037
+MU0370206|Bahasa Inggris Akademik|2|2|00037
+MU0370207|Kewarganegaraan|2|2|00037
+MU0370301|Analisis Lanjut Farmasi|3|3|00037
+MU0370302|Perancangan Farmasi|3|3|00037
+MU0370303|Metode Kuantitatif Terapan|3|3|00037
+MU0370304|Laboratorium Farmasi|3|3|00037
+MU0370305|Komunikasi Akademik|2|3|00037
+MU0370306|Agama dan Etika|2|3|00037
+MU0370307|Kreativitas dan Inovasi|2|3|00037
+MU0370401|Aplikasi Terapan Farmasi|3|4|00037
+MU0370402|Manajemen Farmasi|3|4|00037
+MU0370403|Analisis Data Bidang Studi|3|4|00037
+MU0370404|Praktik Lapangan Farmasi|3|4|00037
+MU0370405|Kewirausahaan|2|4|00037
+MU0370406|Hukum dan Kebijakan|2|4|00037
+MU0370407|Bahasa Inggris Profesi|2|4|00037
+MU0370501|Pengembangan Farmasi|3|5|00037
+MU0370502|Evaluasi Farmasi|3|5|00037
+MU0370503|Pemodelan Sistem|3|5|00037
+MU0370504|Praktikum Lanjut Farmasi|3|5|00037
+MU0370505|Etika Profesi|2|5|00037
+MU0370506|Kepemimpinan|2|5|00037
+MU0370507|Manajemen Proyek|2|5|00037
+MU0370601|Integrasi Keilmuan Farmasi|3|6|00037
+MU0370602|Inovasi Farmasi|3|6|00037
+MU0370603|Metodologi Penelitian|3|6|00037
+MU0370604|Studio Terapan Farmasi|3|6|00037
+MU0370605|Analitik dan Pengambilan Keputusan|2|6|00037
+MU0370606|Pengembangan Karier|2|6|00037
+MU0370607|Pilihan Bidang Studi|2|6|00037
+MU0370701|Proyek Terapan Farmasi|3|7|00037
+MU0370702|Seminar Bidang Studi|3|7|00037
+MU0370703|Riset Terapan|3|7|00037
+MU0370704|Praktik Profesional Farmasi|3|7|00037
+MU0370705|Manajemen Mutu|2|7|00037
+MU0370706|Magang atau Praktik Industri|2|7|00037
+MU0370707|Proposal Penelitian|2|7|00037
+MU0370801|Seminar dan Pendalaman Farmasi|3|8|00037
+MU0370802|Topik Khusus Farmasi|3|8|00037
+MU0370803|Publikasi Ilmiah|3|8|00037
+MU0370804|Skripsi|3|8|00037
+MU0370805|Seminar Hasil|2|8|00037
+MU0370806|Inovasi Bidang Studi|2|8|00037
+MU0370807|Etika Penelitian|2|8|00037
+MU0380101|Pengantar Profesi Ners|3|1|00038
+MU0380102|Konsep Dasar Profesi Ners|3|1|00038
+MU0380103|Matematika Dasar untuk Profesi Ners|3|1|00038
+MU0380104|Praktikum Dasar Profesi Ners|3|1|00038
+MU0380105|Literasi Digital|2|1|00038
+MU0380106|Bahasa Indonesia Akademik|2|1|00038
+MU0380107|Pendidikan Pancasila|2|1|00038
+MU0380201|Teori dan Praktik Profesi Ners|3|2|00038
+MU0380202|Metode Analisis Profesi Ners|3|2|00038
+MU0380203|Statistika Dasar|3|2|00038
+MU0380204|Praktikum Profesi Ners|3|2|00038
+MU0380205|Aplikasi Komputer|2|2|00038
+MU0380206|Bahasa Inggris Akademik|2|2|00038
+MU0380207|Kewarganegaraan|2|2|00038
+MU0380301|Analisis Lanjut Profesi Ners|3|3|00038
+MU0380302|Perancangan Profesi Ners|3|3|00038
+MU0380303|Metode Kuantitatif Terapan|3|3|00038
+MU0380304|Laboratorium Profesi Ners|3|3|00038
+MU0380305|Komunikasi Akademik|2|3|00038
+MU0380306|Agama dan Etika|2|3|00038
+MU0380307|Kreativitas dan Inovasi|2|3|00038
+MU0380401|Aplikasi Terapan Profesi Ners|3|4|00038
+MU0380402|Manajemen Profesi Ners|3|4|00038
+MU0380403|Analisis Data Bidang Studi|3|4|00038
+MU0380404|Praktik Lapangan Profesi Ners|3|4|00038
+MU0380405|Kewirausahaan|2|4|00038
+MU0380406|Hukum dan Kebijakan|2|4|00038
+MU0380407|Bahasa Inggris Profesi|2|4|00038
+MU0380501|Pengembangan Profesi Ners|3|5|00038
+MU0380502|Evaluasi Profesi Ners|3|5|00038
+MU0380503|Pemodelan Sistem|3|5|00038
+MU0380504|Praktikum Lanjut Profesi Ners|3|5|00038
+MU0380505|Etika Profesi|2|5|00038
+MU0380506|Kepemimpinan|2|5|00038
+MU0380507|Manajemen Proyek|2|5|00038
+MU0380601|Integrasi Keilmuan Profesi Ners|3|6|00038
+MU0380602|Inovasi Profesi Ners|3|6|00038
+MU0380603|Metodologi Penelitian|3|6|00038
+MU0380604|Studio Terapan Profesi Ners|3|6|00038
+MU0380605|Analitik dan Pengambilan Keputusan|2|6|00038
+MU0380606|Pengembangan Karier|2|6|00038
+MU0380607|Pilihan Bidang Studi|2|6|00038
+MU0380701|Proyek Terapan Profesi Ners|3|7|00038
+MU0380702|Seminar Bidang Studi|3|7|00038
+MU0380703|Riset Terapan|3|7|00038
+MU0380704|Praktik Profesional Profesi Ners|3|7|00038
+MU0380705|Manajemen Mutu|2|7|00038
+MU0380706|Magang atau Praktik Industri|2|7|00038
+MU0380707|Proposal Penelitian|2|7|00038
+MU0380801|Seminar dan Pendalaman Profesi Ners|3|8|00038
+MU0380802|Topik Khusus Profesi Ners|3|8|00038
+MU0380803|Publikasi Ilmiah|3|8|00038
+MU0380804|Skripsi|3|8|00038
+MU0380805|Seminar Hasil|2|8|00038
+MU0380806|Inovasi Bidang Studi|2|8|00038
+MU0380807|Etika Penelitian|2|8|00038
+MU0390101|Pengantar Profesi Bidan|3|1|00039
+MU0390102|Konsep Dasar Profesi Bidan|3|1|00039
+MU0390103|Matematika Dasar untuk Profesi Bidan|3|1|00039
+MU0390104|Praktikum Dasar Profesi Bidan|3|1|00039
+MU0390105|Literasi Digital|2|1|00039
+MU0390106|Bahasa Indonesia Akademik|2|1|00039
+MU0390107|Pendidikan Pancasila|2|1|00039
+MU0390201|Teori dan Praktik Profesi Bidan|3|2|00039
+MU0390202|Metode Analisis Profesi Bidan|3|2|00039
+MU0390203|Statistika Dasar|3|2|00039
+MU0390204|Praktikum Profesi Bidan|3|2|00039
+MU0390205|Aplikasi Komputer|2|2|00039
+MU0390206|Bahasa Inggris Akademik|2|2|00039
+MU0390207|Kewarganegaraan|2|2|00039
+MU0390301|Analisis Lanjut Profesi Bidan|3|3|00039
+MU0390302|Perancangan Profesi Bidan|3|3|00039
+MU0390303|Metode Kuantitatif Terapan|3|3|00039
+MU0390304|Laboratorium Profesi Bidan|3|3|00039
+MU0390305|Komunikasi Akademik|2|3|00039
+MU0390306|Agama dan Etika|2|3|00039
+MU0390307|Kreativitas dan Inovasi|2|3|00039
+MU0390401|Aplikasi Terapan Profesi Bidan|3|4|00039
+MU0390402|Manajemen Profesi Bidan|3|4|00039
+MU0390403|Analisis Data Bidang Studi|3|4|00039
+MU0390404|Praktik Lapangan Profesi Bidan|3|4|00039
+MU0390405|Kewirausahaan|2|4|00039
+MU0390406|Hukum dan Kebijakan|2|4|00039
+MU0390407|Bahasa Inggris Profesi|2|4|00039
+MU0390501|Pengembangan Profesi Bidan|3|5|00039
+MU0390502|Evaluasi Profesi Bidan|3|5|00039
+MU0390503|Pemodelan Sistem|3|5|00039
+MU0390504|Praktikum Lanjut Profesi Bidan|3|5|00039
+MU0390505|Etika Profesi|2|5|00039
+MU0390506|Kepemimpinan|2|5|00039
+MU0390507|Manajemen Proyek|2|5|00039
+MU0390601|Integrasi Keilmuan Profesi Bidan|3|6|00039
+MU0390602|Inovasi Profesi Bidan|3|6|00039
+MU0390603|Metodologi Penelitian|3|6|00039
+MU0390604|Studio Terapan Profesi Bidan|3|6|00039
+MU0390605|Analitik dan Pengambilan Keputusan|2|6|00039
+MU0390606|Pengembangan Karier|2|6|00039
+MU0390607|Pilihan Bidang Studi|2|6|00039
+MU0390701|Proyek Terapan Profesi Bidan|3|7|00039
+MU0390702|Seminar Bidang Studi|3|7|00039
+MU0390703|Riset Terapan|3|7|00039
+MU0390704|Praktik Profesional Profesi Bidan|3|7|00039
+MU0390705|Manajemen Mutu|2|7|00039
+MU0390706|Magang atau Praktik Industri|2|7|00039
+MU0390707|Proposal Penelitian|2|7|00039
+MU0390801|Seminar dan Pendalaman Profesi Bidan|3|8|00039
+MU0390802|Topik Khusus Profesi Bidan|3|8|00039
+MU0390803|Publikasi Ilmiah|3|8|00039
+MU0390804|Skripsi|3|8|00039
+MU0390805|Seminar Hasil|2|8|00039
+MU0390806|Inovasi Bidang Studi|2|8|00039
+MU0390807|Etika Penelitian|2|8|00039
+MU0400101|Pengantar Magister Kesehatan Masyarakat|3|1|00040
+MU0400102|Konsep Dasar Magister Kesehatan Masyarakat|3|1|00040
+MU0400103|Matematika Dasar untuk Magister Kesehatan Masyarakat|3|1|00040
+MU0400104|Praktikum Dasar Magister Kesehatan Masyarakat|3|1|00040
+MU0400105|Literasi Digital|2|1|00040
+MU0400106|Bahasa Indonesia Akademik|2|1|00040
+MU0400107|Pendidikan Pancasila|2|1|00040
+MU0400201|Teori dan Praktik Magister Kesehatan Masyarakat|3|2|00040
+MU0400202|Metode Analisis Magister Kesehatan Masyarakat|3|2|00040
+MU0400203|Statistika Dasar|3|2|00040
+MU0400204|Praktikum Magister Kesehatan Masyarakat|3|2|00040
+MU0400205|Aplikasi Komputer|2|2|00040
+MU0400206|Bahasa Inggris Akademik|2|2|00040
+MU0400207|Kewarganegaraan|2|2|00040
+MU0400301|Analisis Lanjut Magister Kesehatan Masyarakat|3|3|00040
+MU0400302|Perancangan Magister Kesehatan Masyarakat|3|3|00040
+MU0400303|Metode Kuantitatif Terapan|3|3|00040
+MU0400304|Laboratorium Magister Kesehatan Masyarakat|3|3|00040
+MU0400305|Komunikasi Akademik|2|3|00040
+MU0400306|Agama dan Etika|2|3|00040
+MU0400307|Kreativitas dan Inovasi|2|3|00040
+MU0400401|Aplikasi Terapan Magister Kesehatan Masyarakat|3|4|00040
+MU0400402|Manajemen Magister Kesehatan Masyarakat|3|4|00040
+MU0400403|Analisis Data Bidang Studi|3|4|00040
+MU0400404|Praktik Lapangan Magister Kesehatan Masyarakat|3|4|00040
+MU0400405|Kewirausahaan|2|4|00040
+MU0400406|Hukum dan Kebijakan|2|4|00040
+MU0400407|Bahasa Inggris Profesi|2|4|00040
+MU0400501|Pengembangan Magister Kesehatan Masyarakat|3|5|00040
+MU0400502|Evaluasi Magister Kesehatan Masyarakat|3|5|00040
+MU0400503|Pemodelan Sistem|3|5|00040
+MU0400504|Praktikum Lanjut Magister Kesehatan Masyarakat|3|5|00040
+MU0400505|Etika Profesi|2|5|00040
+MU0400506|Kepemimpinan|2|5|00040
+MU0400507|Manajemen Proyek|2|5|00040
+MU0400601|Integrasi Keilmuan Magister Kesehatan Masyarakat|3|6|00040
+MU0400602|Inovasi Magister Kesehatan Masyarakat|3|6|00040
+MU0400603|Metodologi Penelitian|3|6|00040
+MU0400604|Studio Terapan Magister Kesehatan Masyarakat|3|6|00040
+MU0400605|Analitik dan Pengambilan Keputusan|2|6|00040
+MU0400606|Pengembangan Karier|2|6|00040
+MU0400607|Pilihan Bidang Studi|2|6|00040
+MU0400701|Proyek Terapan Magister Kesehatan Masyarakat|3|7|00040
+MU0400702|Seminar Bidang Studi|3|7|00040
+MU0400703|Riset Terapan|3|7|00040
+MU0400704|Praktik Profesional Magister Kesehatan Masyarakat|3|7|00040
+MU0400705|Manajemen Mutu|2|7|00040
+MU0400706|Magang atau Praktik Industri|2|7|00040
+MU0400707|Proposal Penelitian|2|7|00040
+MU0400801|Seminar dan Pendalaman Magister Kesehatan Masyarakat|3|8|00040
+MU0400802|Topik Khusus Magister Kesehatan Masyarakat|3|8|00040
+MU0400803|Publikasi Ilmiah|3|8|00040
+MU0400804|Skripsi|3|8|00040
+MU0400805|Seminar Hasil|2|8|00040
+MU0400806|Inovasi Bidang Studi|2|8|00040
+MU0400807|Etika Penelitian|2|8|00040
+MU0410101|Pengantar Pendidikan Matematika|3|1|00041
+MU0410102|Konsep Dasar Pendidikan Matematika|3|1|00041
+MU0410103|Matematika Dasar untuk Pendidikan Matematika|3|1|00041
+MU0410104|Praktikum Dasar Pendidikan Matematika|3|1|00041
+MU0410105|Literasi Digital|2|1|00041
+MU0410106|Bahasa Indonesia Akademik|2|1|00041
+MU0410107|Pendidikan Pancasila|2|1|00041
+MU0410201|Teori dan Praktik Pendidikan Matematika|3|2|00041
+MU0410202|Metode Analisis Pendidikan Matematika|3|2|00041
+MU0410203|Statistika Dasar|3|2|00041
+MU0410204|Praktikum Pendidikan Matematika|3|2|00041
+MU0410205|Aplikasi Komputer|2|2|00041
+MU0410206|Bahasa Inggris Akademik|2|2|00041
+MU0410207|Kewarganegaraan|2|2|00041
+MU0410301|Analisis Lanjut Pendidikan Matematika|3|3|00041
+MU0410302|Perancangan Pendidikan Matematika|3|3|00041
+MU0410303|Metode Kuantitatif Terapan|3|3|00041
+MU0410304|Laboratorium Pendidikan Matematika|3|3|00041
+MU0410305|Komunikasi Akademik|2|3|00041
+MU0410306|Agama dan Etika|2|3|00041
+MU0410307|Kreativitas dan Inovasi|2|3|00041
+MU0410401|Aplikasi Terapan Pendidikan Matematika|3|4|00041
+MU0410402|Manajemen Pendidikan Matematika|3|4|00041
+MU0410403|Analisis Data Bidang Studi|3|4|00041
+MU0410404|Praktik Lapangan Pendidikan Matematika|3|4|00041
+MU0410405|Kewirausahaan|2|4|00041
+MU0410406|Hukum dan Kebijakan|2|4|00041
+MU0410407|Bahasa Inggris Profesi|2|4|00041
+MU0410501|Pengembangan Pendidikan Matematika|3|5|00041
+MU0410502|Evaluasi Pendidikan Matematika|3|5|00041
+MU0410503|Pemodelan Sistem|3|5|00041
+MU0410504|Praktikum Lanjut Pendidikan Matematika|3|5|00041
+MU0410505|Etika Profesi|2|5|00041
+MU0410506|Kepemimpinan|2|5|00041
+MU0410507|Manajemen Proyek|2|5|00041
+MU0410601|Integrasi Keilmuan Pendidikan Matematika|3|6|00041
+MU0410602|Inovasi Pendidikan Matematika|3|6|00041
+MU0410603|Metodologi Penelitian|3|6|00041
+MU0410604|Studio Terapan Pendidikan Matematika|3|6|00041
+MU0410605|Analitik dan Pengambilan Keputusan|2|6|00041
+MU0410606|Pengembangan Karier|2|6|00041
+MU0410607|Pilihan Bidang Studi|2|6|00041
+MU0410701|Proyek Terapan Pendidikan Matematika|3|7|00041
+MU0410702|Seminar Bidang Studi|3|7|00041
+MU0410703|Riset Terapan|3|7|00041
+MU0410704|Praktik Profesional Pendidikan Matematika|3|7|00041
+MU0410705|Manajemen Mutu|2|7|00041
+MU0410706|Magang atau Praktik Industri|2|7|00041
+MU0410707|Proposal Penelitian|2|7|00041
+MU0410801|Seminar dan Pendalaman Pendidikan Matematika|3|8|00041
+MU0410802|Topik Khusus Pendidikan Matematika|3|8|00041
+MU0410803|Publikasi Ilmiah|3|8|00041
+MU0410804|Skripsi|3|8|00041
+MU0410805|Seminar Hasil|2|8|00041
+MU0410806|Inovasi Bidang Studi|2|8|00041
+MU0410807|Etika Penelitian|2|8|00041
+MU0420101|Pengantar Pendidikan Bahasa Inggris|3|1|00042
+MU0420102|Konsep Dasar Pendidikan Bahasa Inggris|3|1|00042
+MU0420103|Matematika Dasar untuk Pendidikan Bahasa Inggris|3|1|00042
+MU0420104|Praktikum Dasar Pendidikan Bahasa Inggris|3|1|00042
+MU0420105|Literasi Digital|2|1|00042
+MU0420106|Bahasa Indonesia Akademik|2|1|00042
+MU0420107|Pendidikan Pancasila|2|1|00042
+MU0420201|Teori dan Praktik Pendidikan Bahasa Inggris|3|2|00042
+MU0420202|Metode Analisis Pendidikan Bahasa Inggris|3|2|00042
+MU0420203|Statistika Dasar|3|2|00042
+MU0420204|Praktikum Pendidikan Bahasa Inggris|3|2|00042
+MU0420205|Aplikasi Komputer|2|2|00042
+MU0420206|Bahasa Inggris Akademik|2|2|00042
+MU0420207|Kewarganegaraan|2|2|00042
+MU0420301|Analisis Lanjut Pendidikan Bahasa Inggris|3|3|00042
+MU0420302|Perancangan Pendidikan Bahasa Inggris|3|3|00042
+MU0420303|Metode Kuantitatif Terapan|3|3|00042
+MU0420304|Laboratorium Pendidikan Bahasa Inggris|3|3|00042
+MU0420305|Komunikasi Akademik|2|3|00042
+MU0420306|Agama dan Etika|2|3|00042
+MU0420307|Kreativitas dan Inovasi|2|3|00042
+MU0420401|Aplikasi Terapan Pendidikan Bahasa Inggris|3|4|00042
+MU0420402|Manajemen Pendidikan Bahasa Inggris|3|4|00042
+MU0420403|Analisis Data Bidang Studi|3|4|00042
+MU0420404|Praktik Lapangan Pendidikan Bahasa Inggris|3|4|00042
+MU0420405|Kewirausahaan|2|4|00042
+MU0420406|Hukum dan Kebijakan|2|4|00042
+MU0420407|Bahasa Inggris Profesi|2|4|00042
+MU0420501|Pengembangan Pendidikan Bahasa Inggris|3|5|00042
+MU0420502|Evaluasi Pendidikan Bahasa Inggris|3|5|00042
+MU0420503|Pemodelan Sistem|3|5|00042
+MU0420504|Praktikum Lanjut Pendidikan Bahasa Inggris|3|5|00042
+MU0420505|Etika Profesi|2|5|00042
+MU0420506|Kepemimpinan|2|5|00042
+MU0420507|Manajemen Proyek|2|5|00042
+MU0420601|Integrasi Keilmuan Pendidikan Bahasa Inggris|3|6|00042
+MU0420602|Inovasi Pendidikan Bahasa Inggris|3|6|00042
+MU0420603|Metodologi Penelitian|3|6|00042
+MU0420604|Studio Terapan Pendidikan Bahasa Inggris|3|6|00042
+MU0420605|Analitik dan Pengambilan Keputusan|2|6|00042
+MU0420606|Pengembangan Karier|2|6|00042
+MU0420607|Pilihan Bidang Studi|2|6|00042
+MU0420701|Proyek Terapan Pendidikan Bahasa Inggris|3|7|00042
+MU0420702|Seminar Bidang Studi|3|7|00042
+MU0420703|Riset Terapan|3|7|00042
+MU0420704|Praktik Profesional Pendidikan Bahasa Inggris|3|7|00042
+MU0420705|Manajemen Mutu|2|7|00042
+MU0420706|Magang atau Praktik Industri|2|7|00042
+MU0420707|Proposal Penelitian|2|7|00042
+MU0420801|Seminar dan Pendalaman Pendidikan Bahasa Inggris|3|8|00042
+MU0420802|Topik Khusus Pendidikan Bahasa Inggris|3|8|00042
+MU0420803|Publikasi Ilmiah|3|8|00042
+MU0420804|Skripsi|3|8|00042
+MU0420805|Seminar Hasil|2|8|00042
+MU0420806|Inovasi Bidang Studi|2|8|00042
+MU0420807|Etika Penelitian|2|8|00042
+MU0430101|Pengantar Pendidikan Bahasa Indonesia|3|1|00043
+MU0430102|Konsep Dasar Pendidikan Bahasa Indonesia|3|1|00043
+MU0430103|Matematika Dasar untuk Pendidikan Bahasa Indonesia|3|1|00043
+MU0430104|Praktikum Dasar Pendidikan Bahasa Indonesia|3|1|00043
+MU0430105|Literasi Digital|2|1|00043
+MU0430106|Bahasa Indonesia Akademik|2|1|00043
+MU0430107|Pendidikan Pancasila|2|1|00043
+MU0430201|Teori dan Praktik Pendidikan Bahasa Indonesia|3|2|00043
+MU0430202|Metode Analisis Pendidikan Bahasa Indonesia|3|2|00043
+MU0430203|Statistika Dasar|3|2|00043
+MU0430204|Praktikum Pendidikan Bahasa Indonesia|3|2|00043
+MU0430205|Aplikasi Komputer|2|2|00043
+MU0430206|Bahasa Inggris Akademik|2|2|00043
+MU0430207|Kewarganegaraan|2|2|00043
+MU0430301|Analisis Lanjut Pendidikan Bahasa Indonesia|3|3|00043
+MU0430302|Perancangan Pendidikan Bahasa Indonesia|3|3|00043
+MU0430303|Metode Kuantitatif Terapan|3|3|00043
+MU0430304|Laboratorium Pendidikan Bahasa Indonesia|3|3|00043
+MU0430305|Komunikasi Akademik|2|3|00043
+MU0430306|Agama dan Etika|2|3|00043
+MU0430307|Kreativitas dan Inovasi|2|3|00043
+MU0430401|Aplikasi Terapan Pendidikan Bahasa Indonesia|3|4|00043
+MU0430402|Manajemen Pendidikan Bahasa Indonesia|3|4|00043
+MU0430403|Analisis Data Bidang Studi|3|4|00043
+MU0430404|Praktik Lapangan Pendidikan Bahasa Indonesia|3|4|00043
+MU0430405|Kewirausahaan|2|4|00043
+MU0430406|Hukum dan Kebijakan|2|4|00043
+MU0430407|Bahasa Inggris Profesi|2|4|00043
+MU0430501|Pengembangan Pendidikan Bahasa Indonesia|3|5|00043
+MU0430502|Evaluasi Pendidikan Bahasa Indonesia|3|5|00043
+MU0430503|Pemodelan Sistem|3|5|00043
+MU0430504|Praktikum Lanjut Pendidikan Bahasa Indonesia|3|5|00043
+MU0430505|Etika Profesi|2|5|00043
+MU0430506|Kepemimpinan|2|5|00043
+MU0430507|Manajemen Proyek|2|5|00043
+MU0430601|Integrasi Keilmuan Pendidikan Bahasa Indonesia|3|6|00043
+MU0430602|Inovasi Pendidikan Bahasa Indonesia|3|6|00043
+MU0430603|Metodologi Penelitian|3|6|00043
+MU0430604|Studio Terapan Pendidikan Bahasa Indonesia|3|6|00043
+MU0430605|Analitik dan Pengambilan Keputusan|2|6|00043
+MU0430606|Pengembangan Karier|2|6|00043
+MU0430607|Pilihan Bidang Studi|2|6|00043
+MU0430701|Proyek Terapan Pendidikan Bahasa Indonesia|3|7|00043
+MU0430702|Seminar Bidang Studi|3|7|00043
+MU0430703|Riset Terapan|3|7|00043
+MU0430704|Praktik Profesional Pendidikan Bahasa Indonesia|3|7|00043
+MU0430705|Manajemen Mutu|2|7|00043
+MU0430706|Magang atau Praktik Industri|2|7|00043
+MU0430707|Proposal Penelitian|2|7|00043
+MU0430801|Seminar dan Pendalaman Pendidikan Bahasa Indonesia|3|8|00043
+MU0430802|Topik Khusus Pendidikan Bahasa Indonesia|3|8|00043
+MU0430803|Publikasi Ilmiah|3|8|00043
+MU0430804|Skripsi|3|8|00043
+MU0430805|Seminar Hasil|2|8|00043
+MU0430806|Inovasi Bidang Studi|2|8|00043
+MU0430807|Etika Penelitian|2|8|00043
+MU0440101|Pengantar Pendidikan Biologi|3|1|00044
+MU0440102|Konsep Dasar Pendidikan Biologi|3|1|00044
+MU0440103|Matematika Dasar untuk Pendidikan Biologi|3|1|00044
+MU0440104|Praktikum Dasar Pendidikan Biologi|3|1|00044
+MU0440105|Literasi Digital|2|1|00044
+MU0440106|Bahasa Indonesia Akademik|2|1|00044
+MU0440107|Pendidikan Pancasila|2|1|00044
+MU0440201|Teori dan Praktik Pendidikan Biologi|3|2|00044
+MU0440202|Metode Analisis Pendidikan Biologi|3|2|00044
+MU0440203|Statistika Dasar|3|2|00044
+MU0440204|Praktikum Pendidikan Biologi|3|2|00044
+MU0440205|Aplikasi Komputer|2|2|00044
+MU0440206|Bahasa Inggris Akademik|2|2|00044
+MU0440207|Kewarganegaraan|2|2|00044
+MU0440301|Analisis Lanjut Pendidikan Biologi|3|3|00044
+MU0440302|Perancangan Pendidikan Biologi|3|3|00044
+MU0440303|Metode Kuantitatif Terapan|3|3|00044
+MU0440304|Laboratorium Pendidikan Biologi|3|3|00044
+MU0440305|Komunikasi Akademik|2|3|00044
+MU0440306|Agama dan Etika|2|3|00044
+MU0440307|Kreativitas dan Inovasi|2|3|00044
+MU0440401|Aplikasi Terapan Pendidikan Biologi|3|4|00044
+MU0440402|Manajemen Pendidikan Biologi|3|4|00044
+MU0440403|Analisis Data Bidang Studi|3|4|00044
+MU0440404|Praktik Lapangan Pendidikan Biologi|3|4|00044
+MU0440405|Kewirausahaan|2|4|00044
+MU0440406|Hukum dan Kebijakan|2|4|00044
+MU0440407|Bahasa Inggris Profesi|2|4|00044
+MU0440501|Pengembangan Pendidikan Biologi|3|5|00044
+MU0440502|Evaluasi Pendidikan Biologi|3|5|00044
+MU0440503|Pemodelan Sistem|3|5|00044
+MU0440504|Praktikum Lanjut Pendidikan Biologi|3|5|00044
+MU0440505|Etika Profesi|2|5|00044
+MU0440506|Kepemimpinan|2|5|00044
+MU0440507|Manajemen Proyek|2|5|00044
+MU0440601|Integrasi Keilmuan Pendidikan Biologi|3|6|00044
+MU0440602|Inovasi Pendidikan Biologi|3|6|00044
+MU0440603|Metodologi Penelitian|3|6|00044
+MU0440604|Studio Terapan Pendidikan Biologi|3|6|00044
+MU0440605|Analitik dan Pengambilan Keputusan|2|6|00044
+MU0440606|Pengembangan Karier|2|6|00044
+MU0440607|Pilihan Bidang Studi|2|6|00044
+MU0440701|Proyek Terapan Pendidikan Biologi|3|7|00044
+MU0440702|Seminar Bidang Studi|3|7|00044
+MU0440703|Riset Terapan|3|7|00044
+MU0440704|Praktik Profesional Pendidikan Biologi|3|7|00044
+MU0440705|Manajemen Mutu|2|7|00044
+MU0440706|Magang atau Praktik Industri|2|7|00044
+MU0440707|Proposal Penelitian|2|7|00044
+MU0440801|Seminar dan Pendalaman Pendidikan Biologi|3|8|00044
+MU0440802|Topik Khusus Pendidikan Biologi|3|8|00044
+MU0440803|Publikasi Ilmiah|3|8|00044
+MU0440804|Skripsi|3|8|00044
+MU0440805|Seminar Hasil|2|8|00044
+MU0440806|Inovasi Bidang Studi|2|8|00044
+MU0440807|Etika Penelitian|2|8|00044
+MU0450101|Pengantar Pendidikan Guru Sekolah Dasar|3|1|00045
+MU0450102|Konsep Dasar Pendidikan Guru Sekolah Dasar|3|1|00045
+MU0450103|Matematika Dasar untuk Pendidikan Guru Sekolah Dasar|3|1|00045
+MU0450104|Praktikum Dasar Pendidikan Guru Sekolah Dasar|3|1|00045
+MU0450105|Literasi Digital|2|1|00045
+MU0450106|Bahasa Indonesia Akademik|2|1|00045
+MU0450107|Pendidikan Pancasila|2|1|00045
+MU0450201|Teori dan Praktik Pendidikan Guru Sekolah Dasar|3|2|00045
+MU0450202|Metode Analisis Pendidikan Guru Sekolah Dasar|3|2|00045
+MU0450203|Statistika Dasar|3|2|00045
+MU0450204|Praktikum Pendidikan Guru Sekolah Dasar|3|2|00045
+MU0450205|Aplikasi Komputer|2|2|00045
+MU0450206|Bahasa Inggris Akademik|2|2|00045
+MU0450207|Kewarganegaraan|2|2|00045
+MU0450301|Analisis Lanjut Pendidikan Guru Sekolah Dasar|3|3|00045
+MU0450302|Perancangan Pendidikan Guru Sekolah Dasar|3|3|00045
+MU0450303|Metode Kuantitatif Terapan|3|3|00045
+MU0450304|Laboratorium Pendidikan Guru Sekolah Dasar|3|3|00045
+MU0450305|Komunikasi Akademik|2|3|00045
+MU0450306|Agama dan Etika|2|3|00045
+MU0450307|Kreativitas dan Inovasi|2|3|00045
+MU0450401|Aplikasi Terapan Pendidikan Guru Sekolah Dasar|3|4|00045
+MU0450402|Manajemen Pendidikan Guru Sekolah Dasar|3|4|00045
+MU0450403|Analisis Data Bidang Studi|3|4|00045
+MU0450404|Praktik Lapangan Pendidikan Guru Sekolah Dasar|3|4|00045
+MU0450405|Kewirausahaan|2|4|00045
+MU0450406|Hukum dan Kebijakan|2|4|00045
+MU0450407|Bahasa Inggris Profesi|2|4|00045
+MU0450501|Pengembangan Pendidikan Guru Sekolah Dasar|3|5|00045
+MU0450502|Evaluasi Pendidikan Guru Sekolah Dasar|3|5|00045
+MU0450503|Pemodelan Sistem|3|5|00045
+MU0450504|Praktikum Lanjut Pendidikan Guru Sekolah Dasar|3|5|00045
+MU0450505|Etika Profesi|2|5|00045
+MU0450506|Kepemimpinan|2|5|00045
+MU0450507|Manajemen Proyek|2|5|00045
+MU0450601|Integrasi Keilmuan Pendidikan Guru Sekolah Dasar|3|6|00045
+MU0450602|Inovasi Pendidikan Guru Sekolah Dasar|3|6|00045
+MU0450603|Metodologi Penelitian|3|6|00045
+MU0450604|Studio Terapan Pendidikan Guru Sekolah Dasar|3|6|00045
+MU0450605|Analitik dan Pengambilan Keputusan|2|6|00045
+MU0450606|Pengembangan Karier|2|6|00045
+MU0450607|Pilihan Bidang Studi|2|6|00045
+MU0450701|Proyek Terapan Pendidikan Guru Sekolah Dasar|3|7|00045
+MU0450702|Seminar Bidang Studi|3|7|00045
+MU0450703|Riset Terapan|3|7|00045
+MU0450704|Praktik Profesional Pendidikan Guru Sekolah Dasar|3|7|00045
+MU0450705|Manajemen Mutu|2|7|00045
+MU0450706|Magang atau Praktik Industri|2|7|00045
+MU0450707|Proposal Penelitian|2|7|00045
+MU0450801|Seminar dan Pendalaman Pendidikan Guru Sekolah Dasar|3|8|00045
+MU0450802|Topik Khusus Pendidikan Guru Sekolah Dasar|3|8|00045
+MU0450803|Publikasi Ilmiah|3|8|00045
+MU0450804|Skripsi|3|8|00045
+MU0450805|Seminar Hasil|2|8|00045
+MU0450806|Inovasi Bidang Studi|2|8|00045
+MU0450807|Etika Penelitian|2|8|00045
+MU0460101|Pengantar Pendidikan Anak Usia Dini|3|1|00046
+MU0460102|Konsep Dasar Pendidikan Anak Usia Dini|3|1|00046
+MU0460103|Matematika Dasar untuk Pendidikan Anak Usia Dini|3|1|00046
+MU0460104|Praktikum Dasar Pendidikan Anak Usia Dini|3|1|00046
+MU0460105|Literasi Digital|2|1|00046
+MU0460106|Bahasa Indonesia Akademik|2|1|00046
+MU0460107|Pendidikan Pancasila|2|1|00046
+MU0460201|Teori dan Praktik Pendidikan Anak Usia Dini|3|2|00046
+MU0460202|Metode Analisis Pendidikan Anak Usia Dini|3|2|00046
+MU0460203|Statistika Dasar|3|2|00046
+MU0460204|Praktikum Pendidikan Anak Usia Dini|3|2|00046
+MU0460205|Aplikasi Komputer|2|2|00046
+MU0460206|Bahasa Inggris Akademik|2|2|00046
+MU0460207|Kewarganegaraan|2|2|00046
+MU0460301|Analisis Lanjut Pendidikan Anak Usia Dini|3|3|00046
+MU0460302|Perancangan Pendidikan Anak Usia Dini|3|3|00046
+MU0460303|Metode Kuantitatif Terapan|3|3|00046
+MU0460304|Laboratorium Pendidikan Anak Usia Dini|3|3|00046
+MU0460305|Komunikasi Akademik|2|3|00046
+MU0460306|Agama dan Etika|2|3|00046
+MU0460307|Kreativitas dan Inovasi|2|3|00046
+MU0460401|Aplikasi Terapan Pendidikan Anak Usia Dini|3|4|00046
+MU0460402|Manajemen Pendidikan Anak Usia Dini|3|4|00046
+MU0460403|Analisis Data Bidang Studi|3|4|00046
+MU0460404|Praktik Lapangan Pendidikan Anak Usia Dini|3|4|00046
+MU0460405|Kewirausahaan|2|4|00046
+MU0460406|Hukum dan Kebijakan|2|4|00046
+MU0460407|Bahasa Inggris Profesi|2|4|00046
+MU0460501|Pengembangan Pendidikan Anak Usia Dini|3|5|00046
+MU0460502|Evaluasi Pendidikan Anak Usia Dini|3|5|00046
+MU0460503|Pemodelan Sistem|3|5|00046
+MU0460504|Praktikum Lanjut Pendidikan Anak Usia Dini|3|5|00046
+MU0460505|Etika Profesi|2|5|00046
+MU0460506|Kepemimpinan|2|5|00046
+MU0460507|Manajemen Proyek|2|5|00046
+MU0460601|Integrasi Keilmuan Pendidikan Anak Usia Dini|3|6|00046
+MU0460602|Inovasi Pendidikan Anak Usia Dini|3|6|00046
+MU0460603|Metodologi Penelitian|3|6|00046
+MU0460604|Studio Terapan Pendidikan Anak Usia Dini|3|6|00046
+MU0460605|Analitik dan Pengambilan Keputusan|2|6|00046
+MU0460606|Pengembangan Karier|2|6|00046
+MU0460607|Pilihan Bidang Studi|2|6|00046
+MU0460701|Proyek Terapan Pendidikan Anak Usia Dini|3|7|00046
+MU0460702|Seminar Bidang Studi|3|7|00046
+MU0460703|Riset Terapan|3|7|00046
+MU0460704|Praktik Profesional Pendidikan Anak Usia Dini|3|7|00046
+MU0460705|Manajemen Mutu|2|7|00046
+MU0460706|Magang atau Praktik Industri|2|7|00046
+MU0460707|Proposal Penelitian|2|7|00046
+MU0460801|Seminar dan Pendalaman Pendidikan Anak Usia Dini|3|8|00046
+MU0460802|Topik Khusus Pendidikan Anak Usia Dini|3|8|00046
+MU0460803|Publikasi Ilmiah|3|8|00046
+MU0460804|Skripsi|3|8|00046
+MU0460805|Seminar Hasil|2|8|00046
+MU0460806|Inovasi Bidang Studi|2|8|00046
+MU0460807|Etika Penelitian|2|8|00046
+MU0470101|Pengantar Pendidikan Jasmani|3|1|00047
+MU0470102|Konsep Dasar Pendidikan Jasmani|3|1|00047
+MU0470103|Matematika Dasar untuk Pendidikan Jasmani|3|1|00047
+MU0470104|Praktikum Dasar Pendidikan Jasmani|3|1|00047
+MU0470105|Literasi Digital|2|1|00047
+MU0470106|Bahasa Indonesia Akademik|2|1|00047
+MU0470107|Pendidikan Pancasila|2|1|00047
+MU0470201|Teori dan Praktik Pendidikan Jasmani|3|2|00047
+MU0470202|Metode Analisis Pendidikan Jasmani|3|2|00047
+MU0470203|Statistika Dasar|3|2|00047
+MU0470204|Praktikum Pendidikan Jasmani|3|2|00047
+MU0470205|Aplikasi Komputer|2|2|00047
+MU0470206|Bahasa Inggris Akademik|2|2|00047
+MU0470207|Kewarganegaraan|2|2|00047
+MU0470301|Analisis Lanjut Pendidikan Jasmani|3|3|00047
+MU0470302|Perancangan Pendidikan Jasmani|3|3|00047
+MU0470303|Metode Kuantitatif Terapan|3|3|00047
+MU0470304|Laboratorium Pendidikan Jasmani|3|3|00047
+MU0470305|Komunikasi Akademik|2|3|00047
+MU0470306|Agama dan Etika|2|3|00047
+MU0470307|Kreativitas dan Inovasi|2|3|00047
+MU0470401|Aplikasi Terapan Pendidikan Jasmani|3|4|00047
+MU0470402|Manajemen Pendidikan Jasmani|3|4|00047
+MU0470403|Analisis Data Bidang Studi|3|4|00047
+MU0470404|Praktik Lapangan Pendidikan Jasmani|3|4|00047
+MU0470405|Kewirausahaan|2|4|00047
+MU0470406|Hukum dan Kebijakan|2|4|00047
+MU0470407|Bahasa Inggris Profesi|2|4|00047
+MU0470501|Pengembangan Pendidikan Jasmani|3|5|00047
+MU0470502|Evaluasi Pendidikan Jasmani|3|5|00047
+MU0470503|Pemodelan Sistem|3|5|00047
+MU0470504|Praktikum Lanjut Pendidikan Jasmani|3|5|00047
+MU0470505|Etika Profesi|2|5|00047
+MU0470506|Kepemimpinan|2|5|00047
+MU0470507|Manajemen Proyek|2|5|00047
+MU0470601|Integrasi Keilmuan Pendidikan Jasmani|3|6|00047
+MU0470602|Inovasi Pendidikan Jasmani|3|6|00047
+MU0470603|Metodologi Penelitian|3|6|00047
+MU0470604|Studio Terapan Pendidikan Jasmani|3|6|00047
+MU0470605|Analitik dan Pengambilan Keputusan|2|6|00047
+MU0470606|Pengembangan Karier|2|6|00047
+MU0470607|Pilihan Bidang Studi|2|6|00047
+MU0470701|Proyek Terapan Pendidikan Jasmani|3|7|00047
+MU0470702|Seminar Bidang Studi|3|7|00047
+MU0470703|Riset Terapan|3|7|00047
+MU0470704|Praktik Profesional Pendidikan Jasmani|3|7|00047
+MU0470705|Manajemen Mutu|2|7|00047
+MU0470706|Magang atau Praktik Industri|2|7|00047
+MU0470707|Proposal Penelitian|2|7|00047
+MU0470801|Seminar dan Pendalaman Pendidikan Jasmani|3|8|00047
+MU0470802|Topik Khusus Pendidikan Jasmani|3|8|00047
+MU0470803|Publikasi Ilmiah|3|8|00047
+MU0470804|Skripsi|3|8|00047
+MU0470805|Seminar Hasil|2|8|00047
+MU0470806|Inovasi Bidang Studi|2|8|00047
+MU0470807|Etika Penelitian|2|8|00047
+MU0480101|Pengantar Bimbingan dan Konseling|3|1|00048
+MU0480102|Konsep Dasar Bimbingan dan Konseling|3|1|00048
+MU0480103|Matematika Dasar untuk Bimbingan dan Konseling|3|1|00048
+MU0480104|Praktikum Dasar Bimbingan dan Konseling|3|1|00048
+MU0480105|Literasi Digital|2|1|00048
+MU0480106|Bahasa Indonesia Akademik|2|1|00048
+MU0480107|Pendidikan Pancasila|2|1|00048
+MU0480201|Teori dan Praktik Bimbingan dan Konseling|3|2|00048
+MU0480202|Metode Analisis Bimbingan dan Konseling|3|2|00048
+MU0480203|Statistika Dasar|3|2|00048
+MU0480204|Praktikum Bimbingan dan Konseling|3|2|00048
+MU0480205|Aplikasi Komputer|2|2|00048
+MU0480206|Bahasa Inggris Akademik|2|2|00048
+MU0480207|Kewarganegaraan|2|2|00048
+MU0480301|Analisis Lanjut Bimbingan dan Konseling|3|3|00048
+MU0480302|Perancangan Bimbingan dan Konseling|3|3|00048
+MU0480303|Metode Kuantitatif Terapan|3|3|00048
+MU0480304|Laboratorium Bimbingan dan Konseling|3|3|00048
+MU0480305|Komunikasi Akademik|2|3|00048
+MU0480306|Agama dan Etika|2|3|00048
+MU0480307|Kreativitas dan Inovasi|2|3|00048
+MU0480401|Aplikasi Terapan Bimbingan dan Konseling|3|4|00048
+MU0480402|Manajemen Bimbingan dan Konseling|3|4|00048
+MU0480403|Analisis Data Bidang Studi|3|4|00048
+MU0480404|Praktik Lapangan Bimbingan dan Konseling|3|4|00048
+MU0480405|Kewirausahaan|2|4|00048
+MU0480406|Hukum dan Kebijakan|2|4|00048
+MU0480407|Bahasa Inggris Profesi|2|4|00048
+MU0480501|Pengembangan Bimbingan dan Konseling|3|5|00048
+MU0480502|Evaluasi Bimbingan dan Konseling|3|5|00048
+MU0480503|Pemodelan Sistem|3|5|00048
+MU0480504|Praktikum Lanjut Bimbingan dan Konseling|3|5|00048
+MU0480505|Etika Profesi|2|5|00048
+MU0480506|Kepemimpinan|2|5|00048
+MU0480507|Manajemen Proyek|2|5|00048
+MU0480601|Integrasi Keilmuan Bimbingan dan Konseling|3|6|00048
+MU0480602|Inovasi Bimbingan dan Konseling|3|6|00048
+MU0480603|Metodologi Penelitian|3|6|00048
+MU0480604|Studio Terapan Bimbingan dan Konseling|3|6|00048
+MU0480605|Analitik dan Pengambilan Keputusan|2|6|00048
+MU0480606|Pengembangan Karier|2|6|00048
+MU0480607|Pilihan Bidang Studi|2|6|00048
+MU0480701|Proyek Terapan Bimbingan dan Konseling|3|7|00048
+MU0480702|Seminar Bidang Studi|3|7|00048
+MU0480703|Riset Terapan|3|7|00048
+MU0480704|Praktik Profesional Bimbingan dan Konseling|3|7|00048
+MU0480705|Manajemen Mutu|2|7|00048
+MU0480706|Magang atau Praktik Industri|2|7|00048
+MU0480707|Proposal Penelitian|2|7|00048
+MU0480801|Seminar dan Pendalaman Bimbingan dan Konseling|3|8|00048
+MU0480802|Topik Khusus Bimbingan dan Konseling|3|8|00048
+MU0480803|Publikasi Ilmiah|3|8|00048
+MU0480804|Skripsi|3|8|00048
+MU0480805|Seminar Hasil|2|8|00048
+MU0480806|Inovasi Bidang Studi|2|8|00048
+MU0480807|Etika Penelitian|2|8|00048
+MU0490101|Pengantar Magister Teknologi Pendidikan|3|1|00049
+MU0490102|Konsep Dasar Magister Teknologi Pendidikan|3|1|00049
+MU0490103|Matematika Dasar untuk Magister Teknologi Pendidikan|3|1|00049
+MU0490104|Praktikum Dasar Magister Teknologi Pendidikan|3|1|00049
+MU0490105|Literasi Digital|2|1|00049
+MU0490106|Bahasa Indonesia Akademik|2|1|00049
+MU0490107|Pendidikan Pancasila|2|1|00049
+MU0490201|Teori dan Praktik Magister Teknologi Pendidikan|3|2|00049
+MU0490202|Metode Analisis Magister Teknologi Pendidikan|3|2|00049
+MU0490203|Statistika Dasar|3|2|00049
+MU0490204|Praktikum Magister Teknologi Pendidikan|3|2|00049
+MU0490205|Aplikasi Komputer|2|2|00049
+MU0490206|Bahasa Inggris Akademik|2|2|00049
+MU0490207|Kewarganegaraan|2|2|00049
+MU0490301|Analisis Lanjut Magister Teknologi Pendidikan|3|3|00049
+MU0490302|Perancangan Magister Teknologi Pendidikan|3|3|00049
+MU0490303|Metode Kuantitatif Terapan|3|3|00049
+MU0490304|Laboratorium Magister Teknologi Pendidikan|3|3|00049
+MU0490305|Komunikasi Akademik|2|3|00049
+MU0490306|Agama dan Etika|2|3|00049
+MU0490307|Kreativitas dan Inovasi|2|3|00049
+MU0490401|Aplikasi Terapan Magister Teknologi Pendidikan|3|4|00049
+MU0490402|Manajemen Magister Teknologi Pendidikan|3|4|00049
+MU0490403|Analisis Data Bidang Studi|3|4|00049
+MU0490404|Praktik Lapangan Magister Teknologi Pendidikan|3|4|00049
+MU0490405|Kewirausahaan|2|4|00049
+MU0490406|Hukum dan Kebijakan|2|4|00049
+MU0490407|Bahasa Inggris Profesi|2|4|00049
+MU0490501|Pengembangan Magister Teknologi Pendidikan|3|5|00049
+MU0490502|Evaluasi Magister Teknologi Pendidikan|3|5|00049
+MU0490503|Pemodelan Sistem|3|5|00049
+MU0490504|Praktikum Lanjut Magister Teknologi Pendidikan|3|5|00049
+MU0490505|Etika Profesi|2|5|00049
+MU0490506|Kepemimpinan|2|5|00049
+MU0490507|Manajemen Proyek|2|5|00049
+MU0490601|Integrasi Keilmuan Magister Teknologi Pendidikan|3|6|00049
+MU0490602|Inovasi Magister Teknologi Pendidikan|3|6|00049
+MU0490603|Metodologi Penelitian|3|6|00049
+MU0490604|Studio Terapan Magister Teknologi Pendidikan|3|6|00049
+MU0490605|Analitik dan Pengambilan Keputusan|2|6|00049
+MU0490606|Pengembangan Karier|2|6|00049
+MU0490607|Pilihan Bidang Studi|2|6|00049
+MU0490701|Proyek Terapan Magister Teknologi Pendidikan|3|7|00049
+MU0490702|Seminar Bidang Studi|3|7|00049
+MU0490703|Riset Terapan|3|7|00049
+MU0490704|Praktik Profesional Magister Teknologi Pendidikan|3|7|00049
+MU0490705|Manajemen Mutu|2|7|00049
+MU0490706|Magang atau Praktik Industri|2|7|00049
+MU0490707|Proposal Penelitian|2|7|00049
+MU0490801|Seminar dan Pendalaman Magister Teknologi Pendidikan|3|8|00049
+MU0490802|Topik Khusus Magister Teknologi Pendidikan|3|8|00049
+MU0490803|Publikasi Ilmiah|3|8|00049
+MU0490804|Skripsi|3|8|00049
+MU0490805|Seminar Hasil|2|8|00049
+MU0490806|Inovasi Bidang Studi|2|8|00049
+MU0490807|Etika Penelitian|2|8|00049
+MU0500101|Pengantar Magister Pendidikan Bahasa|3|1|00050
+MU0500102|Konsep Dasar Magister Pendidikan Bahasa|3|1|00050
+MU0500103|Matematika Dasar untuk Magister Pendidikan Bahasa|3|1|00050
+MU0500104|Praktikum Dasar Magister Pendidikan Bahasa|3|1|00050
+MU0500105|Literasi Digital|2|1|00050
+MU0500106|Bahasa Indonesia Akademik|2|1|00050
+MU0500107|Pendidikan Pancasila|2|1|00050
+MU0500201|Teori dan Praktik Magister Pendidikan Bahasa|3|2|00050
+MU0500202|Metode Analisis Magister Pendidikan Bahasa|3|2|00050
+MU0500203|Statistika Dasar|3|2|00050
+MU0500204|Praktikum Magister Pendidikan Bahasa|3|2|00050
+MU0500205|Aplikasi Komputer|2|2|00050
+MU0500206|Bahasa Inggris Akademik|2|2|00050
+MU0500207|Kewarganegaraan|2|2|00050
+MU0500301|Analisis Lanjut Magister Pendidikan Bahasa|3|3|00050
+MU0500302|Perancangan Magister Pendidikan Bahasa|3|3|00050
+MU0500303|Metode Kuantitatif Terapan|3|3|00050
+MU0500304|Laboratorium Magister Pendidikan Bahasa|3|3|00050
+MU0500305|Komunikasi Akademik|2|3|00050
+MU0500306|Agama dan Etika|2|3|00050
+MU0500307|Kreativitas dan Inovasi|2|3|00050
+MU0500401|Aplikasi Terapan Magister Pendidikan Bahasa|3|4|00050
+MU0500402|Manajemen Magister Pendidikan Bahasa|3|4|00050
+MU0500403|Analisis Data Bidang Studi|3|4|00050
+MU0500404|Praktik Lapangan Magister Pendidikan Bahasa|3|4|00050
+MU0500405|Kewirausahaan|2|4|00050
+MU0500406|Hukum dan Kebijakan|2|4|00050
+MU0500407|Bahasa Inggris Profesi|2|4|00050
+MU0500501|Pengembangan Magister Pendidikan Bahasa|3|5|00050
+MU0500502|Evaluasi Magister Pendidikan Bahasa|3|5|00050
+MU0500503|Pemodelan Sistem|3|5|00050
+MU0500504|Praktikum Lanjut Magister Pendidikan Bahasa|3|5|00050
+MU0500505|Etika Profesi|2|5|00050
+MU0500506|Kepemimpinan|2|5|00050
+MU0500507|Manajemen Proyek|2|5|00050
+MU0500601|Integrasi Keilmuan Magister Pendidikan Bahasa|3|6|00050
+MU0500602|Inovasi Magister Pendidikan Bahasa|3|6|00050
+MU0500603|Metodologi Penelitian|3|6|00050
+MU0500604|Studio Terapan Magister Pendidikan Bahasa|3|6|00050
+MU0500605|Analitik dan Pengambilan Keputusan|2|6|00050
+MU0500606|Pengembangan Karier|2|6|00050
+MU0500607|Pilihan Bidang Studi|2|6|00050
+MU0500701|Proyek Terapan Magister Pendidikan Bahasa|3|7|00050
+MU0500702|Seminar Bidang Studi|3|7|00050
+MU0500703|Riset Terapan|3|7|00050
+MU0500704|Praktik Profesional Magister Pendidikan Bahasa|3|7|00050
+MU0500705|Manajemen Mutu|2|7|00050
+MU0500706|Magang atau Praktik Industri|2|7|00050
+MU0500707|Proposal Penelitian|2|7|00050
+MU0500801|Seminar dan Pendalaman Magister Pendidikan Bahasa|3|8|00050
+MU0500802|Topik Khusus Magister Pendidikan Bahasa|3|8|00050
+MU0500803|Publikasi Ilmiah|3|8|00050
+MU0500804|Skripsi|3|8|00050
+MU0500805|Seminar Hasil|2|8|00050
+MU0500806|Inovasi Bidang Studi|2|8|00050
+MU0500807|Etika Penelitian|2|8|00050
+MU0510101|Pengantar Agroteknologi|3|1|00051
+MU0510102|Konsep Dasar Agroteknologi|3|1|00051
+MU0510103|Matematika Dasar untuk Agroteknologi|3|1|00051
+MU0510104|Praktikum Dasar Agroteknologi|3|1|00051
+MU0510105|Literasi Digital|2|1|00051
+MU0510106|Bahasa Indonesia Akademik|2|1|00051
+MU0510107|Pendidikan Pancasila|2|1|00051
+MU0510201|Teori dan Praktik Agroteknologi|3|2|00051
+MU0510202|Metode Analisis Agroteknologi|3|2|00051
+MU0510203|Statistika Dasar|3|2|00051
+MU0510204|Praktikum Agroteknologi|3|2|00051
+MU0510205|Aplikasi Komputer|2|2|00051
+MU0510206|Bahasa Inggris Akademik|2|2|00051
+MU0510207|Kewarganegaraan|2|2|00051
+MU0510301|Analisis Lanjut Agroteknologi|3|3|00051
+MU0510302|Perancangan Agroteknologi|3|3|00051
+MU0510303|Metode Kuantitatif Terapan|3|3|00051
+MU0510304|Laboratorium Agroteknologi|3|3|00051
+MU0510305|Komunikasi Akademik|2|3|00051
+MU0510306|Agama dan Etika|2|3|00051
+MU0510307|Kreativitas dan Inovasi|2|3|00051
+MU0510401|Aplikasi Terapan Agroteknologi|3|4|00051
+MU0510402|Manajemen Agroteknologi|3|4|00051
+MU0510403|Analisis Data Bidang Studi|3|4|00051
+MU0510404|Praktik Lapangan Agroteknologi|3|4|00051
+MU0510405|Kewirausahaan|2|4|00051
+MU0510406|Hukum dan Kebijakan|2|4|00051
+MU0510407|Bahasa Inggris Profesi|2|4|00051
+MU0510501|Pengembangan Agroteknologi|3|5|00051
+MU0510502|Evaluasi Agroteknologi|3|5|00051
+MU0510503|Pemodelan Sistem|3|5|00051
+MU0510504|Praktikum Lanjut Agroteknologi|3|5|00051
+MU0510505|Etika Profesi|2|5|00051
+MU0510506|Kepemimpinan|2|5|00051
+MU0510507|Manajemen Proyek|2|5|00051
+MU0510601|Integrasi Keilmuan Agroteknologi|3|6|00051
+MU0510602|Inovasi Agroteknologi|3|6|00051
+MU0510603|Metodologi Penelitian|3|6|00051
+MU0510604|Studio Terapan Agroteknologi|3|6|00051
+MU0510605|Analitik dan Pengambilan Keputusan|2|6|00051
+MU0510606|Pengembangan Karier|2|6|00051
+MU0510607|Pilihan Bidang Studi|2|6|00051
+MU0510701|Proyek Terapan Agroteknologi|3|7|00051
+MU0510702|Seminar Bidang Studi|3|7|00051
+MU0510703|Riset Terapan|3|7|00051
+MU0510704|Praktik Profesional Agroteknologi|3|7|00051
+MU0510705|Manajemen Mutu|2|7|00051
+MU0510706|Magang atau Praktik Industri|2|7|00051
+MU0510707|Proposal Penelitian|2|7|00051
+MU0510801|Seminar dan Pendalaman Agroteknologi|3|8|00051
+MU0510802|Topik Khusus Agroteknologi|3|8|00051
+MU0510803|Publikasi Ilmiah|3|8|00051
+MU0510804|Skripsi|3|8|00051
+MU0510805|Seminar Hasil|2|8|00051
+MU0510806|Inovasi Bidang Studi|2|8|00051
+MU0510807|Etika Penelitian|2|8|00051
+MU0520101|Pengantar Agribisnis|3|1|00052
+MU0520102|Konsep Dasar Agribisnis|3|1|00052
+MU0520103|Matematika Dasar untuk Agribisnis|3|1|00052
+MU0520104|Praktikum Dasar Agribisnis|3|1|00052
+MU0520105|Literasi Digital|2|1|00052
+MU0520106|Bahasa Indonesia Akademik|2|1|00052
+MU0520107|Pendidikan Pancasila|2|1|00052
+MU0520201|Teori dan Praktik Agribisnis|3|2|00052
+MU0520202|Metode Analisis Agribisnis|3|2|00052
+MU0520203|Statistika Dasar|3|2|00052
+MU0520204|Praktikum Agribisnis|3|2|00052
+MU0520205|Aplikasi Komputer|2|2|00052
+MU0520206|Bahasa Inggris Akademik|2|2|00052
+MU0520207|Kewarganegaraan|2|2|00052
+MU0520301|Analisis Lanjut Agribisnis|3|3|00052
+MU0520302|Perancangan Agribisnis|3|3|00052
+MU0520303|Metode Kuantitatif Terapan|3|3|00052
+MU0520304|Laboratorium Agribisnis|3|3|00052
+MU0520305|Komunikasi Akademik|2|3|00052
+MU0520306|Agama dan Etika|2|3|00052
+MU0520307|Kreativitas dan Inovasi|2|3|00052
+MU0520401|Aplikasi Terapan Agribisnis|3|4|00052
+MU0520402|Manajemen Agribisnis|3|4|00052
+MU0520403|Analisis Data Bidang Studi|3|4|00052
+MU0520404|Praktik Lapangan Agribisnis|3|4|00052
+MU0520405|Kewirausahaan|2|4|00052
+MU0520406|Hukum dan Kebijakan|2|4|00052
+MU0520407|Bahasa Inggris Profesi|2|4|00052
+MU0520501|Pengembangan Agribisnis|3|5|00052
+MU0520502|Evaluasi Agribisnis|3|5|00052
+MU0520503|Pemodelan Sistem|3|5|00052
+MU0520504|Praktikum Lanjut Agribisnis|3|5|00052
+MU0520505|Etika Profesi|2|5|00052
+MU0520506|Kepemimpinan|2|5|00052
+MU0520507|Manajemen Proyek|2|5|00052
+MU0520601|Integrasi Keilmuan Agribisnis|3|6|00052
+MU0520602|Inovasi Agribisnis|3|6|00052
+MU0520603|Metodologi Penelitian|3|6|00052
+MU0520604|Studio Terapan Agribisnis|3|6|00052
+MU0520605|Analitik dan Pengambilan Keputusan|2|6|00052
+MU0520606|Pengembangan Karier|2|6|00052
+MU0520607|Pilihan Bidang Studi|2|6|00052
+MU0520701|Proyek Terapan Agribisnis|3|7|00052
+MU0520702|Seminar Bidang Studi|3|7|00052
+MU0520703|Riset Terapan|3|7|00052
+MU0520704|Praktik Profesional Agribisnis|3|7|00052
+MU0520705|Manajemen Mutu|2|7|00052
+MU0520706|Magang atau Praktik Industri|2|7|00052
+MU0520707|Proposal Penelitian|2|7|00052
+MU0520801|Seminar dan Pendalaman Agribisnis|3|8|00052
+MU0520802|Topik Khusus Agribisnis|3|8|00052
+MU0520803|Publikasi Ilmiah|3|8|00052
+MU0520804|Skripsi|3|8|00052
+MU0520805|Seminar Hasil|2|8|00052
+MU0520806|Inovasi Bidang Studi|2|8|00052
+MU0520807|Etika Penelitian|2|8|00052
+MU0530101|Pengantar Peternakan|3|1|00053
+MU0530102|Konsep Dasar Peternakan|3|1|00053
+MU0530103|Matematika Dasar untuk Peternakan|3|1|00053
+MU0530104|Praktikum Dasar Peternakan|3|1|00053
+MU0530105|Literasi Digital|2|1|00053
+MU0530106|Bahasa Indonesia Akademik|2|1|00053
+MU0530107|Pendidikan Pancasila|2|1|00053
+MU0530201|Teori dan Praktik Peternakan|3|2|00053
+MU0530202|Metode Analisis Peternakan|3|2|00053
+MU0530203|Statistika Dasar|3|2|00053
+MU0530204|Praktikum Peternakan|3|2|00053
+MU0530205|Aplikasi Komputer|2|2|00053
+MU0530206|Bahasa Inggris Akademik|2|2|00053
+MU0530207|Kewarganegaraan|2|2|00053
+MU0530301|Analisis Lanjut Peternakan|3|3|00053
+MU0530302|Perancangan Peternakan|3|3|00053
+MU0530303|Metode Kuantitatif Terapan|3|3|00053
+MU0530304|Laboratorium Peternakan|3|3|00053
+MU0530305|Komunikasi Akademik|2|3|00053
+MU0530306|Agama dan Etika|2|3|00053
+MU0530307|Kreativitas dan Inovasi|2|3|00053
+MU0530401|Aplikasi Terapan Peternakan|3|4|00053
+MU0530402|Manajemen Peternakan|3|4|00053
+MU0530403|Analisis Data Bidang Studi|3|4|00053
+MU0530404|Praktik Lapangan Peternakan|3|4|00053
+MU0530405|Kewirausahaan|2|4|00053
+MU0530406|Hukum dan Kebijakan|2|4|00053
+MU0530407|Bahasa Inggris Profesi|2|4|00053
+MU0530501|Pengembangan Peternakan|3|5|00053
+MU0530502|Evaluasi Peternakan|3|5|00053
+MU0530503|Pemodelan Sistem|3|5|00053
+MU0530504|Praktikum Lanjut Peternakan|3|5|00053
+MU0530505|Etika Profesi|2|5|00053
+MU0530506|Kepemimpinan|2|5|00053
+MU0530507|Manajemen Proyek|2|5|00053
+MU0530601|Integrasi Keilmuan Peternakan|3|6|00053
+MU0530602|Inovasi Peternakan|3|6|00053
+MU0530603|Metodologi Penelitian|3|6|00053
+MU0530604|Studio Terapan Peternakan|3|6|00053
+MU0530605|Analitik dan Pengambilan Keputusan|2|6|00053
+MU0530606|Pengembangan Karier|2|6|00053
+MU0530607|Pilihan Bidang Studi|2|6|00053
+MU0530701|Proyek Terapan Peternakan|3|7|00053
+MU0530702|Seminar Bidang Studi|3|7|00053
+MU0530703|Riset Terapan|3|7|00053
+MU0530704|Praktik Profesional Peternakan|3|7|00053
+MU0530705|Manajemen Mutu|2|7|00053
+MU0530706|Magang atau Praktik Industri|2|7|00053
+MU0530707|Proposal Penelitian|2|7|00053
+MU0530801|Seminar dan Pendalaman Peternakan|3|8|00053
+MU0530802|Topik Khusus Peternakan|3|8|00053
+MU0530803|Publikasi Ilmiah|3|8|00053
+MU0530804|Skripsi|3|8|00053
+MU0530805|Seminar Hasil|2|8|00053
+MU0530806|Inovasi Bidang Studi|2|8|00053
+MU0530807|Etika Penelitian|2|8|00053
+MU0540101|Pengantar Budidaya Perairan|3|1|00054
+MU0540102|Konsep Dasar Budidaya Perairan|3|1|00054
+MU0540103|Matematika Dasar untuk Budidaya Perairan|3|1|00054
+MU0540104|Praktikum Dasar Budidaya Perairan|3|1|00054
+MU0540105|Literasi Digital|2|1|00054
+MU0540106|Bahasa Indonesia Akademik|2|1|00054
+MU0540107|Pendidikan Pancasila|2|1|00054
+MU0540201|Teori dan Praktik Budidaya Perairan|3|2|00054
+MU0540202|Metode Analisis Budidaya Perairan|3|2|00054
+MU0540203|Statistika Dasar|3|2|00054
+MU0540204|Praktikum Budidaya Perairan|3|2|00054
+MU0540205|Aplikasi Komputer|2|2|00054
+MU0540206|Bahasa Inggris Akademik|2|2|00054
+MU0540207|Kewarganegaraan|2|2|00054
+MU0540301|Analisis Lanjut Budidaya Perairan|3|3|00054
+MU0540302|Perancangan Budidaya Perairan|3|3|00054
+MU0540303|Metode Kuantitatif Terapan|3|3|00054
+MU0540304|Laboratorium Budidaya Perairan|3|3|00054
+MU0540305|Komunikasi Akademik|2|3|00054
+MU0540306|Agama dan Etika|2|3|00054
+MU0540307|Kreativitas dan Inovasi|2|3|00054
+MU0540401|Aplikasi Terapan Budidaya Perairan|3|4|00054
+MU0540402|Manajemen Budidaya Perairan|3|4|00054
+MU0540403|Analisis Data Bidang Studi|3|4|00054
+MU0540404|Praktik Lapangan Budidaya Perairan|3|4|00054
+MU0540405|Kewirausahaan|2|4|00054
+MU0540406|Hukum dan Kebijakan|2|4|00054
+MU0540407|Bahasa Inggris Profesi|2|4|00054
+MU0540501|Pengembangan Budidaya Perairan|3|5|00054
+MU0540502|Evaluasi Budidaya Perairan|3|5|00054
+MU0540503|Pemodelan Sistem|3|5|00054
+MU0540504|Praktikum Lanjut Budidaya Perairan|3|5|00054
+MU0540505|Etika Profesi|2|5|00054
+MU0540506|Kepemimpinan|2|5|00054
+MU0540507|Manajemen Proyek|2|5|00054
+MU0540601|Integrasi Keilmuan Budidaya Perairan|3|6|00054
+MU0540602|Inovasi Budidaya Perairan|3|6|00054
+MU0540603|Metodologi Penelitian|3|6|00054
+MU0540604|Studio Terapan Budidaya Perairan|3|6|00054
+MU0540605|Analitik dan Pengambilan Keputusan|2|6|00054
+MU0540606|Pengembangan Karier|2|6|00054
+MU0540607|Pilihan Bidang Studi|2|6|00054
+MU0540701|Proyek Terapan Budidaya Perairan|3|7|00054
+MU0540702|Seminar Bidang Studi|3|7|00054
+MU0540703|Riset Terapan|3|7|00054
+MU0540704|Praktik Profesional Budidaya Perairan|3|7|00054
+MU0540705|Manajemen Mutu|2|7|00054
+MU0540706|Magang atau Praktik Industri|2|7|00054
+MU0540707|Proposal Penelitian|2|7|00054
+MU0540801|Seminar dan Pendalaman Budidaya Perairan|3|8|00054
+MU0540802|Topik Khusus Budidaya Perairan|3|8|00054
+MU0540803|Publikasi Ilmiah|3|8|00054
+MU0540804|Skripsi|3|8|00054
+MU0540805|Seminar Hasil|2|8|00054
+MU0540806|Inovasi Bidang Studi|2|8|00054
+MU0540807|Etika Penelitian|2|8|00054
+MU0550101|Pengantar Ilmu Kelautan|3|1|00055
+MU0550102|Konsep Dasar Ilmu Kelautan|3|1|00055
+MU0550103|Matematika Dasar untuk Ilmu Kelautan|3|1|00055
+MU0550104|Praktikum Dasar Ilmu Kelautan|3|1|00055
+MU0550105|Literasi Digital|2|1|00055
+MU0550106|Bahasa Indonesia Akademik|2|1|00055
+MU0550107|Pendidikan Pancasila|2|1|00055
+MU0550201|Teori dan Praktik Ilmu Kelautan|3|2|00055
+MU0550202|Metode Analisis Ilmu Kelautan|3|2|00055
+MU0550203|Statistika Dasar|3|2|00055
+MU0550204|Praktikum Ilmu Kelautan|3|2|00055
+MU0550205|Aplikasi Komputer|2|2|00055
+MU0550206|Bahasa Inggris Akademik|2|2|00055
+MU0550207|Kewarganegaraan|2|2|00055
+MU0550301|Analisis Lanjut Ilmu Kelautan|3|3|00055
+MU0550302|Perancangan Ilmu Kelautan|3|3|00055
+MU0550303|Metode Kuantitatif Terapan|3|3|00055
+MU0550304|Laboratorium Ilmu Kelautan|3|3|00055
+MU0550305|Komunikasi Akademik|2|3|00055
+MU0550306|Agama dan Etika|2|3|00055
+MU0550307|Kreativitas dan Inovasi|2|3|00055
+MU0550401|Aplikasi Terapan Ilmu Kelautan|3|4|00055
+MU0550402|Manajemen Ilmu Kelautan|3|4|00055
+MU0550403|Analisis Data Bidang Studi|3|4|00055
+MU0550404|Praktik Lapangan Ilmu Kelautan|3|4|00055
+MU0550405|Kewirausahaan|2|4|00055
+MU0550406|Hukum dan Kebijakan|2|4|00055
+MU0550407|Bahasa Inggris Profesi|2|4|00055
+MU0550501|Pengembangan Ilmu Kelautan|3|5|00055
+MU0550502|Evaluasi Ilmu Kelautan|3|5|00055
+MU0550503|Pemodelan Sistem|3|5|00055
+MU0550504|Praktikum Lanjut Ilmu Kelautan|3|5|00055
+MU0550505|Etika Profesi|2|5|00055
+MU0550506|Kepemimpinan|2|5|00055
+MU0550507|Manajemen Proyek|2|5|00055
+MU0550601|Integrasi Keilmuan Ilmu Kelautan|3|6|00055
+MU0550602|Inovasi Ilmu Kelautan|3|6|00055
+MU0550603|Metodologi Penelitian|3|6|00055
+MU0550604|Studio Terapan Ilmu Kelautan|3|6|00055
+MU0550605|Analitik dan Pengambilan Keputusan|2|6|00055
+MU0550606|Pengembangan Karier|2|6|00055
+MU0550607|Pilihan Bidang Studi|2|6|00055
+MU0550701|Proyek Terapan Ilmu Kelautan|3|7|00055
+MU0550702|Seminar Bidang Studi|3|7|00055
+MU0550703|Riset Terapan|3|7|00055
+MU0550704|Praktik Profesional Ilmu Kelautan|3|7|00055
+MU0550705|Manajemen Mutu|2|7|00055
+MU0550706|Magang atau Praktik Industri|2|7|00055
+MU0550707|Proposal Penelitian|2|7|00055
+MU0550801|Seminar dan Pendalaman Ilmu Kelautan|3|8|00055
+MU0550802|Topik Khusus Ilmu Kelautan|3|8|00055
+MU0550803|Publikasi Ilmiah|3|8|00055
+MU0550804|Skripsi|3|8|00055
+MU0550805|Seminar Hasil|2|8|00055
+MU0550806|Inovasi Bidang Studi|2|8|00055
+MU0550807|Etika Penelitian|2|8|00055
+MU0560101|Pengantar Kehutanan|3|1|00056
+MU0560102|Konsep Dasar Kehutanan|3|1|00056
+MU0560103|Matematika Dasar untuk Kehutanan|3|1|00056
+MU0560104|Praktikum Dasar Kehutanan|3|1|00056
+MU0560105|Literasi Digital|2|1|00056
+MU0560106|Bahasa Indonesia Akademik|2|1|00056
+MU0560107|Pendidikan Pancasila|2|1|00056
+MU0560201|Teori dan Praktik Kehutanan|3|2|00056
+MU0560202|Metode Analisis Kehutanan|3|2|00056
+MU0560203|Statistika Dasar|3|2|00056
+MU0560204|Praktikum Kehutanan|3|2|00056
+MU0560205|Aplikasi Komputer|2|2|00056
+MU0560206|Bahasa Inggris Akademik|2|2|00056
+MU0560207|Kewarganegaraan|2|2|00056
+MU0560301|Analisis Lanjut Kehutanan|3|3|00056
+MU0560302|Perancangan Kehutanan|3|3|00056
+MU0560303|Metode Kuantitatif Terapan|3|3|00056
+MU0560304|Laboratorium Kehutanan|3|3|00056
+MU0560305|Komunikasi Akademik|2|3|00056
+MU0560306|Agama dan Etika|2|3|00056
+MU0560307|Kreativitas dan Inovasi|2|3|00056
+MU0560401|Aplikasi Terapan Kehutanan|3|4|00056
+MU0560402|Manajemen Kehutanan|3|4|00056
+MU0560403|Analisis Data Bidang Studi|3|4|00056
+MU0560404|Praktik Lapangan Kehutanan|3|4|00056
+MU0560405|Kewirausahaan|2|4|00056
+MU0560406|Hukum dan Kebijakan|2|4|00056
+MU0560407|Bahasa Inggris Profesi|2|4|00056
+MU0560501|Pengembangan Kehutanan|3|5|00056
+MU0560502|Evaluasi Kehutanan|3|5|00056
+MU0560503|Pemodelan Sistem|3|5|00056
+MU0560504|Praktikum Lanjut Kehutanan|3|5|00056
+MU0560505|Etika Profesi|2|5|00056
+MU0560506|Kepemimpinan|2|5|00056
+MU0560507|Manajemen Proyek|2|5|00056
+MU0560601|Integrasi Keilmuan Kehutanan|3|6|00056
+MU0560602|Inovasi Kehutanan|3|6|00056
+MU0560603|Metodologi Penelitian|3|6|00056
+MU0560604|Studio Terapan Kehutanan|3|6|00056
+MU0560605|Analitik dan Pengambilan Keputusan|2|6|00056
+MU0560606|Pengembangan Karier|2|6|00056
+MU0560607|Pilihan Bidang Studi|2|6|00056
+MU0560701|Proyek Terapan Kehutanan|3|7|00056
+MU0560702|Seminar Bidang Studi|3|7|00056
+MU0560703|Riset Terapan|3|7|00056
+MU0560704|Praktik Profesional Kehutanan|3|7|00056
+MU0560705|Manajemen Mutu|2|7|00056
+MU0560706|Magang atau Praktik Industri|2|7|00056
+MU0560707|Proposal Penelitian|2|7|00056
+MU0560801|Seminar dan Pendalaman Kehutanan|3|8|00056
+MU0560802|Topik Khusus Kehutanan|3|8|00056
+MU0560803|Publikasi Ilmiah|3|8|00056
+MU0560804|Skripsi|3|8|00056
+MU0560805|Seminar Hasil|2|8|00056
+MU0560806|Inovasi Bidang Studi|2|8|00056
+MU0560807|Etika Penelitian|2|8|00056
+MU0570101|Pengantar Magister Agribisnis|3|1|00057
+MU0570102|Konsep Dasar Magister Agribisnis|3|1|00057
+MU0570103|Matematika Dasar untuk Magister Agribisnis|3|1|00057
+MU0570104|Praktikum Dasar Magister Agribisnis|3|1|00057
+MU0570105|Literasi Digital|2|1|00057
+MU0570106|Bahasa Indonesia Akademik|2|1|00057
+MU0570107|Pendidikan Pancasila|2|1|00057
+MU0570201|Teori dan Praktik Magister Agribisnis|3|2|00057
+MU0570202|Metode Analisis Magister Agribisnis|3|2|00057
+MU0570203|Statistika Dasar|3|2|00057
+MU0570204|Praktikum Magister Agribisnis|3|2|00057
+MU0570205|Aplikasi Komputer|2|2|00057
+MU0570206|Bahasa Inggris Akademik|2|2|00057
+MU0570207|Kewarganegaraan|2|2|00057
+MU0570301|Analisis Lanjut Magister Agribisnis|3|3|00057
+MU0570302|Perancangan Magister Agribisnis|3|3|00057
+MU0570303|Metode Kuantitatif Terapan|3|3|00057
+MU0570304|Laboratorium Magister Agribisnis|3|3|00057
+MU0570305|Komunikasi Akademik|2|3|00057
+MU0570306|Agama dan Etika|2|3|00057
+MU0570307|Kreativitas dan Inovasi|2|3|00057
+MU0570401|Aplikasi Terapan Magister Agribisnis|3|4|00057
+MU0570402|Manajemen Magister Agribisnis|3|4|00057
+MU0570403|Analisis Data Bidang Studi|3|4|00057
+MU0570404|Praktik Lapangan Magister Agribisnis|3|4|00057
+MU0570405|Kewirausahaan|2|4|00057
+MU0570406|Hukum dan Kebijakan|2|4|00057
+MU0570407|Bahasa Inggris Profesi|2|4|00057
+MU0570501|Pengembangan Magister Agribisnis|3|5|00057
+MU0570502|Evaluasi Magister Agribisnis|3|5|00057
+MU0570503|Pemodelan Sistem|3|5|00057
+MU0570504|Praktikum Lanjut Magister Agribisnis|3|5|00057
+MU0570505|Etika Profesi|2|5|00057
+MU0570506|Kepemimpinan|2|5|00057
+MU0570507|Manajemen Proyek|2|5|00057
+MU0570601|Integrasi Keilmuan Magister Agribisnis|3|6|00057
+MU0570602|Inovasi Magister Agribisnis|3|6|00057
+MU0570603|Metodologi Penelitian|3|6|00057
+MU0570604|Studio Terapan Magister Agribisnis|3|6|00057
+MU0570605|Analitik dan Pengambilan Keputusan|2|6|00057
+MU0570606|Pengembangan Karier|2|6|00057
+MU0570607|Pilihan Bidang Studi|2|6|00057
+MU0570701|Proyek Terapan Magister Agribisnis|3|7|00057
+MU0570702|Seminar Bidang Studi|3|7|00057
+MU0570703|Riset Terapan|3|7|00057
+MU0570704|Praktik Profesional Magister Agribisnis|3|7|00057
+MU0570705|Manajemen Mutu|2|7|00057
+MU0570706|Magang atau Praktik Industri|2|7|00057
+MU0570707|Proposal Penelitian|2|7|00057
+MU0570801|Seminar dan Pendalaman Magister Agribisnis|3|8|00057
+MU0570802|Topik Khusus Magister Agribisnis|3|8|00057
+MU0570803|Publikasi Ilmiah|3|8|00057
+MU0570804|Skripsi|3|8|00057
+MU0570805|Seminar Hasil|2|8|00057
+MU0570806|Inovasi Bidang Studi|2|8|00057
+MU0570807|Etika Penelitian|2|8|00057
+MU0580101|Pengantar Matematika|3|1|00058
+MU0580102|Konsep Dasar Matematika|3|1|00058
+MU0580103|Matematika Dasar untuk Matematika|3|1|00058
+MU0580104|Praktikum Dasar Matematika|3|1|00058
+MU0580105|Literasi Digital|2|1|00058
+MU0580106|Bahasa Indonesia Akademik|2|1|00058
+MU0580107|Pendidikan Pancasila|2|1|00058
+MU0580201|Teori dan Praktik Matematika|3|2|00058
+MU0580202|Metode Analisis Matematika|3|2|00058
+MU0580203|Statistika Dasar|3|2|00058
+MU0580204|Praktikum Matematika|3|2|00058
+MU0580205|Aplikasi Komputer|2|2|00058
+MU0580206|Bahasa Inggris Akademik|2|2|00058
+MU0580207|Kewarganegaraan|2|2|00058
+MU0580301|Analisis Lanjut Matematika|3|3|00058
+MU0580302|Perancangan Matematika|3|3|00058
+MU0580303|Metode Kuantitatif Terapan|3|3|00058
+MU0580304|Laboratorium Matematika|3|3|00058
+MU0580305|Komunikasi Akademik|2|3|00058
+MU0580306|Agama dan Etika|2|3|00058
+MU0580307|Kreativitas dan Inovasi|2|3|00058
+MU0580401|Aplikasi Terapan Matematika|3|4|00058
+MU0580402|Manajemen Matematika|3|4|00058
+MU0580403|Analisis Data Bidang Studi|3|4|00058
+MU0580404|Praktik Lapangan Matematika|3|4|00058
+MU0580405|Kewirausahaan|2|4|00058
+MU0580406|Hukum dan Kebijakan|2|4|00058
+MU0580407|Bahasa Inggris Profesi|2|4|00058
+MU0580501|Pengembangan Matematika|3|5|00058
+MU0580502|Evaluasi Matematika|3|5|00058
+MU0580503|Pemodelan Sistem|3|5|00058
+MU0580504|Praktikum Lanjut Matematika|3|5|00058
+MU0580505|Etika Profesi|2|5|00058
+MU0580506|Kepemimpinan|2|5|00058
+MU0580507|Manajemen Proyek|2|5|00058
+MU0580601|Integrasi Keilmuan Matematika|3|6|00058
+MU0580602|Inovasi Matematika|3|6|00058
+MU0580603|Metodologi Penelitian|3|6|00058
+MU0580604|Studio Terapan Matematika|3|6|00058
+MU0580605|Analitik dan Pengambilan Keputusan|2|6|00058
+MU0580606|Pengembangan Karier|2|6|00058
+MU0580607|Pilihan Bidang Studi|2|6|00058
+MU0580701|Proyek Terapan Matematika|3|7|00058
+MU0580702|Seminar Bidang Studi|3|7|00058
+MU0580703|Riset Terapan|3|7|00058
+MU0580704|Praktik Profesional Matematika|3|7|00058
+MU0580705|Manajemen Mutu|2|7|00058
+MU0580706|Magang atau Praktik Industri|2|7|00058
+MU0580707|Proposal Penelitian|2|7|00058
+MU0580801|Seminar dan Pendalaman Matematika|3|8|00058
+MU0580802|Topik Khusus Matematika|3|8|00058
+MU0580803|Publikasi Ilmiah|3|8|00058
+MU0580804|Skripsi|3|8|00058
+MU0580805|Seminar Hasil|2|8|00058
+MU0580806|Inovasi Bidang Studi|2|8|00058
+MU0580807|Etika Penelitian|2|8|00058
+MU0590101|Pengantar Biologi|3|1|00059
+MU0590102|Konsep Dasar Biologi|3|1|00059
+MU0590103|Matematika Dasar untuk Biologi|3|1|00059
+MU0590104|Praktikum Dasar Biologi|3|1|00059
+MU0590105|Literasi Digital|2|1|00059
+MU0590106|Bahasa Indonesia Akademik|2|1|00059
+MU0590107|Pendidikan Pancasila|2|1|00059
+MU0590201|Teori dan Praktik Biologi|3|2|00059
+MU0590202|Metode Analisis Biologi|3|2|00059
+MU0590203|Statistika Dasar|3|2|00059
+MU0590204|Praktikum Biologi|3|2|00059
+MU0590205|Aplikasi Komputer|2|2|00059
+MU0590206|Bahasa Inggris Akademik|2|2|00059
+MU0590207|Kewarganegaraan|2|2|00059
+MU0590301|Analisis Lanjut Biologi|3|3|00059
+MU0590302|Perancangan Biologi|3|3|00059
+MU0590303|Metode Kuantitatif Terapan|3|3|00059
+MU0590304|Laboratorium Biologi|3|3|00059
+MU0590305|Komunikasi Akademik|2|3|00059
+MU0590306|Agama dan Etika|2|3|00059
+MU0590307|Kreativitas dan Inovasi|2|3|00059
+MU0590401|Aplikasi Terapan Biologi|3|4|00059
+MU0590402|Manajemen Biologi|3|4|00059
+MU0590403|Analisis Data Bidang Studi|3|4|00059
+MU0590404|Praktik Lapangan Biologi|3|4|00059
+MU0590405|Kewirausahaan|2|4|00059
+MU0590406|Hukum dan Kebijakan|2|4|00059
+MU0590407|Bahasa Inggris Profesi|2|4|00059
+MU0590501|Pengembangan Biologi|3|5|00059
+MU0590502|Evaluasi Biologi|3|5|00059
+MU0590503|Pemodelan Sistem|3|5|00059
+MU0590504|Praktikum Lanjut Biologi|3|5|00059
+MU0590505|Etika Profesi|2|5|00059
+MU0590506|Kepemimpinan|2|5|00059
+MU0590507|Manajemen Proyek|2|5|00059
+MU0590601|Integrasi Keilmuan Biologi|3|6|00059
+MU0590602|Inovasi Biologi|3|6|00059
+MU0590603|Metodologi Penelitian|3|6|00059
+MU0590604|Studio Terapan Biologi|3|6|00059
+MU0590605|Analitik dan Pengambilan Keputusan|2|6|00059
+MU0590606|Pengembangan Karier|2|6|00059
+MU0590607|Pilihan Bidang Studi|2|6|00059
+MU0590701|Proyek Terapan Biologi|3|7|00059
+MU0590702|Seminar Bidang Studi|3|7|00059
+MU0590703|Riset Terapan|3|7|00059
+MU0590704|Praktik Profesional Biologi|3|7|00059
+MU0590705|Manajemen Mutu|2|7|00059
+MU0590706|Magang atau Praktik Industri|2|7|00059
+MU0590707|Proposal Penelitian|2|7|00059
+MU0590801|Seminar dan Pendalaman Biologi|3|8|00059
+MU0590802|Topik Khusus Biologi|3|8|00059
+MU0590803|Publikasi Ilmiah|3|8|00059
+MU0590804|Skripsi|3|8|00059
+MU0590805|Seminar Hasil|2|8|00059
+MU0590806|Inovasi Bidang Studi|2|8|00059
+MU0590807|Etika Penelitian|2|8|00059
+MU0600101|Pengantar Kimia|3|1|00060
+MU0600102|Konsep Dasar Kimia|3|1|00060
+MU0600103|Matematika Dasar untuk Kimia|3|1|00060
+MU0600104|Praktikum Dasar Kimia|3|1|00060
+MU0600105|Literasi Digital|2|1|00060
+MU0600106|Bahasa Indonesia Akademik|2|1|00060
+MU0600107|Pendidikan Pancasila|2|1|00060
+MU0600201|Teori dan Praktik Kimia|3|2|00060
+MU0600202|Metode Analisis Kimia|3|2|00060
+MU0600203|Statistika Dasar|3|2|00060
+MU0600204|Praktikum Kimia|3|2|00060
+MU0600205|Aplikasi Komputer|2|2|00060
+MU0600206|Bahasa Inggris Akademik|2|2|00060
+MU0600207|Kewarganegaraan|2|2|00060
+MU0600301|Analisis Lanjut Kimia|3|3|00060
+MU0600302|Perancangan Kimia|3|3|00060
+MU0600303|Metode Kuantitatif Terapan|3|3|00060
+MU0600304|Laboratorium Kimia|3|3|00060
+MU0600305|Komunikasi Akademik|2|3|00060
+MU0600306|Agama dan Etika|2|3|00060
+MU0600307|Kreativitas dan Inovasi|2|3|00060
+MU0600401|Aplikasi Terapan Kimia|3|4|00060
+MU0600402|Manajemen Kimia|3|4|00060
+MU0600403|Analisis Data Bidang Studi|3|4|00060
+MU0600404|Praktik Lapangan Kimia|3|4|00060
+MU0600405|Kewirausahaan|2|4|00060
+MU0600406|Hukum dan Kebijakan|2|4|00060
+MU0600407|Bahasa Inggris Profesi|2|4|00060
+MU0600501|Pengembangan Kimia|3|5|00060
+MU0600502|Evaluasi Kimia|3|5|00060
+MU0600503|Pemodelan Sistem|3|5|00060
+MU0600504|Praktikum Lanjut Kimia|3|5|00060
+MU0600505|Etika Profesi|2|5|00060
+MU0600506|Kepemimpinan|2|5|00060
+MU0600507|Manajemen Proyek|2|5|00060
+MU0600601|Integrasi Keilmuan Kimia|3|6|00060
+MU0600602|Inovasi Kimia|3|6|00060
+MU0600603|Metodologi Penelitian|3|6|00060
+MU0600604|Studio Terapan Kimia|3|6|00060
+MU0600605|Analitik dan Pengambilan Keputusan|2|6|00060
+MU0600606|Pengembangan Karier|2|6|00060
+MU0600607|Pilihan Bidang Studi|2|6|00060
+MU0600701|Proyek Terapan Kimia|3|7|00060
+MU0600702|Seminar Bidang Studi|3|7|00060
+MU0600703|Riset Terapan|3|7|00060
+MU0600704|Praktik Profesional Kimia|3|7|00060
+MU0600705|Manajemen Mutu|2|7|00060
+MU0600706|Magang atau Praktik Industri|2|7|00060
+MU0600707|Proposal Penelitian|2|7|00060
+MU0600801|Seminar dan Pendalaman Kimia|3|8|00060
+MU0600802|Topik Khusus Kimia|3|8|00060
+MU0600803|Publikasi Ilmiah|3|8|00060
+MU0600804|Skripsi|3|8|00060
+MU0600805|Seminar Hasil|2|8|00060
+MU0600806|Inovasi Bidang Studi|2|8|00060
+MU0600807|Etika Penelitian|2|8|00060
+MU0610101|Pengantar Fisika|3|1|00061
+MU0610102|Konsep Dasar Fisika|3|1|00061
+MU0610103|Matematika Dasar untuk Fisika|3|1|00061
+MU0610104|Praktikum Dasar Fisika|3|1|00061
+MU0610105|Literasi Digital|2|1|00061
+MU0610106|Bahasa Indonesia Akademik|2|1|00061
+MU0610107|Pendidikan Pancasila|2|1|00061
+MU0610201|Teori dan Praktik Fisika|3|2|00061
+MU0610202|Metode Analisis Fisika|3|2|00061
+MU0610203|Statistika Dasar|3|2|00061
+MU0610204|Praktikum Fisika|3|2|00061
+MU0610205|Aplikasi Komputer|2|2|00061
+MU0610206|Bahasa Inggris Akademik|2|2|00061
+MU0610207|Kewarganegaraan|2|2|00061
+MU0610301|Analisis Lanjut Fisika|3|3|00061
+MU0610302|Perancangan Fisika|3|3|00061
+MU0610303|Metode Kuantitatif Terapan|3|3|00061
+MU0610304|Laboratorium Fisika|3|3|00061
+MU0610305|Komunikasi Akademik|2|3|00061
+MU0610306|Agama dan Etika|2|3|00061
+MU0610307|Kreativitas dan Inovasi|2|3|00061
+MU0610401|Aplikasi Terapan Fisika|3|4|00061
+MU0610402|Manajemen Fisika|3|4|00061
+MU0610403|Analisis Data Bidang Studi|3|4|00061
+MU0610404|Praktik Lapangan Fisika|3|4|00061
+MU0610405|Kewirausahaan|2|4|00061
+MU0610406|Hukum dan Kebijakan|2|4|00061
+MU0610407|Bahasa Inggris Profesi|2|4|00061
+MU0610501|Pengembangan Fisika|3|5|00061
+MU0610502|Evaluasi Fisika|3|5|00061
+MU0610503|Pemodelan Sistem|3|5|00061
+MU0610504|Praktikum Lanjut Fisika|3|5|00061
+MU0610505|Etika Profesi|2|5|00061
+MU0610506|Kepemimpinan|2|5|00061
+MU0610507|Manajemen Proyek|2|5|00061
+MU0610601|Integrasi Keilmuan Fisika|3|6|00061
+MU0610602|Inovasi Fisika|3|6|00061
+MU0610603|Metodologi Penelitian|3|6|00061
+MU0610604|Studio Terapan Fisika|3|6|00061
+MU0610605|Analitik dan Pengambilan Keputusan|2|6|00061
+MU0610606|Pengembangan Karier|2|6|00061
+MU0610607|Pilihan Bidang Studi|2|6|00061
+MU0610701|Proyek Terapan Fisika|3|7|00061
+MU0610702|Seminar Bidang Studi|3|7|00061
+MU0610703|Riset Terapan|3|7|00061
+MU0610704|Praktik Profesional Fisika|3|7|00061
+MU0610705|Manajemen Mutu|2|7|00061
+MU0610706|Magang atau Praktik Industri|2|7|00061
+MU0610707|Proposal Penelitian|2|7|00061
+MU0610801|Seminar dan Pendalaman Fisika|3|8|00061
+MU0610802|Topik Khusus Fisika|3|8|00061
+MU0610803|Publikasi Ilmiah|3|8|00061
+MU0610804|Skripsi|3|8|00061
+MU0610805|Seminar Hasil|2|8|00061
+MU0610806|Inovasi Bidang Studi|2|8|00061
+MU0610807|Etika Penelitian|2|8|00061
+MU0620101|Pengantar Statistika|3|1|00062
+MU0620102|Konsep Dasar Statistika|3|1|00062
+MU0620103|Matematika Dasar untuk Statistika|3|1|00062
+MU0620104|Praktikum Dasar Statistika|3|1|00062
+MU0620105|Literasi Digital|2|1|00062
+MU0620106|Bahasa Indonesia Akademik|2|1|00062
+MU0620107|Pendidikan Pancasila|2|1|00062
+MU0620201|Teori dan Praktik Statistika|3|2|00062
+MU0620202|Metode Analisis Statistika|3|2|00062
+MU0620203|Statistika Dasar|3|2|00062
+MU0620204|Praktikum Statistika|3|2|00062
+MU0620205|Aplikasi Komputer|2|2|00062
+MU0620206|Bahasa Inggris Akademik|2|2|00062
+MU0620207|Kewarganegaraan|2|2|00062
+MU0620301|Analisis Lanjut Statistika|3|3|00062
+MU0620302|Perancangan Statistika|3|3|00062
+MU0620303|Metode Kuantitatif Terapan|3|3|00062
+MU0620304|Laboratorium Statistika|3|3|00062
+MU0620305|Komunikasi Akademik|2|3|00062
+MU0620306|Agama dan Etika|2|3|00062
+MU0620307|Kreativitas dan Inovasi|2|3|00062
+MU0620401|Aplikasi Terapan Statistika|3|4|00062
+MU0620402|Manajemen Statistika|3|4|00062
+MU0620403|Analisis Data Bidang Studi|3|4|00062
+MU0620404|Praktik Lapangan Statistika|3|4|00062
+MU0620405|Kewirausahaan|2|4|00062
+MU0620406|Hukum dan Kebijakan|2|4|00062
+MU0620407|Bahasa Inggris Profesi|2|4|00062
+MU0620501|Pengembangan Statistika|3|5|00062
+MU0620502|Evaluasi Statistika|3|5|00062
+MU0620503|Pemodelan Sistem|3|5|00062
+MU0620504|Praktikum Lanjut Statistika|3|5|00062
+MU0620505|Etika Profesi|2|5|00062
+MU0620506|Kepemimpinan|2|5|00062
+MU0620507|Manajemen Proyek|2|5|00062
+MU0620601|Integrasi Keilmuan Statistika|3|6|00062
+MU0620602|Inovasi Statistika|3|6|00062
+MU0620603|Metodologi Penelitian|3|6|00062
+MU0620604|Studio Terapan Statistika|3|6|00062
+MU0620605|Analitik dan Pengambilan Keputusan|2|6|00062
+MU0620606|Pengembangan Karier|2|6|00062
+MU0620607|Pilihan Bidang Studi|2|6|00062
+MU0620701|Proyek Terapan Statistika|3|7|00062
+MU0620702|Seminar Bidang Studi|3|7|00062
+MU0620703|Riset Terapan|3|7|00062
+MU0620704|Praktik Profesional Statistika|3|7|00062
+MU0620705|Manajemen Mutu|2|7|00062
+MU0620706|Magang atau Praktik Industri|2|7|00062
+MU0620707|Proposal Penelitian|2|7|00062
+MU0620801|Seminar dan Pendalaman Statistika|3|8|00062
+MU0620802|Topik Khusus Statistika|3|8|00062
+MU0620803|Publikasi Ilmiah|3|8|00062
+MU0620804|Skripsi|3|8|00062
+MU0620805|Seminar Hasil|2|8|00062
+MU0620806|Inovasi Bidang Studi|2|8|00062
+MU0620807|Etika Penelitian|2|8|00062
+MU0630101|Pengantar Sains Data|3|1|00063
+MU0630102|Konsep Dasar Sains Data|3|1|00063
+MU0630103|Matematika Dasar untuk Sains Data|3|1|00063
+MU0630104|Praktikum Dasar Sains Data|3|1|00063
+MU0630105|Literasi Digital|2|1|00063
+MU0630106|Bahasa Indonesia Akademik|2|1|00063
+MU0630107|Pendidikan Pancasila|2|1|00063
+MU0630201|Teori dan Praktik Sains Data|3|2|00063
+MU0630202|Metode Analisis Sains Data|3|2|00063
+MU0630203|Statistika Dasar|3|2|00063
+MU0630204|Praktikum Sains Data|3|2|00063
+MU0630205|Aplikasi Komputer|2|2|00063
+MU0630206|Bahasa Inggris Akademik|2|2|00063
+MU0630207|Kewarganegaraan|2|2|00063
+MU0630301|Analisis Lanjut Sains Data|3|3|00063
+MU0630302|Perancangan Sains Data|3|3|00063
+MU0630303|Metode Kuantitatif Terapan|3|3|00063
+MU0630304|Laboratorium Sains Data|3|3|00063
+MU0630305|Komunikasi Akademik|2|3|00063
+MU0630306|Agama dan Etika|2|3|00063
+MU0630307|Kreativitas dan Inovasi|2|3|00063
+MU0630401|Aplikasi Terapan Sains Data|3|4|00063
+MU0630402|Manajemen Sains Data|3|4|00063
+MU0630403|Analisis Data Bidang Studi|3|4|00063
+MU0630404|Praktik Lapangan Sains Data|3|4|00063
+MU0630405|Kewirausahaan|2|4|00063
+MU0630406|Hukum dan Kebijakan|2|4|00063
+MU0630407|Bahasa Inggris Profesi|2|4|00063
+MU0630501|Pengembangan Sains Data|3|5|00063
+MU0630502|Evaluasi Sains Data|3|5|00063
+MU0630503|Pemodelan Sistem|3|5|00063
+MU0630504|Praktikum Lanjut Sains Data|3|5|00063
+MU0630505|Etika Profesi|2|5|00063
+MU0630506|Kepemimpinan|2|5|00063
+MU0630507|Manajemen Proyek|2|5|00063
+MU0630601|Integrasi Keilmuan Sains Data|3|6|00063
+MU0630602|Inovasi Sains Data|3|6|00063
+MU0630603|Metodologi Penelitian|3|6|00063
+MU0630604|Studio Terapan Sains Data|3|6|00063
+MU0630605|Analitik dan Pengambilan Keputusan|2|6|00063
+MU0630606|Pengembangan Karier|2|6|00063
+MU0630607|Pilihan Bidang Studi|2|6|00063
+MU0630701|Proyek Terapan Sains Data|3|7|00063
+MU0630702|Seminar Bidang Studi|3|7|00063
+MU0630703|Riset Terapan|3|7|00063
+MU0630704|Praktik Profesional Sains Data|3|7|00063
+MU0630705|Manajemen Mutu|2|7|00063
+MU0630706|Magang atau Praktik Industri|2|7|00063
+MU0630707|Proposal Penelitian|2|7|00063
+MU0630801|Seminar dan Pendalaman Sains Data|3|8|00063
+MU0630802|Topik Khusus Sains Data|3|8|00063
+MU0630803|Publikasi Ilmiah|3|8|00063
+MU0630804|Skripsi|3|8|00063
+MU0630805|Seminar Hasil|2|8|00063
+MU0630806|Inovasi Bidang Studi|2|8|00063
+MU0630807|Etika Penelitian|2|8|00063
+MU0640101|Pengantar Magister Sains Data|3|1|00064
+MU0640102|Konsep Dasar Magister Sains Data|3|1|00064
+MU0640103|Matematika Dasar untuk Magister Sains Data|3|1|00064
+MU0640104|Praktikum Dasar Magister Sains Data|3|1|00064
+MU0640105|Literasi Digital|2|1|00064
+MU0640106|Bahasa Indonesia Akademik|2|1|00064
+MU0640107|Pendidikan Pancasila|2|1|00064
+MU0640201|Teori dan Praktik Magister Sains Data|3|2|00064
+MU0640202|Metode Analisis Magister Sains Data|3|2|00064
+MU0640203|Statistika Dasar|3|2|00064
+MU0640204|Praktikum Magister Sains Data|3|2|00064
+MU0640205|Aplikasi Komputer|2|2|00064
+MU0640206|Bahasa Inggris Akademik|2|2|00064
+MU0640207|Kewarganegaraan|2|2|00064
+MU0640301|Analisis Lanjut Magister Sains Data|3|3|00064
+MU0640302|Perancangan Magister Sains Data|3|3|00064
+MU0640303|Metode Kuantitatif Terapan|3|3|00064
+MU0640304|Laboratorium Magister Sains Data|3|3|00064
+MU0640305|Komunikasi Akademik|2|3|00064
+MU0640306|Agama dan Etika|2|3|00064
+MU0640307|Kreativitas dan Inovasi|2|3|00064
+MU0640401|Aplikasi Terapan Magister Sains Data|3|4|00064
+MU0640402|Manajemen Magister Sains Data|3|4|00064
+MU0640403|Analisis Data Bidang Studi|3|4|00064
+MU0640404|Praktik Lapangan Magister Sains Data|3|4|00064
+MU0640405|Kewirausahaan|2|4|00064
+MU0640406|Hukum dan Kebijakan|2|4|00064
+MU0640407|Bahasa Inggris Profesi|2|4|00064
+MU0640501|Pengembangan Magister Sains Data|3|5|00064
+MU0640502|Evaluasi Magister Sains Data|3|5|00064
+MU0640503|Pemodelan Sistem|3|5|00064
+MU0640504|Praktikum Lanjut Magister Sains Data|3|5|00064
+MU0640505|Etika Profesi|2|5|00064
+MU0640506|Kepemimpinan|2|5|00064
+MU0640507|Manajemen Proyek|2|5|00064
+MU0640601|Integrasi Keilmuan Magister Sains Data|3|6|00064
+MU0640602|Inovasi Magister Sains Data|3|6|00064
+MU0640603|Metodologi Penelitian|3|6|00064
+MU0640604|Studio Terapan Magister Sains Data|3|6|00064
+MU0640605|Analitik dan Pengambilan Keputusan|2|6|00064
+MU0640606|Pengembangan Karier|2|6|00064
+MU0640607|Pilihan Bidang Studi|2|6|00064
+MU0640701|Proyek Terapan Magister Sains Data|3|7|00064
+MU0640702|Seminar Bidang Studi|3|7|00064
+MU0640703|Riset Terapan|3|7|00064
+MU0640704|Praktik Profesional Magister Sains Data|3|7|00064
+MU0640705|Manajemen Mutu|2|7|00064
+MU0640706|Magang atau Praktik Industri|2|7|00064
+MU0640707|Proposal Penelitian|2|7|00064
+MU0640801|Seminar dan Pendalaman Magister Sains Data|3|8|00064
+MU0640802|Topik Khusus Magister Sains Data|3|8|00064
+MU0640803|Publikasi Ilmiah|3|8|00064
+MU0640804|Skripsi|3|8|00064
+MU0640805|Seminar Hasil|2|8|00064
+MU0640806|Inovasi Bidang Studi|2|8|00064
+MU0640807|Etika Penelitian|2|8|00064
+MU0650101|Pengantar Psikologi|3|1|00065
+MU0650102|Konsep Dasar Psikologi|3|1|00065
+MU0650103|Matematika Dasar untuk Psikologi|3|1|00065
+MU0650104|Praktikum Dasar Psikologi|3|1|00065
+MU0650105|Literasi Digital|2|1|00065
+MU0650106|Bahasa Indonesia Akademik|2|1|00065
+MU0650107|Pendidikan Pancasila|2|1|00065
+MU0650201|Teori dan Praktik Psikologi|3|2|00065
+MU0650202|Metode Analisis Psikologi|3|2|00065
+MU0650203|Statistika Dasar|3|2|00065
+MU0650204|Praktikum Psikologi|3|2|00065
+MU0650205|Aplikasi Komputer|2|2|00065
+MU0650206|Bahasa Inggris Akademik|2|2|00065
+MU0650207|Kewarganegaraan|2|2|00065
+MU0650301|Analisis Lanjut Psikologi|3|3|00065
+MU0650302|Perancangan Psikologi|3|3|00065
+MU0650303|Metode Kuantitatif Terapan|3|3|00065
+MU0650304|Laboratorium Psikologi|3|3|00065
+MU0650305|Komunikasi Akademik|2|3|00065
+MU0650306|Agama dan Etika|2|3|00065
+MU0650307|Kreativitas dan Inovasi|2|3|00065
+MU0650401|Aplikasi Terapan Psikologi|3|4|00065
+MU0650402|Manajemen Psikologi|3|4|00065
+MU0650403|Analisis Data Bidang Studi|3|4|00065
+MU0650404|Praktik Lapangan Psikologi|3|4|00065
+MU0650405|Kewirausahaan|2|4|00065
+MU0650406|Hukum dan Kebijakan|2|4|00065
+MU0650407|Bahasa Inggris Profesi|2|4|00065
+MU0650501|Pengembangan Psikologi|3|5|00065
+MU0650502|Evaluasi Psikologi|3|5|00065
+MU0650503|Pemodelan Sistem|3|5|00065
+MU0650504|Praktikum Lanjut Psikologi|3|5|00065
+MU0650505|Etika Profesi|2|5|00065
+MU0650506|Kepemimpinan|2|5|00065
+MU0650507|Manajemen Proyek|2|5|00065
+MU0650601|Integrasi Keilmuan Psikologi|3|6|00065
+MU0650602|Inovasi Psikologi|3|6|00065
+MU0650603|Metodologi Penelitian|3|6|00065
+MU0650604|Studio Terapan Psikologi|3|6|00065
+MU0650605|Analitik dan Pengambilan Keputusan|2|6|00065
+MU0650606|Pengembangan Karier|2|6|00065
+MU0650607|Pilihan Bidang Studi|2|6|00065
+MU0650701|Proyek Terapan Psikologi|3|7|00065
+MU0650702|Seminar Bidang Studi|3|7|00065
+MU0650703|Riset Terapan|3|7|00065
+MU0650704|Praktik Profesional Psikologi|3|7|00065
+MU0650705|Manajemen Mutu|2|7|00065
+MU0650706|Magang atau Praktik Industri|2|7|00065
+MU0650707|Proposal Penelitian|2|7|00065
+MU0650801|Seminar dan Pendalaman Psikologi|3|8|00065
+MU0650802|Topik Khusus Psikologi|3|8|00065
+MU0650803|Publikasi Ilmiah|3|8|00065
+MU0650804|Skripsi|3|8|00065
+MU0650805|Seminar Hasil|2|8|00065
+MU0650806|Inovasi Bidang Studi|2|8|00065
+MU0650807|Etika Penelitian|2|8|00065
+MU0660101|Pengantar Magister Psikologi|3|1|00066
+MU0660102|Konsep Dasar Magister Psikologi|3|1|00066
+MU0660103|Matematika Dasar untuk Magister Psikologi|3|1|00066
+MU0660104|Praktikum Dasar Magister Psikologi|3|1|00066
+MU0660105|Literasi Digital|2|1|00066
+MU0660106|Bahasa Indonesia Akademik|2|1|00066
+MU0660107|Pendidikan Pancasila|2|1|00066
+MU0660201|Teori dan Praktik Magister Psikologi|3|2|00066
+MU0660202|Metode Analisis Magister Psikologi|3|2|00066
+MU0660203|Statistika Dasar|3|2|00066
+MU0660204|Praktikum Magister Psikologi|3|2|00066
+MU0660205|Aplikasi Komputer|2|2|00066
+MU0660206|Bahasa Inggris Akademik|2|2|00066
+MU0660207|Kewarganegaraan|2|2|00066
+MU0660301|Analisis Lanjut Magister Psikologi|3|3|00066
+MU0660302|Perancangan Magister Psikologi|3|3|00066
+MU0660303|Metode Kuantitatif Terapan|3|3|00066
+MU0660304|Laboratorium Magister Psikologi|3|3|00066
+MU0660305|Komunikasi Akademik|2|3|00066
+MU0660306|Agama dan Etika|2|3|00066
+MU0660307|Kreativitas dan Inovasi|2|3|00066
+MU0660401|Aplikasi Terapan Magister Psikologi|3|4|00066
+MU0660402|Manajemen Magister Psikologi|3|4|00066
+MU0660403|Analisis Data Bidang Studi|3|4|00066
+MU0660404|Praktik Lapangan Magister Psikologi|3|4|00066
+MU0660405|Kewirausahaan|2|4|00066
+MU0660406|Hukum dan Kebijakan|2|4|00066
+MU0660407|Bahasa Inggris Profesi|2|4|00066
+MU0660501|Pengembangan Magister Psikologi|3|5|00066
+MU0660502|Evaluasi Magister Psikologi|3|5|00066
+MU0660503|Pemodelan Sistem|3|5|00066
+MU0660504|Praktikum Lanjut Magister Psikologi|3|5|00066
+MU0660505|Etika Profesi|2|5|00066
+MU0660506|Kepemimpinan|2|5|00066
+MU0660507|Manajemen Proyek|2|5|00066
+MU0660601|Integrasi Keilmuan Magister Psikologi|3|6|00066
+MU0660602|Inovasi Magister Psikologi|3|6|00066
+MU0660603|Metodologi Penelitian|3|6|00066
+MU0660604|Studio Terapan Magister Psikologi|3|6|00066
+MU0660605|Analitik dan Pengambilan Keputusan|2|6|00066
+MU0660606|Pengembangan Karier|2|6|00066
+MU0660607|Pilihan Bidang Studi|2|6|00066
+MU0660701|Proyek Terapan Magister Psikologi|3|7|00066
+MU0660702|Seminar Bidang Studi|3|7|00066
+MU0660703|Riset Terapan|3|7|00066
+MU0660704|Praktik Profesional Magister Psikologi|3|7|00066
+MU0660705|Manajemen Mutu|2|7|00066
+MU0660706|Magang atau Praktik Industri|2|7|00066
+MU0660707|Proposal Penelitian|2|7|00066
+MU0660801|Seminar dan Pendalaman Magister Psikologi|3|8|00066
+MU0660802|Topik Khusus Magister Psikologi|3|8|00066
+MU0660803|Publikasi Ilmiah|3|8|00066
+MU0660804|Skripsi|3|8|00066
+MU0660805|Seminar Hasil|2|8|00066
+MU0660806|Inovasi Bidang Studi|2|8|00066
+MU0660807|Etika Penelitian|2|8|00066
+MU0670101|Pengantar Desain Komunikasi Visual|3|1|00067
+MU0670102|Konsep Dasar Desain Komunikasi Visual|3|1|00067
+MU0670103|Matematika Dasar untuk Desain Komunikasi Visual|3|1|00067
+MU0670104|Praktikum Dasar Desain Komunikasi Visual|3|1|00067
+MU0670105|Literasi Digital|2|1|00067
+MU0670106|Bahasa Indonesia Akademik|2|1|00067
+MU0670107|Pendidikan Pancasila|2|1|00067
+MU0670201|Teori dan Praktik Desain Komunikasi Visual|3|2|00067
+MU0670202|Metode Analisis Desain Komunikasi Visual|3|2|00067
+MU0670203|Statistika Dasar|3|2|00067
+MU0670204|Praktikum Desain Komunikasi Visual|3|2|00067
+MU0670205|Aplikasi Komputer|2|2|00067
+MU0670206|Bahasa Inggris Akademik|2|2|00067
+MU0670207|Kewarganegaraan|2|2|00067
+MU0670301|Analisis Lanjut Desain Komunikasi Visual|3|3|00067
+MU0670302|Perancangan Desain Komunikasi Visual|3|3|00067
+MU0670303|Metode Kuantitatif Terapan|3|3|00067
+MU0670304|Laboratorium Desain Komunikasi Visual|3|3|00067
+MU0670305|Komunikasi Akademik|2|3|00067
+MU0670306|Agama dan Etika|2|3|00067
+MU0670307|Kreativitas dan Inovasi|2|3|00067
+MU0670401|Aplikasi Terapan Desain Komunikasi Visual|3|4|00067
+MU0670402|Manajemen Desain Komunikasi Visual|3|4|00067
+MU0670403|Analisis Data Bidang Studi|3|4|00067
+MU0670404|Praktik Lapangan Desain Komunikasi Visual|3|4|00067
+MU0670405|Kewirausahaan|2|4|00067
+MU0670406|Hukum dan Kebijakan|2|4|00067
+MU0670407|Bahasa Inggris Profesi|2|4|00067
+MU0670501|Pengembangan Desain Komunikasi Visual|3|5|00067
+MU0670502|Evaluasi Desain Komunikasi Visual|3|5|00067
+MU0670503|Pemodelan Sistem|3|5|00067
+MU0670504|Praktikum Lanjut Desain Komunikasi Visual|3|5|00067
+MU0670505|Etika Profesi|2|5|00067
+MU0670506|Kepemimpinan|2|5|00067
+MU0670507|Manajemen Proyek|2|5|00067
+MU0670601|Integrasi Keilmuan Desain Komunikasi Visual|3|6|00067
+MU0670602|Inovasi Desain Komunikasi Visual|3|6|00067
+MU0670603|Metodologi Penelitian|3|6|00067
+MU0670604|Studio Terapan Desain Komunikasi Visual|3|6|00067
+MU0670605|Analitik dan Pengambilan Keputusan|2|6|00067
+MU0670606|Pengembangan Karier|2|6|00067
+MU0670607|Pilihan Bidang Studi|2|6|00067
+MU0670701|Proyek Terapan Desain Komunikasi Visual|3|7|00067
+MU0670702|Seminar Bidang Studi|3|7|00067
+MU0670703|Riset Terapan|3|7|00067
+MU0670704|Praktik Profesional Desain Komunikasi Visual|3|7|00067
+MU0670705|Manajemen Mutu|2|7|00067
+MU0670706|Magang atau Praktik Industri|2|7|00067
+MU0670707|Proposal Penelitian|2|7|00067
+MU0670801|Seminar dan Pendalaman Desain Komunikasi Visual|3|8|00067
+MU0670802|Topik Khusus Desain Komunikasi Visual|3|8|00067
+MU0670803|Publikasi Ilmiah|3|8|00067
+MU0670804|Skripsi|3|8|00067
+MU0670805|Seminar Hasil|2|8|00067
+MU0670806|Inovasi Bidang Studi|2|8|00067
+MU0670807|Etika Penelitian|2|8|00067
+MU0680101|Pengantar Desain Produk|3|1|00068
+MU0680102|Konsep Dasar Desain Produk|3|1|00068
+MU0680103|Matematika Dasar untuk Desain Produk|3|1|00068
+MU0680104|Praktikum Dasar Desain Produk|3|1|00068
+MU0680105|Literasi Digital|2|1|00068
+MU0680106|Bahasa Indonesia Akademik|2|1|00068
+MU0680107|Pendidikan Pancasila|2|1|00068
+MU0680201|Teori dan Praktik Desain Produk|3|2|00068
+MU0680202|Metode Analisis Desain Produk|3|2|00068
+MU0680203|Statistika Dasar|3|2|00068
+MU0680204|Praktikum Desain Produk|3|2|00068
+MU0680205|Aplikasi Komputer|2|2|00068
+MU0680206|Bahasa Inggris Akademik|2|2|00068
+MU0680207|Kewarganegaraan|2|2|00068
+MU0680301|Analisis Lanjut Desain Produk|3|3|00068
+MU0680302|Perancangan Desain Produk|3|3|00068
+MU0680303|Metode Kuantitatif Terapan|3|3|00068
+MU0680304|Laboratorium Desain Produk|3|3|00068
+MU0680305|Komunikasi Akademik|2|3|00068
+MU0680306|Agama dan Etika|2|3|00068
+MU0680307|Kreativitas dan Inovasi|2|3|00068
+MU0680401|Aplikasi Terapan Desain Produk|3|4|00068
+MU0680402|Manajemen Desain Produk|3|4|00068
+MU0680403|Analisis Data Bidang Studi|3|4|00068
+MU0680404|Praktik Lapangan Desain Produk|3|4|00068
+MU0680405|Kewirausahaan|2|4|00068
+MU0680406|Hukum dan Kebijakan|2|4|00068
+MU0680407|Bahasa Inggris Profesi|2|4|00068
+MU0680501|Pengembangan Desain Produk|3|5|00068
+MU0680502|Evaluasi Desain Produk|3|5|00068
+MU0680503|Pemodelan Sistem|3|5|00068
+MU0680504|Praktikum Lanjut Desain Produk|3|5|00068
+MU0680505|Etika Profesi|2|5|00068
+MU0680506|Kepemimpinan|2|5|00068
+MU0680507|Manajemen Proyek|2|5|00068
+MU0680601|Integrasi Keilmuan Desain Produk|3|6|00068
+MU0680602|Inovasi Desain Produk|3|6|00068
+MU0680603|Metodologi Penelitian|3|6|00068
+MU0680604|Studio Terapan Desain Produk|3|6|00068
+MU0680605|Analitik dan Pengambilan Keputusan|2|6|00068
+MU0680606|Pengembangan Karier|2|6|00068
+MU0680607|Pilihan Bidang Studi|2|6|00068
+MU0680701|Proyek Terapan Desain Produk|3|7|00068
+MU0680702|Seminar Bidang Studi|3|7|00068
+MU0680703|Riset Terapan|3|7|00068
+MU0680704|Praktik Profesional Desain Produk|3|7|00068
+MU0680705|Manajemen Mutu|2|7|00068
+MU0680706|Magang atau Praktik Industri|2|7|00068
+MU0680707|Proposal Penelitian|2|7|00068
+MU0680801|Seminar dan Pendalaman Desain Produk|3|8|00068
+MU0680802|Topik Khusus Desain Produk|3|8|00068
+MU0680803|Publikasi Ilmiah|3|8|00068
+MU0680804|Skripsi|3|8|00068
+MU0680805|Seminar Hasil|2|8|00068
+MU0680806|Inovasi Bidang Studi|2|8|00068
+MU0680807|Etika Penelitian|2|8|00068
+MU0690101|Pengantar Film dan Televisi|3|1|00069
+MU0690102|Konsep Dasar Film dan Televisi|3|1|00069
+MU0690103|Matematika Dasar untuk Film dan Televisi|3|1|00069
+MU0690104|Praktikum Dasar Film dan Televisi|3|1|00069
+MU0690105|Literasi Digital|2|1|00069
+MU0690106|Bahasa Indonesia Akademik|2|1|00069
+MU0690107|Pendidikan Pancasila|2|1|00069
+MU0690201|Teori dan Praktik Film dan Televisi|3|2|00069
+MU0690202|Metode Analisis Film dan Televisi|3|2|00069
+MU0690203|Statistika Dasar|3|2|00069
+MU0690204|Praktikum Film dan Televisi|3|2|00069
+MU0690205|Aplikasi Komputer|2|2|00069
+MU0690206|Bahasa Inggris Akademik|2|2|00069
+MU0690207|Kewarganegaraan|2|2|00069
+MU0690301|Analisis Lanjut Film dan Televisi|3|3|00069
+MU0690302|Perancangan Film dan Televisi|3|3|00069
+MU0690303|Metode Kuantitatif Terapan|3|3|00069
+MU0690304|Laboratorium Film dan Televisi|3|3|00069
+MU0690305|Komunikasi Akademik|2|3|00069
+MU0690306|Agama dan Etika|2|3|00069
+MU0690307|Kreativitas dan Inovasi|2|3|00069
+MU0690401|Aplikasi Terapan Film dan Televisi|3|4|00069
+MU0690402|Manajemen Film dan Televisi|3|4|00069
+MU0690403|Analisis Data Bidang Studi|3|4|00069
+MU0690404|Praktik Lapangan Film dan Televisi|3|4|00069
+MU0690405|Kewirausahaan|2|4|00069
+MU0690406|Hukum dan Kebijakan|2|4|00069
+MU0690407|Bahasa Inggris Profesi|2|4|00069
+MU0690501|Pengembangan Film dan Televisi|3|5|00069
+MU0690502|Evaluasi Film dan Televisi|3|5|00069
+MU0690503|Pemodelan Sistem|3|5|00069
+MU0690504|Praktikum Lanjut Film dan Televisi|3|5|00069
+MU0690505|Etika Profesi|2|5|00069
+MU0690506|Kepemimpinan|2|5|00069
+MU0690507|Manajemen Proyek|2|5|00069
+MU0690601|Integrasi Keilmuan Film dan Televisi|3|6|00069
+MU0690602|Inovasi Film dan Televisi|3|6|00069
+MU0690603|Metodologi Penelitian|3|6|00069
+MU0690604|Studio Terapan Film dan Televisi|3|6|00069
+MU0690605|Analitik dan Pengambilan Keputusan|2|6|00069
+MU0690606|Pengembangan Karier|2|6|00069
+MU0690607|Pilihan Bidang Studi|2|6|00069
+MU0690701|Proyek Terapan Film dan Televisi|3|7|00069
+MU0690702|Seminar Bidang Studi|3|7|00069
+MU0690703|Riset Terapan|3|7|00069
+MU0690704|Praktik Profesional Film dan Televisi|3|7|00069
+MU0690705|Manajemen Mutu|2|7|00069
+MU0690706|Magang atau Praktik Industri|2|7|00069
+MU0690707|Proposal Penelitian|2|7|00069
+MU0690801|Seminar dan Pendalaman Film dan Televisi|3|8|00069
+MU0690802|Topik Khusus Film dan Televisi|3|8|00069
+MU0690803|Publikasi Ilmiah|3|8|00069
+MU0690804|Skripsi|3|8|00069
+MU0690805|Seminar Hasil|2|8|00069
+MU0690806|Inovasi Bidang Studi|2|8|00069
+MU0690807|Etika Penelitian|2|8|00069
+MU0700101|Pengantar Manajemen Informatika|3|1|00070
+MU0700102|Konsep Dasar Manajemen Informatika|3|1|00070
+MU0700103|Matematika Dasar untuk Manajemen Informatika|3|1|00070
+MU0700104|Praktikum Dasar Manajemen Informatika|3|1|00070
+MU0700105|Literasi Digital|2|1|00070
+MU0700106|Bahasa Indonesia Akademik|2|1|00070
+MU0700107|Pendidikan Pancasila|2|1|00070
+MU0700201|Teori dan Praktik Manajemen Informatika|3|2|00070
+MU0700202|Metode Analisis Manajemen Informatika|3|2|00070
+MU0700203|Statistika Dasar|3|2|00070
+MU0700204|Praktikum Manajemen Informatika|3|2|00070
+MU0700205|Aplikasi Komputer|2|2|00070
+MU0700206|Bahasa Inggris Akademik|2|2|00070
+MU0700207|Kewarganegaraan|2|2|00070
+MU0700301|Analisis Lanjut Manajemen Informatika|3|3|00070
+MU0700302|Perancangan Manajemen Informatika|3|3|00070
+MU0700303|Metode Kuantitatif Terapan|3|3|00070
+MU0700304|Laboratorium Manajemen Informatika|3|3|00070
+MU0700305|Komunikasi Akademik|2|3|00070
+MU0700306|Agama dan Etika|2|3|00070
+MU0700307|Kreativitas dan Inovasi|2|3|00070
+MU0700401|Aplikasi Terapan Manajemen Informatika|3|4|00070
+MU0700402|Manajemen Manajemen Informatika|3|4|00070
+MU0700403|Analisis Data Bidang Studi|3|4|00070
+MU0700404|Praktik Lapangan Manajemen Informatika|3|4|00070
+MU0700405|Kewirausahaan|2|4|00070
+MU0700406|Hukum dan Kebijakan|2|4|00070
+MU0700407|Bahasa Inggris Profesi|2|4|00070
+MU0700501|Pengembangan Manajemen Informatika|3|5|00070
+MU0700502|Evaluasi Manajemen Informatika|3|5|00070
+MU0700503|Pemodelan Sistem|3|5|00070
+MU0700504|Praktikum Lanjut Manajemen Informatika|3|5|00070
+MU0700505|Etika Profesi|2|5|00070
+MU0700506|Kepemimpinan|2|5|00070
+MU0700507|Manajemen Proyek|2|5|00070
+MU0700601|Integrasi Keilmuan Manajemen Informatika|3|6|00070
+MU0700602|Inovasi Manajemen Informatika|3|6|00070
+MU0700603|Metodologi Penelitian|3|6|00070
+MU0700604|Studio Terapan Manajemen Informatika|3|6|00070
+MU0700605|Analitik dan Pengambilan Keputusan|2|6|00070
+MU0700606|Pengembangan Karier|2|6|00070
+MU0700607|Pilihan Bidang Studi|2|6|00070
+MU0700701|Proyek Terapan Manajemen Informatika|3|7|00070
+MU0700702|Seminar Bidang Studi|3|7|00070
+MU0700703|Riset Terapan|3|7|00070
+MU0700704|Praktik Profesional Manajemen Informatika|3|7|00070
+MU0700705|Manajemen Mutu|2|7|00070
+MU0700706|Magang atau Praktik Industri|2|7|00070
+MU0700707|Proposal Penelitian|2|7|00070
+MU0700801|Seminar dan Pendalaman Manajemen Informatika|3|8|00070
+MU0700802|Topik Khusus Manajemen Informatika|3|8|00070
+MU0700803|Publikasi Ilmiah|3|8|00070
+MU0700804|Skripsi|3|8|00070
+MU0700805|Seminar Hasil|2|8|00070
+MU0700806|Inovasi Bidang Studi|2|8|00070
+MU0700807|Etika Penelitian|2|8|00070
+MU0710101|Pengantar Akuntansi|3|1|00071
+MU0710102|Konsep Dasar Akuntansi|3|1|00071
+MU0710103|Matematika Dasar untuk Akuntansi|3|1|00071
+MU0710104|Praktikum Dasar Akuntansi|3|1|00071
+MU0710105|Literasi Digital|2|1|00071
+MU0710106|Bahasa Indonesia Akademik|2|1|00071
+MU0710107|Pendidikan Pancasila|2|1|00071
+MU0710201|Teori dan Praktik Akuntansi|3|2|00071
+MU0710202|Metode Analisis Akuntansi|3|2|00071
+MU0710203|Statistika Dasar|3|2|00071
+MU0710204|Praktikum Akuntansi|3|2|00071
+MU0710205|Aplikasi Komputer|2|2|00071
+MU0710206|Bahasa Inggris Akademik|2|2|00071
+MU0710207|Kewarganegaraan|2|2|00071
+MU0710301|Analisis Lanjut Akuntansi|3|3|00071
+MU0710302|Perancangan Akuntansi|3|3|00071
+MU0710303|Metode Kuantitatif Terapan|3|3|00071
+MU0710304|Laboratorium Akuntansi|3|3|00071
+MU0710305|Komunikasi Akademik|2|3|00071
+MU0710306|Agama dan Etika|2|3|00071
+MU0710307|Kreativitas dan Inovasi|2|3|00071
+MU0710401|Aplikasi Terapan Akuntansi|3|4|00071
+MU0710402|Manajemen Akuntansi|3|4|00071
+MU0710403|Analisis Data Bidang Studi|3|4|00071
+MU0710404|Praktik Lapangan Akuntansi|3|4|00071
+MU0710405|Kewirausahaan|2|4|00071
+MU0710406|Hukum dan Kebijakan|2|4|00071
+MU0710407|Bahasa Inggris Profesi|2|4|00071
+MU0710501|Pengembangan Akuntansi|3|5|00071
+MU0710502|Evaluasi Akuntansi|3|5|00071
+MU0710503|Pemodelan Sistem|3|5|00071
+MU0710504|Praktikum Lanjut Akuntansi|3|5|00071
+MU0710505|Etika Profesi|2|5|00071
+MU0710506|Kepemimpinan|2|5|00071
+MU0710507|Manajemen Proyek|2|5|00071
+MU0710601|Integrasi Keilmuan Akuntansi|3|6|00071
+MU0710602|Inovasi Akuntansi|3|6|00071
+MU0710603|Metodologi Penelitian|3|6|00071
+MU0710604|Studio Terapan Akuntansi|3|6|00071
+MU0710605|Analitik dan Pengambilan Keputusan|2|6|00071
+MU0710606|Pengembangan Karier|2|6|00071
+MU0710607|Pilihan Bidang Studi|2|6|00071
+MU0710701|Proyek Terapan Akuntansi|3|7|00071
+MU0710702|Seminar Bidang Studi|3|7|00071
+MU0710703|Riset Terapan|3|7|00071
+MU0710704|Praktik Profesional Akuntansi|3|7|00071
+MU0710705|Manajemen Mutu|2|7|00071
+MU0710706|Magang atau Praktik Industri|2|7|00071
+MU0710707|Proposal Penelitian|2|7|00071
+MU0710801|Seminar dan Pendalaman Akuntansi|3|8|00071
+MU0710802|Topik Khusus Akuntansi|3|8|00071
+MU0710803|Publikasi Ilmiah|3|8|00071
+MU0710804|Skripsi|3|8|00071
+MU0710805|Seminar Hasil|2|8|00071
+MU0710806|Inovasi Bidang Studi|2|8|00071
+MU0710807|Etika Penelitian|2|8|00071
+MU0720101|Pengantar Teknologi Rekayasa Perangkat Lunak|3|1|00072
+MU0720102|Konsep Dasar Teknologi Rekayasa Perangkat Lunak|3|1|00072
+MU0720103|Matematika Dasar untuk Teknologi Rekayasa Perangkat Lunak|3|1|00072
+MU0720104|Praktikum Dasar Teknologi Rekayasa Perangkat Lunak|3|1|00072
+MU0720105|Literasi Digital|2|1|00072
+MU0720106|Bahasa Indonesia Akademik|2|1|00072
+MU0720107|Pendidikan Pancasila|2|1|00072
+MU0720201|Teori dan Praktik Teknologi Rekayasa Perangkat Lunak|3|2|00072
+MU0720202|Metode Analisis Teknologi Rekayasa Perangkat Lunak|3|2|00072
+MU0720203|Statistika Dasar|3|2|00072
+MU0720204|Praktikum Teknologi Rekayasa Perangkat Lunak|3|2|00072
+MU0720205|Aplikasi Komputer|2|2|00072
+MU0720206|Bahasa Inggris Akademik|2|2|00072
+MU0720207|Kewarganegaraan|2|2|00072
+MU0720301|Analisis Lanjut Teknologi Rekayasa Perangkat Lunak|3|3|00072
+MU0720302|Perancangan Teknologi Rekayasa Perangkat Lunak|3|3|00072
+MU0720303|Metode Kuantitatif Terapan|3|3|00072
+MU0720304|Laboratorium Teknologi Rekayasa Perangkat Lunak|3|3|00072
+MU0720305|Komunikasi Akademik|2|3|00072
+MU0720306|Agama dan Etika|2|3|00072
+MU0720307|Kreativitas dan Inovasi|2|3|00072
+MU0720401|Aplikasi Terapan Teknologi Rekayasa Perangkat Lunak|3|4|00072
+MU0720402|Manajemen Teknologi Rekayasa Perangkat Lunak|3|4|00072
+MU0720403|Analisis Data Bidang Studi|3|4|00072
+MU0720404|Praktik Lapangan Teknologi Rekayasa Perangkat Lunak|3|4|00072
+MU0720405|Kewirausahaan|2|4|00072
+MU0720406|Hukum dan Kebijakan|2|4|00072
+MU0720407|Bahasa Inggris Profesi|2|4|00072
+MU0720501|Pengembangan Teknologi Rekayasa Perangkat Lunak|3|5|00072
+MU0720502|Evaluasi Teknologi Rekayasa Perangkat Lunak|3|5|00072
+MU0720503|Pemodelan Sistem|3|5|00072
+MU0720504|Praktikum Lanjut Teknologi Rekayasa Perangkat Lunak|3|5|00072
+MU0720505|Etika Profesi|2|5|00072
+MU0720506|Kepemimpinan|2|5|00072
+MU0720507|Manajemen Proyek|2|5|00072
+MU0720601|Integrasi Keilmuan Teknologi Rekayasa Perangkat Lunak|3|6|00072
+MU0720602|Inovasi Teknologi Rekayasa Perangkat Lunak|3|6|00072
+MU0720603|Metodologi Penelitian|3|6|00072
+MU0720604|Studio Terapan Teknologi Rekayasa Perangkat Lunak|3|6|00072
+MU0720605|Analitik dan Pengambilan Keputusan|2|6|00072
+MU0720606|Pengembangan Karier|2|6|00072
+MU0720607|Pilihan Bidang Studi|2|6|00072
+MU0720701|Proyek Terapan Teknologi Rekayasa Perangkat Lunak|3|7|00072
+MU0720702|Seminar Bidang Studi|3|7|00072
+MU0720703|Riset Terapan|3|7|00072
+MU0720704|Praktik Profesional Teknologi Rekayasa Perangkat Lunak|3|7|00072
+MU0720705|Manajemen Mutu|2|7|00072
+MU0720706|Magang atau Praktik Industri|2|7|00072
+MU0720707|Proposal Penelitian|2|7|00072
+MU0720801|Seminar dan Pendalaman Teknologi Rekayasa Perangkat Lunak|3|8|00072
+MU0720802|Topik Khusus Teknologi Rekayasa Perangkat Lunak|3|8|00072
+MU0720803|Publikasi Ilmiah|3|8|00072
+MU0720804|Skripsi|3|8|00072
+MU0720805|Seminar Hasil|2|8|00072
+MU0720806|Inovasi Bidang Studi|2|8|00072
+MU0720807|Etika Penelitian|2|8|00072
+MU0730101|Pengantar Akuntansi Sektor Publik|3|1|00073
+MU0730102|Konsep Dasar Akuntansi Sektor Publik|3|1|00073
+MU0730103|Matematika Dasar untuk Akuntansi Sektor Publik|3|1|00073
+MU0730104|Praktikum Dasar Akuntansi Sektor Publik|3|1|00073
+MU0730105|Literasi Digital|2|1|00073
+MU0730106|Bahasa Indonesia Akademik|2|1|00073
+MU0730107|Pendidikan Pancasila|2|1|00073
+MU0730201|Teori dan Praktik Akuntansi Sektor Publik|3|2|00073
+MU0730202|Metode Analisis Akuntansi Sektor Publik|3|2|00073
+MU0730203|Statistika Dasar|3|2|00073
+MU0730204|Praktikum Akuntansi Sektor Publik|3|2|00073
+MU0730205|Aplikasi Komputer|2|2|00073
+MU0730206|Bahasa Inggris Akademik|2|2|00073
+MU0730207|Kewarganegaraan|2|2|00073
+MU0730301|Analisis Lanjut Akuntansi Sektor Publik|3|3|00073
+MU0730302|Perancangan Akuntansi Sektor Publik|3|3|00073
+MU0730303|Metode Kuantitatif Terapan|3|3|00073
+MU0730304|Laboratorium Akuntansi Sektor Publik|3|3|00073
+MU0730305|Komunikasi Akademik|2|3|00073
+MU0730306|Agama dan Etika|2|3|00073
+MU0730307|Kreativitas dan Inovasi|2|3|00073
+MU0730401|Aplikasi Terapan Akuntansi Sektor Publik|3|4|00073
+MU0730402|Manajemen Akuntansi Sektor Publik|3|4|00073
+MU0730403|Analisis Data Bidang Studi|3|4|00073
+MU0730404|Praktik Lapangan Akuntansi Sektor Publik|3|4|00073
+MU0730405|Kewirausahaan|2|4|00073
+MU0730406|Hukum dan Kebijakan|2|4|00073
+MU0730407|Bahasa Inggris Profesi|2|4|00073
+MU0730501|Pengembangan Akuntansi Sektor Publik|3|5|00073
+MU0730502|Evaluasi Akuntansi Sektor Publik|3|5|00073
+MU0730503|Pemodelan Sistem|3|5|00073
+MU0730504|Praktikum Lanjut Akuntansi Sektor Publik|3|5|00073
+MU0730505|Etika Profesi|2|5|00073
+MU0730506|Kepemimpinan|2|5|00073
+MU0730507|Manajemen Proyek|2|5|00073
+MU0730601|Integrasi Keilmuan Akuntansi Sektor Publik|3|6|00073
+MU0730602|Inovasi Akuntansi Sektor Publik|3|6|00073
+MU0730603|Metodologi Penelitian|3|6|00073
+MU0730604|Studio Terapan Akuntansi Sektor Publik|3|6|00073
+MU0730605|Analitik dan Pengambilan Keputusan|2|6|00073
+MU0730606|Pengembangan Karier|2|6|00073
+MU0730607|Pilihan Bidang Studi|2|6|00073
+MU0730701|Proyek Terapan Akuntansi Sektor Publik|3|7|00073
+MU0730702|Seminar Bidang Studi|3|7|00073
+MU0730703|Riset Terapan|3|7|00073
+MU0730704|Praktik Profesional Akuntansi Sektor Publik|3|7|00073
+MU0730705|Manajemen Mutu|2|7|00073
+MU0730706|Magang atau Praktik Industri|2|7|00073
+MU0730707|Proposal Penelitian|2|7|00073
+MU0730801|Seminar dan Pendalaman Akuntansi Sektor Publik|3|8|00073
+MU0730802|Topik Khusus Akuntansi Sektor Publik|3|8|00073
+MU0730803|Publikasi Ilmiah|3|8|00073
+MU0730804|Skripsi|3|8|00073
+MU0730805|Seminar Hasil|2|8|00073
+MU0730806|Inovasi Bidang Studi|2|8|00073
+MU0730807|Etika Penelitian|2|8|00073

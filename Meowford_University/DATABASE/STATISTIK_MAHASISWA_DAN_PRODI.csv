@@ -1,0 +1,103 @@
+jenis_ringkasan,kode,nama,jumlah_program_studi,jumlah_mahasiswa_tercatat,jumlah_mahasiswa_aktif,sumber_data,snapshot
+FAKULTAS,FT,Fakultas Teknik,13,7800,2912,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+FAKULTAS,FEB,Fakultas Ekonomi dan Bisnis,7,6200,2298,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+FAKULTAS,FH,Fakultas Hukum,3,3000,1101,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+FAKULTAS,FISIP,Fakultas Ilmu Sosial dan Ilmu Politik,6,4400,1668,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+FAKULTAS,FK,Fakultas Kedokteran,3,2800,985,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+FAKULTAS,FIKES,Fakultas Ilmu Kesehatan,8,5200,1855,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+FAKULTAS,FKIP,Fakultas Keguruan dan Ilmu Pendidikan,10,6600,2511,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+FAKULTAS,FAPERTA,Fakultas Pertanian,7,3900,1427,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+FAKULTAS,FST,Fakultas Sains dan Teknologi,7,4300,1546,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+FAKULTAS,FPSI,Fakultas Psikologi,2,2300,850,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+FAKULTAS,FDKV,Fakultas Desain dan Industri Kreatif,3,1900,729,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+FAKULTAS,FV,Fakultas Vokasi,4,1600,570,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FT01,Teknik Sipil,1,900,340,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FT02,Teknik Mesin,1,700,274,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FT03,Teknik Industri,1,800,282,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FT04,Teknik Kimia,1,500,186,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FT05,Arsitektur,1,800,303,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FT06,Teknik Elektro,1,800,295,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FT07,Teknik Informatika,1,1300,483,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FT08,Sistem Informasi,1,800,309,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FT09,Teknik Material,1,350,135,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FT10,Teknik Logistik,1,450,164,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FT11,Magister Teknik Sipil,1,180,62,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FT12,Magister Teknologi Informasi,1,140,43,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FT13,Doktor Ilmu Teknik,1,80,36,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FEB01,Manajemen,1,2700,1005,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FEB02,Akuntansi,1,1800,666,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FEB03,Ekonomi Pembangunan,1,900,339,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FEB04,Bisnis Digital,1,500,184,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FEB05,Magister Manajemen,1,200,68,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FEB06,Magister Akuntansi,1,70,27,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FEB07,Doktor Ilmu Ekonomi,1,30,9,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FH01,Ilmu Hukum,1,2600,956,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FH02,Magister Hukum,1,300,109,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FH03,Doktor Ilmu Hukum,1,100,36,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FISIP01,Administrasi Publik,1,1250,472,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FISIP02,Ilmu Komunikasi,1,1100,399,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FISIP03,Ilmu Politik,1,600,243,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FISIP04,Sosiologi,1,650,241,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FISIP05,Hubungan Internasional,1,500,207,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FISIP06,Magister Administrasi Publik,1,300,106,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FK01,Pendidikan Dokter,1,1900,663,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FK02,Profesi Dokter,1,700,255,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FK03,Magister Ilmu Biomedis,1,200,67,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FIKES01,Keperawatan,1,1400,531,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FIKES02,Kebidanan,1,650,229,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FIKES03,Kesehatan Masyarakat,1,1100,362,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FIKES04,Gizi,1,600,213,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FIKES05,Farmasi,1,650,242,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FIKES06,Profesi Ners,1,450,154,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FIKES07,Profesi Bidan,1,150,56,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FIKES08,Magister Kesehatan Masyarakat,1,200,68,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FKIP01,Pendidikan Matematika,1,650,244,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FKIP02,Pendidikan Bahasa Inggris,1,700,254,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FKIP03,Pendidikan Bahasa Indonesia,1,650,237,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FKIP04,Pendidikan Biologi,1,550,218,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FKIP05,Pendidikan Guru Sekolah Dasar,1,1900,724,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FKIP06,Pendidikan Anak Usia Dini,1,450,170,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FKIP07,Pendidikan Jasmani,1,750,292,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FKIP08,Bimbingan dan Konseling,1,550,207,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FKIP09,Magister Teknologi Pendidikan,1,250,106,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FKIP10,Magister Pendidikan Bahasa,1,150,59,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FAPERTA01,Agroteknologi,1,900,349,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FAPERTA02,Agribisnis,1,1000,355,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FAPERTA03,Peternakan,1,600,224,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FAPERTA04,Budidaya Perairan,1,450,166,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FAPERTA05,Ilmu Kelautan,1,350,127,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FAPERTA06,Kehutanan,1,350,116,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FAPERTA07,Magister Agribisnis,1,250,90,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FST01,Matematika,1,500,169,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FST02,Biologi,1,650,229,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FST03,Kimia,1,550,189,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FST04,Fisika,1,400,152,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FST05,Statistika,1,800,289,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FST06,Sains Data,1,1000,375,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FST07,Magister Sains Data,1,400,143,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FPSI01,Psikologi,1,2000,727,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FPSI02,Magister Psikologi,1,300,123,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FDKV01,Desain Komunikasi Visual,1,1000,375,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FDKV02,Desain Produk,1,500,200,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FDKV03,Film dan Televisi,1,400,154,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FV01,Manajemen Informatika,1,450,164,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FV02,Akuntansi,1,400,143,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FV03,Teknologi Rekayasa Perangkat Lunak,1,450,154,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+PRODI,FV04,Akuntansi Sektor Publik,1,300,109,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+JENJANG,D3,Diploma Tiga,2,850,307,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+JENJANG,D4,Sarjana Terapan,2,750,263,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+JENJANG,S1,Sarjana,50,43950,16265,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+JENJANG,Profesi,Profesi,3,1300,465,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+JENJANG,S2,Magister,13,2940,1071,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+JENJANG,S3,Doktor,3,210,81,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30
+STATUS,Aktif,Aktif,,18452,18452,INTERNAL MU - rekap mahasiswa.txt,2026-09-30
+STATUS,Cuti Akademik,Cuti Akademik,,1291,0,INTERNAL MU - rekap mahasiswa.txt,2026-09-30
+STATUS,Evaluasi Studi,Evaluasi Studi,,2064,0,INTERNAL MU - rekap mahasiswa.txt,2026-09-30
+STATUS,Gagal Studi/Drop Out,Gagal Studi/Drop Out,,3138,0,INTERNAL MU - rekap mahasiswa.txt,2026-09-30
+STATUS,Lulus,Lulus,,15977,0,INTERNAL MU - rekap mahasiswa.txt,2026-09-30
+STATUS,Mengundurkan Diri,Mengundurkan Diri,,1125,0,INTERNAL MU - rekap mahasiswa.txt,2026-09-30
+STATUS,Pindah,Pindah,,1096,0,INTERNAL MU - rekap mahasiswa.txt,2026-09-30
+STATUS,Terdaftar,Terdaftar,,3383,0,INTERNAL MU - rekap mahasiswa.txt,2026-09-30
+STATUS,Terminal Kuliah,Terminal Kuliah,,463,0,INTERNAL MU - rekap mahasiswa.txt,2026-09-30
+STATUS,Tidak Terdaftar,Tidak Terdaftar,,3011,0,INTERNAL MU - rekap mahasiswa.txt,2026-09-30
+UNIVERSITAS,MU,Meowford University,73,50000,18452,INTERNAL MU - rekap mahasiswa.txt dan prodi.txt,2026-09-30

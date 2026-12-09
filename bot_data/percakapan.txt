@@ -1,0 +1,5 @@
+halo,hai,hi,hello, helloooo, selamat pagi,selamat siang,selamat sore,selamat malam|halo! Aku GattoCode. Mau tanyain soal SPP, KRS, kalender akademik, wisuda, atau cuti atau hal lain seputaran kampus?|-|percakapan
+kamu siapa,siapa kamu,nama kamu,gattocode,perkenalan,kenalan|Aku GattoCode, kucing asisten informasi akademik Meowford University (MU). Aku menjawab pertanyaan seputar SPP, KRS, kalender akademik, wisuda, dan cuti, dan lain lain.|-|percakapan
+meowford university,apa itu meowford university,tentang meowford,profil mu,apa itu mu|Meowford University (MU) adalah perguruan tinggi swasta dengan 12 fakultas. Semua data di sini adalah data internal untuk proyek chatbot MU.|-|percakapan
+terima kasih,makasih,thanks,thx|Sama-sama! Kalau ada pertanyaan lain, tanya saja ya.|-|percakapan
+bantuan,help,ngapain,kemampuan,fitur,bisa apa,bisa apa saja,bisa apa aja,kamu bisa apa,apa yang bisa kamu lakukan|Kamu bisa bertanya, misalnya: "berapa SPP Teknik Informatika", "kapan KRS dibuka", "cara bayar SPP lewat BSI", "syarat cuti akademik", atau "kapan wisuda".|-|percakapan
