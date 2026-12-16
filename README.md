@@ -528,18 +528,16 @@ sudo apt install -y curl jq
 
 ### 8.2 Clone the Repository
 
-After the project has been published to GitHub, clone the repository:
+Clone the GattoCode repository:
 
 ```bash
 git clone https://github.com/icyHollow2627/gattocode.git
 ```
 
-Replace `YOUR_USERNAME` and `YOUR_REPOSITORY` with the actual GitHub account and repository name.
-
 Navigate to the project directory:
 
 ```bash
-cd YOUR_REPOSITORY
+cd gattocode
 ```
 
 ### 8.3 Generate the Sample Datasets
@@ -648,11 +646,44 @@ Example:
 FONT_RATIO=0.40 LOGO_SIZE=27x18 ./gattocode.sh
 ```
 
-Additional visual customization, such as background images, font selection, transparency, and tab colors, depends on the terminal emulator.
+The variables above control rendering inside GattoCode. The font, terminal colors, background image, tab appearance, and profile icon are controlled separately by the Windows Terminal profile.
 
-Windows Terminal users can optionally create a dedicated GattoCode profile through `settings.json`.
+### 9.3 Windows Terminal Profile
 
-This customization is not required to run GattoCode on Linux.
+The animated background used by the GattoCode interface is shown below. The same GIF is configured as the Windows Terminal profile background.
+
+![GattoCode animated background preview](bg/menu.gif)
+
+When running GattoCode through WSL Ubuntu in Windows Terminal, use the GattoCode profile below. This is the profile configuration corresponding to the UI design described in this documentation. Add the object to the `profiles.list` array in Windows Terminal's `settings.json`; do not replace the entire settings file.
+
+```json
+{
+  "name": "GattoCode",
+  "guid": "{9c5c39a8-646f-5ab3-94be-fea540881ea5}",
+  "commandline": "wsl.exe -d Ubuntu -- bash -lc \"cd /home/icyhollow/gattocode && FONT_RATIO=0.40 LOGO_SIZE=27x18 ./gattocode.sh\"",
+  "icon": "\\\\wsl.localhost\\Ubuntu\\home\\icyhollow\\gattocode\\assets\\logo.png",
+  "tabTitle": "gattocode",
+  "tabColor": "#F9F1A5",
+  "font": {
+    "face": "Press Start 2P",
+    "size": 11,
+    "features": { "calt": 0, "liga": 0 }
+  },
+  "foreground": "#F5E6CC",
+  "background": "#120C0A",
+  "backgroundImage": "\\\\wsl.localhost\\Ubuntu\\home\\icyhollow\\gattocode\\bg\\menu.gif",
+  "backgroundImageOpacity": 0.31,
+  "backgroundImageStretchMode": "uniformToFill",
+  "backgroundImageAlignment": "center",
+  "padding": "24",
+  "opacity": 100,
+  "elevate": false
+}
+```
+
+The profile starts GattoCode automatically in WSL Ubuntu and applies the font, colors, animated background, icon, and tab settings specified by the UI design. Keep these values aligned with the UI design so the Windows Terminal appearance remains consistent. The profile is specific to Windows Terminal; it is not needed to run GattoCode directly in a Linux terminal.
+
+Make sure the `Press Start 2P` font is installed in Windows and that the repository remains at `/home/icyhollow/gattocode` in WSL Ubuntu, as specified by the profile.
 
 ---
 
@@ -1272,18 +1303,16 @@ sudo apt install -y curl jq
 
 ### 8.2 Clone the Repository
 
-Setelah proyek dipublikasikan ke GitHub, clone repository:
+Clone repository GattoCode:
 
 ```bash
 git clone https://github.com/icyHollow2627/gattocode.git
 ```
 
-Ganti `YOUR_USERNAME` dan `YOUR_REPOSITORY` dgn akun GitHub dan nama repository yg sebenarnya.
-
 Masuk ke directory proyek:
 
 ```bash
-cd YOUR_REPOSITORY
+cd gattocode
 ```
 
 ### 8.3 Generate the Sample Datasets
@@ -1392,11 +1421,44 @@ Contoh:
 FONT_RATIO=0.40 LOGO_SIZE=27x18 ./gattocode.sh
 ```
 
-Kustomisasi visual tambahan, kayak gambar latar, pemilihan font, transparansi, dan warna tab, bergantung pada emulator terminal yg digunakan.
+Variabel di atas mengatur rendering di dalam GattoCode. Sementara itu, font, warna terminal, gambar latar, tampilan tab, dan ikon profil diatur secara terpisah melalui profil Windows Terminal.
 
-user Windows Terminal bisa secara opsional membuat profil GattoCode tersendiri melalui `settings.json`.
+### 9.3 Windows Terminal Profile
 
-Kustomisasi ini gak diperlukan untuk menjalankan GattoCode di Linux.
+Latar animasi yang digunakan pada tampilan GattoCode ditampilkan di bawah ini. GIF yang sama juga dipasang sebagai background pada profil Windows Terminal.
+
+![Pratinjau background animasi GattoCode](bg/menu.gif)
+
+Saat menjalankan GattoCode melalui WSL Ubuntu di Windows Terminal, gunakan profil GattoCode berikut. Konfigurasi ini merupakan profil yang sesuai dengan rancangan UI Design yang dijelaskan dalam dokumentasi ini. Tambahkan objek tersebut ke dalam array `profiles.list` pada `settings.json` Windows Terminal; jangan mengganti seluruh isi file pengaturan.
+
+```json
+{
+  "name": "GattoCode",
+  "guid": "{9c5c39a8-646f-5ab3-94be-fea540881ea5}",
+  "commandline": "wsl.exe -d Ubuntu -- bash -lc \"cd /home/icyhollow/gattocode && FONT_RATIO=0.40 LOGO_SIZE=27x18 ./gattocode.sh\"",
+  "icon": "\\\\wsl.localhost\\Ubuntu\\home\\icyhollow\\gattocode\\assets\\logo.png",
+  "tabTitle": "gattocode",
+  "tabColor": "#F9F1A5",
+  "font": {
+    "face": "Press Start 2P",
+    "size": 11,
+    "features": { "calt": 0, "liga": 0 }
+  },
+  "foreground": "#F5E6CC",
+  "background": "#120C0A",
+  "backgroundImage": "\\\\wsl.localhost\\Ubuntu\\home\\icyhollow\\gattocode\\bg\\menu.gif",
+  "backgroundImageOpacity": 0.31,
+  "backgroundImageStretchMode": "uniformToFill",
+  "backgroundImageAlignment": "center",
+  "padding": "24",
+  "opacity": 100,
+  "elevate": false
+}
+```
+
+Profil ini menjalankan GattoCode secara otomatis di WSL Ubuntu dan menerapkan font, warna, latar animasi, ikon, serta pengaturan tab sesuai rancangan UI Design. Pertahankan nilai konfigurasi tersebut agar tampilan Windows Terminal tetap konsisten dengan rancangan antarmuka. Profil ini khusus untuk Windows Terminal dan tidak diperlukan untuk menjalankan GattoCode langsung di terminal Linux.
+
+Pastikan font `Press Start 2P` sudah terpasang di Windows dan repository berada di `/home/icyhollow/gattocode` pada WSL Ubuntu, sesuai path yang digunakan dalam profil.
 
 ---
 
