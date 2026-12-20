@@ -19,7 +19,7 @@
 ## 1. OVERVIEW
 **GattoCode** is a **Bash-based academic information assistant designed to run in a Linux terminal environment**.
 
-It combines a local information retrieval system with optional AI integration to provide conversational access to academic and university-related information from **Meowford University (MU)**.
+It combines a local information retrieval system with optional AI integration to provide conversational access to academic and university-related information from **the simulated Meowford University (MU)**.
 
 The application uses Bash as its primary programming language and AWK-based search engines to process user queries, retrieve relevant information, and generate responses. An optional AI-powered mode, integrated through the Groq API, provides more flexible response generation using retrieved database information as context.
 
@@ -196,135 +196,64 @@ The data generation pipeline is independent of the chatbot's runtime process. It
 
 ## 5. DIRECTORY STRUCTURE
 
-The project is organized into several directories, each responsible for a different part of the application.
+Only the main runtime, database, generator, tests, and published landing-page source are shown below. Generated student datasets and local chat history are created or maintained locally and are not repository source files.
 
 ```text
 gattocode/
-│
-├── README.md
 ├── gattocode.sh
 ├── gattocode_prototype.sh
-│
+├── README.md
+├── LICENSE
 ├── bot_data/
 │   ├── gattocode_core.sh
 │   ├── data_engine.awk
 │   ├── faq_engine.awk
 │   ├── kamus_sinonim.txt
 │   └── percakapan.txt
-│
 ├── Meowford_University/
 │   ├── AUDIT_KELENGKAPAN_MATA_KULIAH.txt
-│   │
 │   └── DATABASE/
-│       ├── DIREKTORI_FAKULTAS_DAN_PROGRAM_STUDI.csv
-│       ├── STATISTIK_MAHASISWA_DAN_PRODI.csv
-│       ├── TARIF_SPP_SEMUA_PROGRAM_STUDI.csv
-│       ├── DOSEN_PER_PRODI.csv
-│       ├── KURIKULUM_MATA_KULIAH_PER_PRODI.csv
-│       ├── JADWAL_KULIAH_PER_PRODI_PER_SEMESTER.csv
-│       ├── UKM_MEOWFORD.txt
-│       ├── FAQ KRS.txt
-│       ├── FAQ beasiswa.txt
-│       └── ...
-│
+│       └── CSV and TXT academic knowledge sources
 ├── meowford_generator/
 │   ├── generate_data.sh
 │   ├── enrich_database.sh
 │   ├── verify_data.sh
 │   ├── rekap_statistik.sh
 │   ├── sinkronkan_database.sh
-│   ├── test_reproducibility.sh
-│   ├── katalog_topik_prodi.txt
-│   │
-│   └── data/
-│       ├── prodi.txt
-│       ├── matakuliah.txt
-│       ├── mahasiswa.txt
-│       ├── nilai.txt
-│       └── ips.txt
-│
+│   └── test_reproducibility.sh
 ├── assets/
-│   └── logo.png
-│
+│   └── logo.png and terminal mascot assets
 ├── bg/
 │   └── menu.gif
-│
-├── history/
-│   └── chat.tsv
-│
 ├── tests/
 │   ├── uji_faq.sh
 │   ├── kasus_pertanyaan.txt
 │   └── kasus_data.txt
-│
-└── .gitignore
+└── site/
+    └── index.html
 ```
 
-### 5.1 Main Application
+### 5.1 Main Application and Search Components
 
-| File | Description |
+| Component | Responsibility |
 |---|---|
-| `gattocode.sh` | Main application launcher. Handles the terminal interface, menu navigation, user interaction, and response display. |
+| `gattocode.sh` | Main terminal interface, menu navigation, chat interaction, and output formatting. |
 | `gattocode_prototype.sh` | Prototype version of the application that shares the same core processing logic. |
+| `bot_data/gattocode_core.sh` | Database paths, query routing, retrieval orchestration, response modes, Groq integration, and local history handling. |
+| `bot_data/data_engine.awk` | Structured retrieval from CSV datasets. |
+| `bot_data/faq_engine.awk` | FAQ retrieval from text sources, including normalization, synonyms, typo tolerance, and relevance scoring. |
 
-### 5.2 Bot Data
+### 5.2 Database and Generated Data
 
-The `bot_data/` directory contains the chatbot's core components.
+`Meowford_University/DATABASE/` contains the project's simulated academic knowledge base in CSV and TXT formats. The generator creates additional student and supporting datasets in `meowford_generator/data/`; that generated directory is excluded from Git and must be recreated after cloning.
 
-| File | Description |
-|---|---|
-| `gattocode_core.sh` | Central application logic, database configuration, query routing, response handling, and Groq API integration. |
-| `data_engine.awk` | Processes and searches structured academic data stored in CSV files. |
-| `faq_engine.awk` | Performs keyword-based retrieval from text-based FAQ sources. |
-| `kamus_sinonim.txt` | Contains synonym mappings used during query normalization. |
-| `percakapan.txt` | Provides additional conversational and FAQ reference data. |
+### 5.3 Supporting Components
 
-### 5.3 Meowford University Database
-
-The `Meowford_University/DATABASE/` directory contains the knowledge base used by GattoCode.
-
-It includes structured datasets and text-based information covering:
-
-- University and faculty profiles.
-- Study programs and academic statistics.
-- Student records and academic status.
-- Tuition fees and other academic costs.
-- Lecturer information and academic responsibilities.
-- Course curricula and class schedules.
-- Admission pathways and enrollment quotas.
-- Academic calendars.
-- Scholarships and academic services.
-- Student organizations and extracurricular activities.
-- Academic administration and university contacts.
-
-The database uses CSV and TXT formats to organize information according to its purpose.
-
-`AUDIT_KELENGKAPAN_MATA_KULIAH.txt` is a supporting audit report located outside the runtime database directory.
-
-### 5.4 Meowford Generator
-
-The `meowford_generator/` directory contains utilities for generating, enriching, and validating academic datasets.
-
-| File | Description |
-|---|---|
-| `generate_data.sh` | Generates sample student, course, grade, and academic datasets. |
-| `enrich_database.sh` | Generates additional academic datasets and enriches existing database records. |
-| `verify_data.sh` | Validates dataset structure and consistency. |
-| `rekap_statistik.sh` | Produces statistical summaries from generated datasets. |
-| `sinkronkan_database.sh` | Coordinates the complete data generation, enrichment, and verification pipeline. |
-| `test_reproducibility.sh` | Tests the reproducibility of the data generation process. |
-| `katalog_topik_prodi.txt` | Provides reference topics for study programs during data enrichment. |
-
-**Note:** The `meowford_generator/data/` directory is excluded by `.gitignore`. Its contents must be generated locally after cloning the repository.
-
-### 5.5 Assets, History, and Tests
-
-| Directory | Description |
-|---|---|
-| `assets/` | Stores application logos and visual assets. |
-| `bg/` | Contains background images used by the terminal presentation. |
-| `history/` | Stores local conversation history in TSV format. |
-| `tests/` | Contains automated FAQ and structured-data test scripts and test cases. |
+- `meowford_generator/`: dataset generation, enrichment, validation, summaries, and reproducibility checks.
+- `assets/` and `bg/`: logo, mascot artwork, and terminal background.
+- `tests/`: FAQ and structured-data test cases and runner.
+- `site/index.html`: static project landing page source.
+- `history/chat.tsv`: local conversation history created/used by the application; it is runtime data, not documentation or a source-code component.
 
 ---
 
@@ -794,7 +723,7 @@ The test suite checks FAQ retrieval, variations of user questions, structured-da
 ## 1. OVERVIEW
 **GattoCode** adalah **asisten informasi akademik berbasis Bash yg dirancang untuk berjalan di lingkungan terminal Linux**.
 
-GattoCode menggabungkan sistem pencarian informasi lokal dgn integrasi AI opsional untuk menyediakan akses percakapan ke informasi akademik dan kampus dari **Meowford University (MU)**.
+GattoCode menggabungkan sistem pencarian informasi lokal dgn integrasi AI opsional untuk menyediakan akses percakapan ke informasi akademik dan kampus dari **the simulated Meowford University (MU)**.
 
 Aplikasi ini pakai Bash sebagai bahasa pemrograman utama dan search enggine berbasis AWK untuk memproses pertanyaan user, mengambil informasi yg relevan, dan menghasilkan jawaban. Mode opsional berbasis AI, yg terintegrasi melalui Groq API, menghasilkan jawaban yg lebih fleksibel dgn memanfaatkan informasi database hasil pencarian sebagai konteks.
 
@@ -971,135 +900,64 @@ Pipeline pembuatan data berjalan independen dari proses runtime chatbot. Pipelin
 
 ## 5. DIRECTORY STRUCTURE
 
-Proyek ini diorganisasi ke dalam beberapa directory, masing-masing bertanggung jawab atas bagian aplikasi yg berbeda.
+Only the main runtime, database, generator, tests, and published landing-page source are shown below. Generated student datasets and local chat history are created or maintained locally and are not repository source files.
 
 ```text
 gattocode/
-│
-├── README.md
 ├── gattocode.sh
 ├── gattocode_prototype.sh
-│
+├── README.md
+├── LICENSE
 ├── bot_data/
 │   ├── gattocode_core.sh
 │   ├── data_engine.awk
 │   ├── faq_engine.awk
 │   ├── kamus_sinonim.txt
 │   └── percakapan.txt
-│
 ├── Meowford_University/
 │   ├── AUDIT_KELENGKAPAN_MATA_KULIAH.txt
-│   │
 │   └── DATABASE/
-│       ├── DIREKTORI_FAKULTAS_DAN_PROGRAM_STUDI.csv
-│       ├── STATISTIK_MAHASISWA_DAN_PRODI.csv
-│       ├── TARIF_SPP_SEMUA_PROGRAM_STUDI.csv
-│       ├── DOSEN_PER_PRODI.csv
-│       ├── KURIKULUM_MATA_KULIAH_PER_PRODI.csv
-│       ├── JADWAL_KULIAH_PER_PRODI_PER_SEMESTER.csv
-│       ├── UKM_MEOWFORD.txt
-│       ├── FAQ KRS.txt
-│       ├── FAQ beasiswa.txt
-│       └── ...
-│
+│       └── CSV and TXT academic knowledge sources
 ├── meowford_generator/
 │   ├── generate_data.sh
 │   ├── enrich_database.sh
 │   ├── verify_data.sh
 │   ├── rekap_statistik.sh
 │   ├── sinkronkan_database.sh
-│   ├── test_reproducibility.sh
-│   ├── katalog_topik_prodi.txt
-│   │
-│   └── data/
-│       ├── prodi.txt
-│       ├── matakuliah.txt
-│       ├── mahasiswa.txt
-│       ├── nilai.txt
-│       └── ips.txt
-│
+│   └── test_reproducibility.sh
 ├── assets/
-│   └── logo.png
-│
+│   └── logo.png and terminal mascot assets
 ├── bg/
 │   └── menu.gif
-│
-├── history/
-│   └── chat.tsv
-│
 ├── tests/
 │   ├── uji_faq.sh
 │   ├── kasus_pertanyaan.txt
 │   └── kasus_data.txt
-│
-└── .gitignore
+└── site/
+    └── index.html
 ```
 
-### 5.1 Main Application
+### 5.1 Main Application and Search Components
 
-| File | Deskripsi |
+| Component | Responsibility |
 |---|---|
-| `gattocode.sh` | Launcher utama aplikasi. Menangani UI terminal, navigasi menu, interaksi user, dan tampilan jawaban. |
-| `gattocode_prototype.sh` | Versi prototipe aplikasi yg pakai logika pemrosesan inti yg sama. |
+| `gattocode.sh` | Main terminal interface, menu navigation, chat interaction, and output formatting. |
+| `gattocode_prototype.sh` | Prototype version of the application that shares the same core processing logic. |
+| `bot_data/gattocode_core.sh` | Database paths, query routing, retrieval orchestration, response modes, Groq integration, and local history handling. |
+| `bot_data/data_engine.awk` | Structured retrieval from CSV datasets. |
+| `bot_data/faq_engine.awk` | FAQ retrieval from text sources, including normalization, synonyms, typo tolerance, and relevance scoring. |
 
-### 5.2 Bot Data
+### 5.2 Database and Generated Data
 
-Directory `bot_data/` berisi komponen inti chatbot.
+`Meowford_University/DATABASE/` contains the project's simulated academic knowledge base in CSV and TXT formats. The generator creates additional student and supporting datasets in `meowford_generator/data/`; that generated directory is excluded from Git and must be recreated after cloning.
 
-| File | Deskripsi |
-|---|---|
-| `gattocode_core.sh` | Logika aplikasi pusat, konfigurasi database, perutean pertanyaan, penanganan jawaban, dan integrasi Groq API. |
-| `data_engine.awk` | Memproses dan mencari data akademik terstruktur yg tersimpan dalam file CSV. |
-| `faq_engine.awk` | Melakukan pencarian berbasis kata kunci dari sumber FAQ berbasis teks. |
-| `kamus_sinonim.txt` | Berisi pemetaan sinonim yg digunakan saat normalisasi pertanyaan. |
-| `percakapan.txt` | Menyediakan data referensi percakapan dan FAQ tambahan. |
+### 5.3 Supporting Components
 
-### 5.3 Meowford University Database
-
-Directory `Meowford_University/DATABASE/` berisi knowledge base yg digunakan oleh GattoCode.
-
-Directory ini mencakup dataset terstruktur dan informasi berbasis teks mengenai:
-
-- Profil universitas dan fakultas.
-- Program studi dan statistik akademik.
-- Data mahasiswa dan status akademik.
-- Biaya kuliah dan biaya akademik lainnya.
-- Informasi dosen dan tanggung jawab akademik.
-- Kurikulum mata kuliah dan jadwal kuliah.
-- Jalur penerimaan dan kuota pendaftaran.
-- Kalender akademik.
-- Beasiswa dan layanan akademik.
-- Organisasi mahasiswa dan kegiatan ekstrakurikuler.
-- Administrasi akademik dan kontak universitas.
-
-Database pakai format CSV dan TXT untuk mengorganisasi informasi sesuai kegunaannya.
-
-`AUDIT_KELENGKAPAN_MATA_KULIAH.txt` adalah laporan audit pendukung yg terletak di luar directory database runtime.
-
-### 5.4 Meowford Generator
-
-Directory `meowford_generator/` berisi utilitas untuk membuat, memperkaya, dan memvalidasi dataset akademik.
-
-| File | Deskripsi |
-|---|---|
-| `generate_data.sh` | Membuat dataset contoh mahasiswa, mata kuliah, nilai, dan akademik. |
-| `enrich_database.sh` | Membuat dataset akademik tambahan dan memperkaya catatan database yg ada. |
-| `verify_data.sh` | Memvalidasi struktur dan konsistensi dataset. |
-| `rekap_statistik.sh` | Menghasilkan ringkasan statistik dari dataset yg dibuat. |
-| `sinkronkan_database.sh` | Mengoordinasikan seluruh pipeline pembuatan, pengayaan, dan verifikasi data. |
-| `test_reproducibility.sh` | Menguji reproduktibilitas proses pembuatan data. |
-| `katalog_topik_prodi.txt` | Menyediakan topik referensi program studi selama pengayaan data. |
-
-**Catatan:** Directory `meowford_generator/data/` dikecualikan oleh `.gitignore`. Isinya harus dibuat secara lokal setelah repository di-clone.
-
-### 5.5 Assets, History, and Tests
-
-| Directory | Deskripsi |
-|---|---|
-| `assets/` | Menyimpan logo aplikasi dan aset visual. |
-| `bg/` | Berisi gambar latar yg digunakan pada tampilan terminal. |
-| `history/` | Menyimpan riwayat percakapan lokal dalam format TSV. |
-| `tests/` | Berisi skrip dan kasus uji otomatis untuk FAQ dan data terstruktur. |
+- `meowford_generator/`: dataset generation, enrichment, validation, summaries, and reproducibility checks.
+- `assets/` and `bg/`: logo, mascot artwork, and terminal background.
+- `tests/`: FAQ and structured-data test cases and runner.
+- `site/index.html`: static project landing page source.
+- `history/chat.tsv`: local conversation history created/used by the application; it is runtime data, not documentation or a source-code component.
 
 ---
 
